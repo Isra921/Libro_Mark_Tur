@@ -1,5 +1,5 @@
 {
-  "titulo": "Actividades de Aprendizaje",
+  "titulo": "Actividades de aprendizaje",
   "boton_cerrar": "Cerrar ventana",
   "secciones": [
     {
@@ -57,7 +57,7 @@
         {
           "tag": "Actividad final",
           "destacada": true,
-          "titulo": "Actividad final: Diagnóstico Estratégico Caso Valle Sereno",
+          "titulo": "Actividad final: Diagnóstico estratégico caso Valle Sereno",
           "descripcion": "Modela decisiones para resolver problemas de estacionalidad, oferta y articulación de clúster turístico.",
           "icono": "fa-sliders",
           "reactivos": "Simulación interactiva",
@@ -112,7 +112,7 @@
         {
           "tag": "Actividad final",
           "destacada": true,
-          "titulo": "Actividad final: Precios y Punto de Equilibrio: Rutas del Centro",
+          "titulo": "Actividad final: Precios y punto de equilibrio: Rutas del Centro",
           "descripcion": "Calcula el equilibrio financiero, prueba variaciones de precios y pondera canales comerciales directos e indirectos.",
           "icono": "fa-calculator",
           "reactivos": "Actividad integradora en 4 retos",
@@ -166,7 +166,7 @@
         },
         {
           "tag": "Tema 3.5",
-          "titulo": "Actividad 3.5: Matriz de Crecimiento de Ansoff",
+          "titulo": "Actividad 3.5: Matriz de crecimiento de Ansoff",
           "descripcion": "Penetración de mercado, desarrollo de productos, desarrollo de mercados y diversificación turística.",
           "icono": "fa-up-right-and-down-left-from-center",
           "reactivos": "10 reactivos",
@@ -175,7 +175,7 @@
         },
         {
           "tag": "Tema 3.6",
-          "titulo": "Actividad 3.6: Matriz del Perfil Competitivo (MPC)",
+          "titulo": "Actividad 3.6: Matriz del perfil competitivo (MPC)",
           "descripcion": "Comparación frente a rivales directos mediante factores críticos de éxito e implementación en 90 días.",
           "icono": "fa-trophy",
           "reactivos": "10 reactivos",
@@ -185,7 +185,7 @@
         {
           "tag": "Actividad final",
           "destacada": true,
-          "titulo": "Actividad final: Matrices Estratégicas: Rutas del Centro",
+          "titulo": "Actividad final: Matrices estratégicas: Rutas del Centro",
           "descripcion": "Modela el diagnóstico MEFE/MEFI, formula cruces TOWS, gestiona la cartera BCG y calibra la MPC frente a competidores.",
           "icono": "fa-cubes",
           "reactivos": "Actividad integradora en 4 retos",
@@ -249,7 +249,7 @@
         {
           "tag": "Actividad final",
           "destacada": true,
-          "titulo": "Actividad final: Tácticas y Plan de Medios: Hotel Boutique",
+          "titulo": "Actividad final: Tácticas y plan de medios: Hotel boutique",
           "descripcion": "Diagnostica causas de abandono, asigna tácticas 4P con KPIs, diseña el mix CIM y evalúa la rentabilidad del plan de medios.",
           "icono": "fa-bullhorn",
           "reactivos": "Actividad integradora en 4 retos",
@@ -304,7 +304,7 @@
         {
           "tag": "Actividad final",
           "destacada": true,
-          "titulo": "Actividad final: Presupuesto, Ruta Crítica y Control Gerencial: Ecoturismo",
+          "titulo": "Actividad final: Presupuesto, ruta crítica y control gerencial: Ecoturismo",
           "descripcion": "Modela el presupuesto de lanzamiento, calcula holguras de la ruta crítica CPM e interpreta desviaciones en un tablero de control.",
           "icono": "fa-gauge-high",
           "reactivos": "Actividad integradora en 4 retos",
