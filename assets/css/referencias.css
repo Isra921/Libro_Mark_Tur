@@ -208,28 +208,14 @@
   text-transform: uppercase;
 }
 
-.r-badge--libro {
-  background: var(--primary-soft);
-  color: var(--primary);
-  border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent);
-}
-
-.r-badge--rfc {
-  background: var(--accent-soft);
-  color: var(--accent);
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
-}
-
-.r-badge--figura {
-  background: color-mix(in srgb, var(--icon-blue) 16%, transparent);
-  color: var(--icon-blue);
-  border: 1px solid color-mix(in srgb, var(--icon-blue) 35%, transparent);
-}
-
+/* Insignias de referencias: amarillo tenue unificado (sin colores chillantes) */
+.r-badge--libro,
+.r-badge--rfc,
+.r-badge--figura,
 .r-badge--multimedia {
-  background: color-mix(in srgb, var(--warning) 16%, transparent);
-  color: var(--warning);
-  border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+  background: color-mix(in srgb, var(--amarillo-tenue) 14%, transparent);
+  color: var(--amarillo-tenue);
+  border: 1px solid color-mix(in srgb, var(--amarillo-tenue) 32%, transparent);
 }
 
 .r-card__unit-tag {

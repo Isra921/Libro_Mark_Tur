@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "texto": "Un destino turístico no compite solo con destinos similares."
+          "texto": "Un destino turístico no compite sólo con destinos similares."
         },
         {
           "id": "c",
@@ -32,7 +32,7 @@
       "opciones": [
         {
           "id": "a",
-          "texto": "La interpretación de que un destino turístico no compite solo con destinos similares."
+          "texto": "La interpretación de que un destino turístico no compite sólo con destinos similares."
         },
         {
           "id": "b",
@@ -52,7 +52,7 @@
       "opciones": [
         {
           "id": "a",
-          "texto": "Un destino turístico no compite solo con destinos similares."
+          "texto": "Un destino turístico no compite sólo con destinos similares."
         },
         {
           "id": "b",
@@ -60,7 +60,7 @@
         },
         {
           "id": "c",
-          "texto": "Porque los recursos son limitados, un destino turístico no compite solo con destinos similares y la mayoría de los destinos turísticos tienen temporadas altas y bajas."
+          "texto": "Porque los recursos son limitados, un destino turístico no compite sólo con destinos similares y la mayoría de los destinos turísticos tienen temporadas altas y bajas."
         }
       ],
       "respuestaCorrecta": "c"
@@ -72,7 +72,7 @@
       "opciones": [
         {
           "id": "a",
-          "texto": "Recursos limitados, un destino turístico que no compite solo con destinos similares y temporadas altas y bajas en la mayoría de los destinos."
+          "texto": "Recursos limitados, un destino turístico que no compite sólo con destinos similares y temporadas altas y bajas en la mayoría de los destinos."
         },
         {
           "id": "b",

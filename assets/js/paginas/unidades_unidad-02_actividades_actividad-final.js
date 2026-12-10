@@ -161,7 +161,7 @@ function proyectarEscenarioU2() {
         if (margen <= 0) {
             logToConsole('[CRÍTICO] Margen de contribución negativo. Cada pasajero atendido genera pérdidas.', 'warning');
         } else if (pe > CAPACIDAD_MAXIMA_PAX) {
-            logToConsole(`[ALERTA DE CAPACIDAD] Se requieren ${pe} pax/mes para cubrir costos fijos, pero la capacidad es de solo 280 pax. El modelo genera pérdida operativa.`, 'warning');
+            logToConsole(`[ALERTA DE CAPACIDAD] Se requieren ${pe} pax/mes para cubrir costos fijos, pero la capacidad es de sólo 280 pax. El modelo genera pérdida operativa.`, 'warning');
         } else {
             const ocupPct = ((pe / CAPACIDAD_MAXIMA_PAX) * 100).toFixed(1);
             const utilidadPlena = Math.round((CAPACIDAD_MAXIMA_PAX * margen) - COSTOS_FIJOS_MENSUALES);

@@ -86,6 +86,7 @@
   --success: #34D399;
   --warning: #FBBF24;
   --danger: #F87171;
+  --amarillo-tenue: #E7D9A6; /* Amarillo tenue para insignias de referencias (no chillante) */
   --quiz-correct: var(--success);
   --quiz-incorrect: var(--danger);
 

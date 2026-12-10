@@ -7,7 +7,7 @@
       "El pronóstico estima lo que probablemente sucederá; la meta expresa lo que se desea alcanzar.",
       "El pronóstico expresa lo que se desea alcanzar; la meta estima lo que probablemente sucederá.",
       "Son sinónimos: ambos indican el volumen de ventas que la empresa necesita.",
-      "El pronóstico solo puede hacerse con al menos cinco años de historial de ventas."
+      "El pronóstico sólo puede hacerse con al menos cinco años de historial de ventas."
     ],
     "answer": "El pronóstico estima lo que probablemente sucederá; la meta expresa lo que se desea alcanzar.",
     "explicacion": "Confundir ambos conceptos lleva a tomar entusiasmo por evidencia; los supuestos deben documentarse y contrastarse con ventas reales (Hyndman & Athanasopoulos, 2021, cap. 6)."

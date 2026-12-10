@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <link rel="stylesheet" href="../../../assets/css/variables.css">
-  <link rel="stylesheet" href="../../../assets/css/global.css">
-  <link rel="stylesheet" href="../../../assets/css/comun.css">
-  <link rel="stylesheet" href="../../../assets/css/actividad-final.css">
+  <link rel="stylesheet" href="../../../assets/css/variables.css?v=20261116d">
+  <link rel="stylesheet" href="../../../assets/css/global.css?v=20261116d">
+  <link rel="stylesheet" href="../../../assets/css/comun.css?v=20261116d">
+  <link rel="stylesheet" href="../../../assets/css/actividad-final.css?v=20261116d">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Actividad final: Simulador de Precios, Mezcla de Marketing y Punto de Equilibrio | EST</title>
+  <title>Actividad final: Fijación de Precios, Mezcla de Marketing y Punto de Equilibrio | EST</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="icon" type="image/jpeg" href="../../../assets/img/EST.jpeg">
   <link rel="shortcut icon" type="image/jpeg" href="../../../assets/img/EST.jpeg">
@@ -26,7 +26,7 @@
         <header class="evaluation-header" id="inicio">
             <div class="header-title-content">
                 <p class="eyebrow">UNIDAD 2 · EVALUACIÓN INTEGRADORA</p>
-                <h1>Actividad final: Simulador de Precios, Mezcla de Marketing y Punto de Equilibrio</h1>
+                <h1>Actividad final: Fijación de Precios, Mezcla de Marketing y Punto de Equilibrio</h1>
                 <div class="header-badges">
                     <span class="header-badge header-badge-upcoming"><i class="fas fa-route" aria-hidden="true"></i> Caso: Operadora "Rutas del Centro"</span>
                     <span class="header-badge"><i class="fas fa-calculator" aria-hidden="true"></i> Break-Even &amp; Mix de Canales</span>
@@ -59,7 +59,7 @@
                     <section class="workbench-card" aria-labelledby="workbenchTitle">
                         <div class="workbench-header">
                             <div class="workbench-title-group">
-                                <h2 id="workbenchTitle"><i class="fas fa-sliders" style="color:var(--accent);"></i> Tablero Interactivo: Modelado de Precios y Punto de Equilibrio</h2>
+                                <h2 id="workbenchTitle"><i class="fas fa-sliders" style="color:#FFFFFF;"></i> Tablero Interactivo: Modelado de Precios y Punto de Equilibrio</h2>
                                 <p>Modela en tiempo real el precio de venta, la estructura de costos y la comisión por canal para calcular el punto de equilibrio operativo.</p>
                             </div>
                             <div class="workbench-status-badge" id="workbenchStatusBadge">
@@ -93,7 +93,7 @@
                                 </div>
                                 <h4 id="u2NodeStatus">Punto de Equilibrio</h4>
                                 <p class="node-ip" id="u2NodePax">Cálculo en vivo</p>
-                                <span class="node-badge" id="u2NodeBadge" style="background:color-mix(in srgb, #10b981 20%, transparent); border-color:#10b981; color:#34d399;"><i class="fas fa-circle-check"></i> Viable</span>
+                                <span class="node-badge" id="u2NodeBadge" style="background:color-mix(in srgb, var(--surface) 55%, transparent); border-color:var(--border-color); color:#FFFFFF;"><i class="fas fa-circle-check"></i> Viable</span>
                             </div>
                         </div>
 
@@ -116,17 +116,17 @@
 
                             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:1.25rem; margin-top:1rem;">
                                 <div class="control-field">
-                                    <label class="control-label" for="u2PrecioSlider">Precio del paquete por persona: <strong id="u2PrecioVal" style="color:var(--accent);">$1,450 MXN</strong></label>
+                                    <label class="control-label" for="u2PrecioSlider">Precio del paquete por persona: <strong id="u2PrecioVal" style="color:#FFFFFF;">$1,450 MXN</strong></label>
                                     <input type="range" id="u2PrecioSlider" min="900" max="2500" step="50" value="1450" oninput="actualizarSimulacionU2()" style="width:100%; accent-color:var(--accent);">
                                 </div>
 
                                 <div class="control-field">
-                                    <label class="control-label" for="u2CostoVarSlider">Costo variable unitario (guías, accesos, refrigerio): <strong id="u2CostoVarVal" style="color:var(--accent);">$550 MXN</strong></label>
+                                    <label class="control-label" for="u2CostoVarSlider">Costo variable unitario (guías, accesos, refrigerio): <strong id="u2CostoVarVal" style="color:#FFFFFF;">$550 MXN</strong></label>
                                     <input type="range" id="u2CostoVarSlider" min="350" max="850" step="25" value="550" oninput="actualizarSimulacionU2()" style="width:100%; accent-color:var(--accent);">
                                 </div>
 
                                 <div class="control-field">
-                                    <label class="control-label" for="u2CanalSlider">Mix de canal: <strong id="u2CanalVal" style="color:var(--accent);">70% Directo / 30% OTAs (18% com.)</strong></label>
+                                    <label class="control-label" for="u2CanalSlider">Mix de canal: <strong id="u2CanalVal" style="color:#FFFFFF;">70% Directo / 30% OTAs (18% com.)</strong></label>
                                     <input type="range" id="u2CanalSlider" min="10" max="90" step="10" value="70" oninput="actualizarSimulacionU2()" style="width:100%; accent-color:var(--accent);">
                                 </div>
                             </div>
@@ -146,7 +146,7 @@
                             </div>
                             <div>
                                 <span style="font-size:0.75rem; text-transform:uppercase; color:var(--text-muted); font-weight:700;">Margen de Contribución</span>
-                                <p id="mU2MargenUnit" style="font-size:1.25rem; font-weight:800; color:#34d399; margin:0.25rem 0 0;">$821.70 (59.9%)</p>
+                                <p id="mU2MargenUnit" style="font-size:1.25rem; font-weight:800; color:#FFFFFF; margin:0.25rem 0 0;">$821.70 (59.9%)</p>
                             </div>
                             <div>
                                 <span style="font-size:0.75rem; text-transform:uppercase; color:var(--text-muted); font-weight:700;">Punto de Equilibrio</span>
@@ -170,7 +170,7 @@
                                 </button>
                             </div>
                             <div class="console-body" id="netConsoleBody">
-                                <div><span class="log-info">[INIT]</span> Simulador de Precios y Punto de Equilibrio inicializado.</div>
+                                <div><span class="log-info">[INIT]</span> Actividad final: Precios y Punto de Equilibrio inicializada.</div>
                                 <div><span class="log-info">[DATOS BASE]</span> Costos fijos mensuales: $95,000 MXN · Capacidad máxima: 280 pasajeros/mes.</div>
                             </div>
                         </div>
@@ -179,7 +179,7 @@
                     <!-- Retos de Decisión Estratégica -->
                     <section class="challenges-card" aria-labelledby="challengesTitle">
                         <div class="challenges-header">
-                            <h2 id="challengesTitle"><i class="fas fa-vial-circle-check" style="color:var(--accent);"></i> Retos Prácticos de Decisión · Unidad 2</h2>
+                            <h2 id="challengesTitle"><i class="fas fa-vial-circle-check" style="color:#FFFFFF;"></i> Retos Prácticos de Decisión · Unidad 2</h2>
                             <p>Resuelve cada dilema comercial fundamentando tu decisión en la teoría de la mezcla de marketing y el perfil del consumidor.</p>
                         </div>
 
@@ -187,7 +187,7 @@
                         <article class="challenge-item">
                             <div class="challenge-item-header">
                                 <span class="challenge-tag"><i class="fas fa-user-tag"></i> Reto 1 · Segmentación y Perfil del Consumidor</span>
-                                <span style="font-size:0.8rem; color:var(--accent); font-weight:700;">Tema 2.1</span>
+                                <span style="font-size:0.8rem; color:#FFFFFF; font-weight:700;">Tema 2.1</span>
                             </div>
                             <h3 class="challenge-title">Definición del Mercado Meta para el Nuevo Tour Enoturístico</h3>
                             <p class="challenge-desc">
@@ -204,7 +204,7 @@
                                     <span><strong>C)</strong> Población general indistinta sin filtros demográficos ni psicográficos, ofreciendo el tour a cualquier transeúnte en terminales de autobuses.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU2(this, 1, false, 'El turismo corporativo de lunes a jueves requiere logística de convenciones y salones de trabajo, no recorridos campestres de día completo.')">
-                                    <span><strong>D)</strong> Viajeros ejecutivos que solo disponen de traslados express de 20 minutos entre el aeropuerto y sus salas de juntas.</span>
+                                    <span><strong>D)</strong> Viajeros ejecutivos que sólo disponen de traslados express de 20 minutos entre el aeropuerto y sus salas de juntas.</span>
                                 </button>
                             </div>
                             <div class="feedback-banner" hidden>
@@ -217,7 +217,7 @@
                         <article class="challenge-item">
                             <div class="challenge-item-header">
                                 <span class="challenge-tag"><i class="fas fa-bullseye"></i> Reto 2 · Niveles del Producto Turístico</span>
-                                <span style="font-size:0.8rem; color:var(--accent); font-weight:700;">Tema 2.2</span>
+                                <span style="font-size:0.8rem; color:#FFFFFF; font-weight:700;">Tema 2.2</span>
                             </div>
                             <h3 class="challenge-title">Diseño del Producto Aumentado para Diferenciarse de la Competencia</h3>
                             <p class="challenge-desc">
@@ -247,7 +247,7 @@
                         <article class="challenge-item">
                             <div class="challenge-item-header">
                                 <span class="challenge-tag"><i class="fas fa-calculator"></i> Reto 3 · Punto de Equilibrio y Política de Precios</span>
-                                <span style="font-size:0.8rem; color:var(--accent); font-weight:700;">Tema 2.2</span>
+                                <span style="font-size:0.8rem; color:#FFFFFF; font-weight:700;">Tema 2.2</span>
                             </div>
                             <h3 class="challenge-title">Decisión de Tarifa ante una Caída Estacional de Demanda</h3>
                             <p class="challenge-desc">
@@ -258,7 +258,7 @@
                                     <span><strong>A)</strong> La empresa alcanzará el punto de equilibrio más rápidamente porque el volumen de pasajeros compensará automáticamente la reducción de precio.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU2(this, 3, true, 'Al bajar el precio a $600 con costo variable de $550, el margen de contribución cae a $50 por pasajero. Se requerirían 1,900 pasajeros para cubrir los $95,000 fijos (678% de la capacidad física de la empresa), generando pérdidas catastróficas.')">
-                                    <span><strong>B)</strong> El margen de contribución se desploma a solo $50 por pasajero; se requerirían 1,900 pasajeros para cubrir los costos fijos, superando en casi 7 veces la capacidad máxima de la empresa (280 pax) y acelerando la insolvencia.</span>
+                                    <span><strong>B)</strong> El margen de contribución se desploma a sólo $50 por pasajero; se requerirían 1,900 pasajeros para cubrir los costos fijos, superando en casi 7 veces la capacidad máxima de la empresa (280 pax) y acelerando la insolvencia.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU2(this, 3, false, 'Los costos fijos no disminuyen al reducir precios de venta; el arrendamiento y los seguros deben liquidarse íntegramente.')">
                                     <span><strong>C)</strong> Los costos fijos de la empresa se reducirán en la misma proporción que la tarifa cobrada al viajero.</span>
@@ -277,7 +277,7 @@
                         <article class="challenge-item">
                             <div class="challenge-item-header">
                                 <span class="challenge-tag"><i class="fas fa-chart-pie"></i> Reto 4 · Pronósticos de Ventas y Mix de Canales</span>
-                                <span style="font-size:0.8rem; color:var(--accent); font-weight:700;">Tema 2.3</span>
+                                <span style="font-size:0.8rem; color:#FFFFFF; font-weight:700;">Tema 2.3</span>
                             </div>
                             <h3 class="challenge-title">Estrategia Óptima de Canales Directos vs Indirectos</h3>
                             <p class="challenge-desc">
@@ -318,7 +318,7 @@
                             <li><span class="summary-label">Capacidad máx.</span> <strong class="summary-val">280 pax/mes</strong></li>
                             <li><span class="summary-label">Costos Fijos</span> <strong class="summary-val">$95,000 MXN/mes</strong></li>
                             <li><span class="summary-label">Progreso Retos</span> <strong class="summary-val" id="u2RetosCompletados">0 / 4</strong></li>
-                            <li><span class="summary-label">Calificación</span> <strong class="summary-val" id="u2PuntajeFinal" style="color:var(--accent);">0%</strong></li>
+                            <li><span class="summary-label">Calificación</span> <strong class="summary-val" id="u2PuntajeFinal" style="color:#FFFFFF;">0%</strong></li>
                         </ul>
                     </div>
 
@@ -347,15 +347,18 @@
             <a href="../index.html" class="btn btn-nav">Volver a Unidad 2 <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </nav>
 
-        <footer>
-            <p>Marketing · Unidad 2: Perfil del consumidor y mezcla de mercadotecnia</p>
-            <p>Escuela Superior de Turismo · Instituto Politécnico Nacional · © 2026</p>
-        </footer>
+        <footer class="u-footer">
+    <div class="u-footer__inner">
+      <p>Polilibro digital: <strong>Marketing en Turismo (Plan de marketing)</strong> · Escuela Superior de Turismo (EST - IPN).</p>
+      <p><a href="https://isra921.github.io/Libro_Mark_Tur/index.html">Marketing en Turismo</a> © 2026 by <a href="https://isra921.github.io/Libro_Mark_Tur/index.html">Roberto Patiño Abuela, Benjamín Cruz Torres y Israel Salas Ramirez</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nd.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></p>
+      <p>Recurso académico para la Licenciatura en Turismo · © 2026</p>
+    </div>
+  </footer>
     </div>
 
     <!-- Scripts -->
-    <script src="../../../assets/js/paginas/unidades_unidad-02_actividades_actividad-final.js"></script>
-    <script src="../../../assets/js/data-manager.js"></script>
-    <script src="../../../assets/js/componentes.js"></script>
+    <script src="../../../assets/js/paginas/unidades_unidad-02_actividades_actividad-final.js?v=20261116d"></script>
+    <script src="../../../assets/js/data-manager.js?v=20261116d"></script>
+    <script src="../../../assets/js/componentes.js?v=20261116d"></script>
 </body>
 </html>
