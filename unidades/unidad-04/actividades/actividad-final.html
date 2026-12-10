@@ -60,7 +60,7 @@
                     <section class="workbench-card" aria-labelledby="workbenchTitle">
                         <div class="workbench-header">
                             <div class="workbench-title-group">
-                                <h2 id="workbenchTitle"><i class="fas fa-sliders" style="color:#FFFFFF;"></i> Tablero Interactivo: Optimización del Plan de Medios ($10,000 MXN)</h2>
+                                <h2 id="workbenchTitle"><i class="fas fa-sliders" style="color:var(--accent);"></i> Tablero Interactivo: Optimización del Plan de Medios ($10,000 MXN)</h2>
                                 <p>Distribuye el presupuesto entre los cinco canales del plan de medios (tabla del tema 4.5.2) y observa el recálculo de visitas, consultas, reservas directas y costo por reserva.</p>
                             </div>
                             <div class="workbench-status-badge" id="workbenchStatusBadge">
@@ -94,7 +94,7 @@
                                 </div>
                                 <h4>Reservas Directas</h4>
                                 <p class="node-ip" id="u4NodeReservas">30 Reservas Directas Meta</p>
-                                <span class="node-badge" id="u4BadgeCpa" style="background:color-mix(in srgb, var(--surface) 55%, transparent); border-color:var(--border-color); color:#FFFFFF;"><i class="fas fa-coins"></i> Costo/Reserva: $333.33 MXN</span>
+                                <span class="node-badge" id="u4BadgeCpa" style="background:color-mix(in srgb, #10b981 20%, transparent); border-color:#10b981; color:#34d399;"><i class="fas fa-coins"></i> Costo/Reserva: $333.33 MXN</span>
                             </div>
                         </div>
 
@@ -103,27 +103,27 @@
                             <span class="control-label">Asignación Presupuestal de Medios (Total debe sumar 100% / $10,000 MXN)</span>
                             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:1rem; margin-top:1rem;">
                                 <div class="control-field">
-                                    <label class="control-label" for="u4SliderSearch">Búsqueda pagada (Captar intención): <strong id="u4ValSearch" style="color:#FFFFFF;">40% ($4,000 MXN)</strong></label>
+                                    <label class="control-label" for="u4SliderSearch">Búsqueda pagada (Captar intención): <strong id="u4ValSearch" style="color:var(--accent);">40% ($4,000 MXN)</strong></label>
                                     <input type="range" id="u4SliderSearch" min="10" max="60" step="5" value="40" oninput="actualizarMediosU4()" style="width:100%; accent-color:var(--accent);">
                                 </div>
 
                                 <div class="control-field">
-                                    <label class="control-label" for="u4SliderSocial">Redes sociales (Dar a conocer): <strong id="u4ValSocial" style="color:#FFFFFF;">20% ($2,000 MXN)</strong></label>
+                                    <label class="control-label" for="u4SliderSocial">Redes sociales (Dar a conocer): <strong id="u4ValSocial" style="color:var(--accent);">20% ($2,000 MXN)</strong></label>
                                     <input type="range" id="u4SliderSocial" min="5" max="40" step="5" value="20" oninput="actualizarMediosU4()" style="width:100%; accent-color:var(--accent);">
                                 </div>
 
                                 <div class="control-field">
-                                    <label class="control-label" for="u4SliderEmail">Correo (Reactivar interés): <strong id="u4ValEmail" style="color:#FFFFFF;">5% ($500 MXN)</strong></label>
+                                    <label class="control-label" for="u4SliderEmail">Correo (Reactivar interés): <strong id="u4ValEmail" style="color:var(--accent);">5% ($500 MXN)</strong></label>
                                     <input type="range" id="u4SliderEmail" min="5" max="25" step="5" value="5" oninput="actualizarMediosU4()" style="width:100%; accent-color:var(--accent);">
                                 </div>
 
                                 <div class="control-field">
-                                    <label class="control-label" for="u4SliderLocal">Material local (Apoyar alianza): <strong id="u4ValLocal" style="color:#FFFFFF;">10% ($1,000 MXN)</strong></label>
+                                    <label class="control-label" for="u4SliderLocal">Material local (Apoyar alianza): <strong id="u4ValLocal" style="color:var(--accent);">10% ($1,000 MXN)</strong></label>
                                     <input type="range" id="u4SliderLocal" min="5" max="30" step="5" value="10" oninput="actualizarMediosU4()" style="width:100%; accent-color:var(--accent);">
                                 </div>
 
                                 <div class="control-field">
-                                    <label class="control-label" for="u4SliderWeb">Página y medición (Facilitar compra): <strong id="u4ValWeb" style="color:#FFFFFF;">25% ($2,500 MXN)</strong></label>
+                                    <label class="control-label" for="u4SliderWeb">Página y medición (Facilitar compra): <strong id="u4ValWeb" style="color:var(--accent);">25% ($2,500 MXN)</strong></label>
                                     <input type="range" id="u4SliderWeb" min="10" max="50" step="5" value="25" oninput="actualizarMediosU4()" style="width:100%; accent-color:var(--accent);">
                                 </div>
                             </div>
@@ -147,7 +147,7 @@
                             </div>
                             <div>
                                 <span style="font-size:0.75rem; text-transform:uppercase; color:var(--text-muted); font-weight:700;">Reservas Directas Meta</span>
-                                <p id="mU4Reservas" style="font-size:1.25rem; font-weight:800; color:#FFFFFF; margin:0.25rem 0 0;">30 reservas</p>
+                                <p id="mU4Reservas" style="font-size:1.25rem; font-weight:800; color:#34d399; margin:0.25rem 0 0;">30 reservas</p>
                             </div>
                             <div>
                                 <span style="font-size:0.75rem; text-transform:uppercase; color:var(--text-muted); font-weight:700;">Costo por Reserva</span>
@@ -176,7 +176,7 @@
                     <!-- Retos de Decisión Táctica -->
                     <section class="challenges-card" aria-labelledby="challengesTitle">
                         <div class="challenges-header">
-                            <h2 id="challengesTitle"><i class="fas fa-vial-circle-check" style="color:#FFFFFF;"></i> Retos Prácticos de Decisión · Unidad 4</h2>
+                            <h2 id="challengesTitle"><i class="fas fa-vial-circle-check" style="color:var(--accent);"></i> Retos Prácticos de Decisión · Unidad 4</h2>
                             <p>Resuelve cada reto fundamentando tus decisiones en la investigación de mercados, la mejora continua de las 4P, las tácticas operativas y la CIM.</p>
                         </div>
 
@@ -198,7 +198,7 @@
                                     <span><strong>B)</strong> Revisar ocupación y cancelaciones por canal, entrevistar a huéspedes y preguntar a personas que abandonaron la reserva por qué no la terminaron; si el problema es la duda sobre el estacionamiento, aclarar ese servicio y facilitar la compra.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU4(this, 1, false, 'Una muestra de seguidores puede orientar una prueba, pero no representa a todos los viajeros ni sustituye el análisis de cancelaciones.')">
-                                    <span><strong>C)</strong> Confiar únicamente en una encuesta rápida entre seguidores de redes sociales y rediseñar todo el hotel basándose sólo en esos comentarios.</span>
+                                    <span><strong>C)</strong> Confiar únicamente en una encuesta rápida entre seguidores de redes sociales y rediseñar todo el hotel basándose solo en esos comentarios.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU4(this, 1, false, 'Eliminar canales directos contradice el objetivo comercial del hotel boutique.')">
                                     <span><strong>D)</strong> Cerrar el motor de reservas web propio y vender exclusivamente a través de intermediarios externos.</span>
@@ -274,7 +274,7 @@
                         <article class="challenge-item">
                             <div class="challenge-item-header">
                                 <span class="challenge-tag"><i class="fas fa-comments"></i> Reto 4 · Comunicación Integral (CIM) y Plan de Medios</span>
-                                <span style="font-size:0.8rem; color:#FFFFFF; font-weight:700;">Tema 4.4 &amp; 4.5</span>
+                                <span style="font-size:0.8rem; color:var(--accent); font-weight:700;">Tema 4.4 &amp; 4.5</span>
                             </div>
                             <h3 class="challenge-title">Coherencia CIM y Evaluación Financiera del Plan de Medios</h3>
                             <p class="challenge-desc">

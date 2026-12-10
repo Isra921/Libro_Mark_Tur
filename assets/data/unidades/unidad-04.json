@@ -5,23 +5,20 @@
   "descripcion": "Formula estrategias y tácticas del plan de mercadotecnia con base en la investigación de mercados.",
   "lema": "Coordinando la promesa comercial con la experiencia real del visitante.",
   "duracion_horas": 14,
-
   "introduccion": [
     "La selección de estrategias convierte el conocimiento del mercado en decisiones sobre qué ofrecer, a quién dirigirse y cómo competir. Las tácticas llevan esas decisiones a actividades concretas. En turismo, ambas deben coordinar la promesa publicitaria con la experiencia que realmente recibe el visitante.",
     "Esta unidad explica cómo la investigación de mercados orienta la mezcla de mercadotecnia, la comunicación integral y el plan de medios, estableciendo metas verificables y asignación eficiente de recursos promocionales para productos y servicios turísticos."
   ],
-
   "video": {
     "titulo": "Video introductorio: Selección de estrategias y aplicación de tácticas del plan",
-    "url": "https://www.youtube-nocookie.com/embed/TY7s8suBuVc"
+    "url": "https://www.youtube-nocookie.com/embed/TY7s8suBuVc",
+    "referencia": "Salas Ramírez, I. (2026). Selección de estrategias y aplicación de tácticas del plan [Video]. YouTube."
   },
-
   "recorrido": "Recorre los cinco temas de la unidad: desde la investigación de mercados y la mejora continua de las 4P, pasando por las tácticas operativas y los enfoques de comunicación integral (CIM), hasta la formulación y evaluación del plan de medios.",
-
   "temas": [
     {
       "numero": "4.1",
-      "nombre": "Investigación de mercados",
+      "nombre": "Investigación de mercados en turismo",
       "sintesis": "Proceso metodológico, fuentes primarias y secundarias, técnicas cualitativas y cuantitativas aplicadas a empresas turísticas.",
       "url": "unidades/unidad-04/temas/tema-04-01.html",
       "icono": "fa-magnifying-glass",
@@ -43,8 +40,8 @@
     },
     {
       "numero": "4.3",
-      "nombre": "Aplicación de tácticas para cada estrategia del Plan de Marketing",
-      "sintesis": "Estructuración de tácticas operativas: qué hacer, responsable, plazos, indicadores de desempeño y criterios de ajuste.",
+      "nombre": "Selección y estructuración de tácticas del plan",
+      "sintesis": "Estructuración de tácticas operativas: qué hacer, responsable, plazos, recursos e indicadores verificables (KPIs).",
       "url": "unidades/unidad-04/temas/tema-04-03.html",
       "icono": "fa-list-check",
       "actividad": {
@@ -54,8 +51,8 @@
     },
     {
       "numero": "4.4",
-      "nombre": "Comunicación integral del marketing",
-      "sintesis": "CIM, medios digitales vs analógicos, criterios de selección y enfoques: marketing de contacto, inbound, simbiótico y social.",
+      "nombre": "Comunicación integral del marketing (CIM)",
+      "sintesis": "Coordinación sistemática de mensajes en medios digitales y analógicos, y nuevos enfoques: holístico, centrado en el cliente, omnicanal y ágil.",
       "url": "unidades/unidad-04/temas/tema-04-04.html",
       "icono": "fa-comments",
       "actividad": {
@@ -65,8 +62,8 @@
     },
     {
       "numero": "4.5",
-      "nombre": "Plan de medios",
-      "sintesis": "Diseño de objetivos de comunicación y comerciales, calendario, presupuesto asignado y cálculo del costo por reserva.",
+      "nombre": "Plan de medios y evaluación comercial",
+      "sintesis": "Objetivos de comunicación frente a comerciales, metas cuantitativas, presupuesto ilustrativo y evaluación de rentabilidad por reserva.",
       "url": "unidades/unidad-04/temas/tema-04-05.html",
       "icono": "fa-calendar-days",
       "actividad": {
@@ -75,20 +72,19 @@
       }
     }
   ],
-
   "actividad_final": {
-    "nombre": "Simulador de Tácticas de Marketing, CIM y Plan de Medios: Caso Hotel Boutique",
+    "nombre": "Actividad final: Tácticas de Marketing, CIM y Plan de Medios: Caso Hotel Boutique",
     "descripcion": "Diseña tácticas 4P, selecciona medios digitales y analógicos, y optimiza el presupuesto de medios para un hotel boutique turístico.",
     "url": "unidades/unidad-04/actividades/actividad-final.html"
   },
-
   "objetivo": "Formular estrategias y tácticas del plan de mercadotecnia con base en la investigación de mercados para el desarrollo competitivo de empresas turísticas.",
-
   "competencias": [
     "Formula estrategias y tácticas del plan de mercadotecnia con base en la investigación de mercados."
   ],
-
   "material_apoyo": [
-    { "nombre": "Referencias bibliográficas de la unidad", "url": "unidades/unidad-04/referencias.html" }
+    {
+      "nombre": "Referencias bibliográficas de la unidad",
+      "url": "unidades/unidad-04/referencias.html"
+    }
   ]
 }

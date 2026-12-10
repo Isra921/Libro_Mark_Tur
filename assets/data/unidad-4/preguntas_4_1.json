@@ -49,17 +49,17 @@
       "Porque puede orientar una prueba inicial, pero no refleja la diversidad de todo el mercado viajero.",
       "Porque los seguidores de redes sociales nunca realizan reservas de hospedaje.",
       "Porque los datos de redes sociales siempre están prohibidos en la investigación.",
-      "Porque sólo las agencias de viaje tradicionales representan a los consumidores."
+      "Porque solo las agencias de viaje tradicionales representan a los consumidores."
     ],
     "respuesta_correcta": "Porque puede orientar una prueba inicial, pero no refleja la diversidad de todo el mercado viajero.",
-    "explicacion": "Una muestra de redes orienta pruebas iniciales, pero se deben comunicar sus límites y pedir sólo datos necesarios."
+    "explicacion": "Una muestra de redes orienta pruebas iniciales, pero se deben comunicar sus límites y pedir solo datos necesarios."
   },
   {
     "pregunta": "¿Qué relación debe existir entre la técnica de investigación y la pregunta planteada?",
     "opciones": [
       "La técnica debe corresponder a la pregunta: una entrevista explora motivos, mientras una encuesta describe respuestas de una muestra.",
       "Debe aplicarse siempre la misma técnica sin importar el tipo de decisión comercial.",
-      "Las encuestas sólo sirven para quejas y las entrevistas para definir tarifas.",
+      "Las encuestas solo sirven para quejas y las entrevistas para definir tarifas.",
       "La técnica depende únicamente del presupuesto disponible, no de la pregunta planteada."
     ],
     "respuesta_correcta": "La técnica debe corresponder a la pregunta: una entrevista explora motivos, mientras una encuesta describe respuestas de una muestra.",
@@ -70,7 +70,7 @@
     "opciones": [
       "Motivaciones de viaje, presupuesto, preferencias de alojamiento, medios de consulta y obstáculos para reservar.",
       "Únicamente los aspectos fiscales e impuestos aplicables al hospedaje.",
-      "Sólo las tarifas de la competencia sin considerar al consumidor.",
+      "Solamente las tarifas de la competencia sin considerar al consumidor.",
       "Exclusivamente las publicaciones y tendencias visuales de redes sociales."
     ],
     "respuesta_correcta": "Motivaciones de viaje, presupuesto, preferencias de alojamiento, medios de consulta y obstáculos para reservar.",
@@ -96,7 +96,7 @@
       "Exigir pagos o depósitos a los participantes antes de contestar el cuestionario."
     ],
     "respuesta_correcta": "Comunicar los límites de la muestra y solicitar únicamente los datos necesarios para la investigación.",
-    "explicacion": "Es un principio ético y metodológico comunicar los límites muestrales y pedir sólo los datos indispensables."
+    "explicacion": "Es un principio ético y metodológico comunicar los límites muestrales y pedir solo los datos indispensables."
   },
   {
     "pregunta": "Antes de anunciar descuentos de tarifas, ¿qué acciones previas de investigación se recomiendan para el hotel boutique?",

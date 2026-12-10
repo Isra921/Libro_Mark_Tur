@@ -57,12 +57,12 @@
   {
     "pregunta": "¿Cuál es la duración de la secuencia A–B–C–E–F y por qué constituye la ruta crítica?",
     "opciones": [
-      "Suma 14 días laborales (3 + 2 + 4 + 2 + 3) y es la ruta más larga; la alternativa A–B–D–E–F suma sólo 13 días.",
+      "Suma 14 días laborales (3 + 2 + 4 + 2 + 3) y es la ruta más larga; la alternativa A–B–D–E–F suma solo 13 días.",
       "Suma 20 días laborales y tiene mayor costo de inversión.",
       "Suma 10 días laborales y es la más rápida de ejecutar.",
       "Suma 13 días laborales porque incluye los acuerdos con prestadores locales."
     ],
-    "respuesta_correcta": "Suma 14 días laborales (3 + 2 + 4 + 2 + 3) y es la ruta más larga; la alternativa A–B–D–E–F suma sólo 13 días.",
+    "respuesta_correcta": "Suma 14 días laborales (3 + 2 + 4 + 2 + 3) y es la ruta más larga; la alternativa A–B–D–E–F suma solo 13 días.",
     "explicacion": "La secuencia de mayor duración (14 días) determina el tiempo mínimo del proyecto; por ello es la ruta crítica."
   },
   {
@@ -91,7 +91,7 @@
     "pregunta": "¿Cuál es la diferencia conceptual entre el diagrama de Gantt y la ruta crítica?",
     "opciones": [
       "El diagrama de Gantt muestra visualmente actividades y fechas; la ruta crítica identifica las dependencias que gobiernan la terminación.",
-      "El diagrama de Gantt sólo sirve para finanzas y la ruta crítica para diseño.",
+      "El diagrama de Gantt solo sirve para finanzas y la ruta crítica para diseño.",
       "La ruta crítica es un software comercial y Gantt una fórmula matemática.",
       "No existe diferencia; son dos términos idénticos para el mismo reporte."
     ],

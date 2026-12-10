@@ -6,13 +6,12 @@
   "lema": "Una propuesta atractiva requiere evidencia sobre el mercado y un margen de contribución suficiente.",
   "duracion_horas": 27,
   "introduccion": [
-    "Un plan de marketing turístico debe relacionar las necesidades del visitante con una experiencia que la empresa pueda entregar y sostener económicamente. Elegir a quién atender determina qué servicios ofrecer, cuánto cobrar, cómo comunicar sus beneficios y mediante qué canales venderlos. El pronóstico de ventas permite comprobar si esas decisiones son compatibles con la capacidad disponible y los costos de operación.",
-    "Esta investigación desarrolla los apartados 2.1, 2.2 y sus cuatro subtemas, 2.3 y 2.3.1 del programa de Plan de marketing de la Escuela Superior de Turismo del Instituto Politécnico Nacional (IPN, 2022, p. 3). Su objetivo es explicar cómo construir un perfil del consumidor, diseñar una mezcla comercial coherente y estimar las ventas del primer año. La conclusión central es que una propuesta atractiva requiere evidencia sobre el mercado y un margen de contribución suficiente; las preferencias supuestas y las metas de venta, por sí solas, no prueban su viabilidad.",
-    "El desarrollo combina fuentes académicas y organismos especializados con un caso didáctico propio: Rutas del Centro, una operadora ficticia de experiencias culturales de un día. Todos los precios, volúmenes, porcentajes y resultados de esta empresa son supuestos ilustrativos, no estadísticas de una empresa real. Las fuentes se citan mediante paráfrasis y se presentan en formato APA séptima edición."
+    "Una propuesta de mercadeo turístico tiene que relacionar las necesidades del turista con una experiencia que la empresa en donde se brindar y mantienen económicamente, por lo que se tiene que visualizar a quién se atenderá y como se brindaran los servicios, costos, ventajas y vías de comercializan."
   ],
   "video": {
     "titulo": "Video introductorio: Perfil del consumidor y mezcla de mercadotecnia",
-    "url": "https://www.youtube-nocookie.com/embed/6-sWj0emFik"
+    "url": "https://www.youtube-nocookie.com/embed/6-sWj0emFik",
+    "referencia": "Salas Ramírez, I. (2026). Perfil del consumidor y mezcla de mercadotecnia [Video]. YouTube."
   },
   "recorrido": "Recorre los cuatro temas en orden: primero se define el segmento meta y el perfil del visitante; después se diseña la mezcla de mercadotecnia (producto, precio, marca y comunicación); luego se estima el pronóstico de ventas del primer año y, por último, se comparan los canales de distribución directos e indirectos. El caso Rutas del Centro conecta todos los temas y cada uno cierra con su actividad de aprendizaje.",
   "temas": [
@@ -62,7 +61,7 @@
     }
   ],
   "actividad_final": {
-    "nombre": "Simulador de Fijación de Precios, Mezcla de Marketing y Punto de Equilibrio: Caso Rutas del Centro",
+    "nombre": "Actividad final: Fijación de Precios, Mezcla de Marketing y Punto de Equilibrio: Caso Rutas del Centro",
     "descripcion": "Modela el perfil del consumidor, diseña la mezcla de mercadotecnia, calcula el punto de equilibrio y proyecta ventas para la operadora turística Rutas del Centro.",
     "url": "unidades/unidad-02/actividades/actividad-final.html"
   },

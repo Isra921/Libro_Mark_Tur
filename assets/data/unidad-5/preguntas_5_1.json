@@ -11,12 +11,12 @@
     "explicacion": "Relaciona cada actividad con su costo y permite comprobar si el alcance del plan es viable."
   },
   {
-    "pregunta": "¿Por qué el presupuesto de marketing no debe entenderse sólo como una cifra total?",
+    "pregunta": "¿Por qué el presupuesto de marketing no debe entenderse solo como una cifra total?",
     "opciones": [
       "Porque expresa prioridades, responsables, fechas de desembolso y resultados esperados.",
       "Porque las cifras monetarias cambian a diario según la inflación oficial.",
       "Porque los directores generales nunca revisan los montos desglosados.",
-      "Porque sólo sirve para deducir impuestos al concluir las actividades."
+      "Porque solo sirve para deducir impuestos al concluir las actividades."
     ],
     "respuesta_correcta": "Porque expresa prioridades, responsables, fechas de desembolso y resultados esperados.",
     "explicacion": "Un buen presupuesto ayuda a evitar gastos improvisados y compara lo previsto con lo realmente utilizado."
@@ -104,7 +104,7 @@
       "Porque no incluye otros gastos fijos, impuestos ni inversiones generales de la empresa.",
       "Porque el cálculo financiero de marketing es puramente teórico y no debe usarse.",
       "Porque las reservas de ecoturismo no pagan costo variable de operación.",
-      "Porque el punto de equilibrio sólo se calcula para empresas manufactureras."
+      "Porque el punto de equilibrio solo se calcula para empresas manufactureras."
     ],
     "respuesta_correcta": "Porque no incluye otros gastos fijos, impuestos ni inversiones generales de la empresa.",
     "explicacion": "Cubre únicamente el presupuesto publicitario; la empresa tiene además gastos fijos, nómina e impuestos."

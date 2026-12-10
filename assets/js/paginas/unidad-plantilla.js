@@ -82,17 +82,39 @@
     /** Introducción completa. Se desvanece al hacer scroll (ver iniciarDesvanecimientoIntro). */
     function introduccion(unidad) {
         const parrafos = UI.lista(unidad.introduccion);
+        const bienvenidaParrafos = UI.lista(unidad.bienvenida);
+        const refTexto = (unidad.video && unidad.video.referencia) ? unidad.video.referencia : 'Salas Ramírez, I. (2026). YouTube.';
         const video = (unidad.video && unidad.video.url) ? `
-            <div class="u-intro__video" style="margin-top: 1.75rem;">
-                <div class="u-video-responsive" style="position: relative; width: 100%; max-width: 820px; margin: 0 auto; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: var(--radius-md, 12px); box-shadow: 0 10px 28px rgba(0,0,0,0.4); border: 1px solid var(--border-color, rgba(255,255,255,0.15)); background: #000;">
+            <div class="u-intro__video" style="margin-top: 2rem; max-width: 820px; margin-left: auto; margin-right: auto;">
+                <div class="u-video-responsive" style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 14px 14px 0 0; box-shadow: 0 10px 28px rgba(0,0,0,0.4); border: 1px solid var(--border-color, rgba(255,255,255,0.15)); border-bottom: none; background: #000;">
                     <iframe src="${UI.esc(unidad.video.url)}" title="${UI.esc(unidad.video.titulo || 'Video introductorio')}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
                 </div>
-                ${unidad.video.titulo ? `<p style="text-align: center; margin-top: 0.65rem; font-size: 0.88rem; color: var(--text-muted); font-weight: 500;"><i class="fas fa-play-circle" style="color: var(--primary); margin-right: 6px;"></i> ${UI.esc(unidad.video.titulo)}</p>` : ''}
+                <div class="u-video__caption" style="padding: 16px 20px; background: #062319; border: 1px solid var(--border-color, rgba(255,255,255,0.15)); border-radius: 0 0 14px 14px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+                    ${unidad.video.titulo ? `<p style="margin: 0; font-size: 0.98rem; font-weight: 700; color: #ffffff; display: flex; align-items: center; justify-content: center; gap: 8px;"><i class="fas fa-circle-play" style="color: var(--accent, #c5a059);"></i> ${UI.esc(unidad.video.titulo)}</p>` : ''}
+                    <div class="t-figure__source" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px 10px; background: rgba(3, 15, 10, 0.65); border: 1px solid rgba(197, 160, 89, 0.35); border-radius: 8px; padding: 8px 18px; font-size: 0.85rem;">
+                        <span class="t-figure__source-badge" style="color: var(--accent, #c5a059); font-weight: 700;"><i class="fas fa-bookmark" aria-hidden="true"></i> Referencia:</span>
+                        <span class="t-figure__source-text" style="color: #cbd5e1;">${UI.esc(refTexto)}</span>
+                    </div>
+                </div>
             </div>` : '';
 
-        if (!parrafos.length && !video) return '';
+        const bienvenidaHtml = bienvenidaParrafos.length ? `
+            <section class="u-welcome-card" id="bienvenida-unidad" aria-label="Bienvenida a la Unidad" style="margin-bottom: 2rem; padding: 24px; border-radius: var(--radius-md, 12px); background: linear-gradient(135deg, rgba(6, 35, 25, 0.95), rgba(4, 24, 17, 0.95)); border: 1px solid var(--border-color, rgba(255, 255, 255, 0.16)); box-shadow: 0 8px 24px rgba(0,0,0,0.3);">
+                <p class="u-eyebrow" style="color: var(--accent, #c5a059); font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                    <i class="fas fa-hand-sparkles" aria-hidden="true"></i> Bienvenida
+                </p>
+                ${bienvenidaParrafos.map(p => {
+                    if (p.startsWith('¿') || p.startsWith('¡')) {
+                        return `<p class="u-intro__text" style="font-weight: 700; color: var(--text-light, #ffffff); margin: 14px 0 6px;">${UI.esc(p)}</p>`;
+                    }
+                    return `<p class="u-intro__text" style="margin-bottom: 10px; line-height: 1.65; color: var(--text-soft, #cbd5e1);">${UI.esc(p)}</p>`;
+                }).join('')}
+            </section>` : '';
+
+        if (!parrafos.length && !video && !bienvenidaParrafos.length) return '';
         return `
-            <section class="u-intro" id="introduccion" aria-label="Introducción">
+            ${bienvenidaHtml}
+            <section class="u-intro" id="introduccion" aria-label="Introducción de la unidad">
                 <p class="u-eyebrow">Introducción</p>
                 ${parrafos.map(p => `<p class="u-intro__text">${UI.esc(p)}</p>`).join('')}
                 ${video}
@@ -285,7 +307,8 @@
         if (!boton) return;
         boton.addEventListener('click', () => UI.abrirVideo({
             url: unidad.video.url,
-            titulo: unidad.video.titulo || 'Video de la unidad'
+            titulo: unidad.video.titulo || 'Video de la unidad',
+            referencia: unidad.video.referencia
         }));
     }
 
@@ -294,33 +317,12 @@
      * se desvanece antes de salir de pantalla para dejar el foco en los temas.
      */
     function iniciarDesvanecimientoIntro() {
+        // Se mantiene la visibilidad al 100% permanente para que los videos y la introducción no se desvanezcan al hacer scroll
         const intro = document.getElementById('introduccion');
         if (!intro) return;
-        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-        let pendiente = false;
-
-        const actualizar = () => {
-            pendiente = false;
-            const { top, height } = intro.getBoundingClientRect();
-            // Línea de referencia: donde empieza el contenido (debajo de la barra de navegación).
-            const referencia = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--u-nav-offset')) || REFERENCIA_POR_DEFECTO_PX;
-            const recorrido = height ? (referencia - top) / height : PROGRESO_MINIMO;
-            const progreso = Math.min(PROGRESO_MAXIMO, Math.max(PROGRESO_MINIMO, recorrido));
-
-            intro.style.opacity = String(OPACIDAD_MAXIMA - progreso);
-            intro.style.transform = `translateY(${-progreso * DESPLAZAMIENTO_INTRO_PX}px)`;
-            intro.classList.toggle('is-hidden', progreso >= PROGRESO_MAXIMO);
-        };
-
-        window.addEventListener('scroll', () => {
-            if (!pendiente) {
-                pendiente = true;
-                requestAnimationFrame(actualizar);
-            }
-        }, { passive: true });
-
-        actualizar();
+        intro.style.opacity = '1';
+        intro.style.transform = 'none';
+        intro.classList.remove('is-hidden');
     }
 
     // ---------- Arranque ----------

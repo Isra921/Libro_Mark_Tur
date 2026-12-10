@@ -2750,6 +2750,13 @@ footer {
             .btn-action-simulate {
                 width: 100%;
             }
+            .workbench-action-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .btn-action-simulate {
+                width: 100%;
+            }
         }
 
 /* ===== Ajuste académico: etiquetas decorativas sin colores chillantes (blanco) =====

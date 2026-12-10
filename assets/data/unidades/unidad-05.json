@@ -5,19 +5,15 @@
   "descripcion": "Evalúa el plan de mercadotecnia con base en la ruta crítica y mecanismos de control.",
   "lema": "Asignando recursos, ordenando tiempos y evaluando el desempeño comercial.",
   "duracion_horas": 16,
-
   "introduccion": [
-    "La elaboración de un plan de marketing no concluye cuando se eligen estrategias de producto, precio, distribución y promoción. Para que las decisiones se conviertan en resultados, es indispensable asignar recursos, ordenar las actividades en el tiempo, medir su desempeño y comunicar los hallazgos.",
-    "En particular, las empresas turísticas trabajan con servicios cuya demanda varía por temporada, acontecimientos locales, capacidad disponible y comportamiento del visitante; por ello, la planificación necesita ser flexible y verificable. Esta unidad aborda el presupuesto comercial, el método de la ruta crítica (CPM), los mecanismos de evaluación mediante KPIs y la elaboración del reporte ejecutivo de resultados."
+    "Esta fase de ejecución y control de un plan de marketing, es muy significativa ya que la aplicación de estrategias establece un valor dentro de este aunado a ello es muy importante considerar los recursos, tiempos y métricas."
   ],
-
   "video": {
     "titulo": "Video introductorio: Presupuesto, ruta crítica y control",
-    "url": "https://www.youtube-nocookie.com/embed/TY7s8suBuVc"
+    "url": "https://www.youtube-nocookie.com/embed/TY7s8suBuVc",
+    "referencia": "Salas Ramírez, I. (2026). Presupuesto, ruta crítica y control [Video]. YouTube."
   },
-
-  "recorrido": "Revisa los componentes de planeación financiera, secuenciación de proyectos, evaluación de KPIs y formulación de reportes ejecutivos, concluyendo con el simulador interactivo de gestión comercial.",
-
+  "recorrido": "Revisa los componentes de planeación financiera, secuenciación de proyectos, evaluación de KPIs y formulación de reportes ejecutivos, concluyendo con la actividad final interactiva de gestión comercial.",
   "temas": [
     {
       "numero": "5.1",
@@ -43,8 +39,8 @@
     },
     {
       "numero": "5.3",
-      "nombre": "Medidas y mecanismos de evaluación y control del plan de marketing",
-      "sintesis": "Diferencias entre medición, evaluación y control; KPI del embudo turístico, tableros de control y medidas correctivas.",
+      "nombre": "Mecanismos de control",
+      "sintesis": "Diferencias entre medición, evaluación y control; indicadores clave de las 5 etapas del embudo, frecuencia y medidas correctivas.",
       "url": "unidades/unidad-05/temas/tema-05-03.html",
       "icono": "fa-chart-line",
       "actividad": {
@@ -64,20 +60,19 @@
       }
     }
   ],
-
   "actividad_final": {
-    "nombre": "Simulador de Presupuesto, Ruta Crítica (CPM) y Tablero de Control: Caso Ecoturismo",
+    "nombre": "Actividad final: Presupuesto, Ruta Crítica (CPM) y Tablero de Control: Caso Ecoturismo",
     "descripcion": "Modela el presupuesto por objetivos y tareas, calcula la ruta crítica de lanzamiento y analiza desviaciones de KPIs en un tablero gerencial.",
     "url": "unidades/unidad-05/actividades/actividad-final.html"
   },
-
   "objetivo": "Evaluar el plan de mercadotecnia con base en la ruta crítica y mecanismos de control para optimizar la toma de decisiones gerenciales en turismo.",
-
   "competencias": [
     "Evalúa el plan de mercadotecnia con base en la ruta crítica."
   ],
-
   "material_apoyo": [
-    { "nombre": "Referencias bibliográficas de la unidad", "url": "unidades/unidad-05/referencias.html" }
+    {
+      "nombre": "Referencias bibliográficas de la unidad",
+      "url": "unidades/unidad-05/referencias.html"
+    }
   ]
 }
