@@ -340,3 +340,17 @@ body.u-body {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* ===== Ajuste académico: botón primario (Comenzar tema) visible y sin verde chillante ===== */
+.u-btn--primary {
+  background: color-mix(in srgb, #FFFFFF 12%, transparent) !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid color-mix(in srgb, #FFFFFF 55%, transparent) !important;
+  box-shadow: none !important;
+}
+.u-btn--primary:hover {
+  background: color-mix(in srgb, #FFFFFF 20%, transparent) !important;
+  color: #FFFFFF !important;
+}
+.u-btn--primary i { color: #FFFFFF !important; }
