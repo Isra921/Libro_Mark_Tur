@@ -21,7 +21,7 @@ function setU5Module(mod) {
     if (mod === 'cpm') {
         btnCpm?.classList.add('active');
         panel.innerHTML = `
-            <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#34d399;"><i class="fas fa-diagram-project"></i> Tabla 2. Red de actividades hipotética (Método CPM)</h4>
+            <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#FFFFFF;"><i class="fas fa-diagram-project"></i> Tabla 2. Red de actividades hipotética (Método CPM)</h4>
             <div style="overflow-x:auto;">
                 <table style="width:100%; font-size:0.85rem; border-collapse:collapse; color:#fff;">
                     <thead>
@@ -35,53 +35,53 @@ function setU5Module(mod) {
                         </tr>
                     </thead>
                     <tbody>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(239, 68, 68, 0.1);">
-                            <td style="padding:0.4rem; font-weight:700; color:#f87171;">A</td>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(231,217,166,0.08);">
+                            <td style="padding:0.4rem; font-weight:700; color:#E7D9A6;">A</td>
                             <td>Estudio breve de visitantes</td>
                             <td>3 días</td>
                             <td>—</td>
-                            <td style="color:#f87171; font-weight:700;">0 días</td>
-                            <td><span style="color:#f87171; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
+                            <td style="color:#E7D9A6; font-weight:700;">0 días</td>
+                            <td><span style="color:#E7D9A6; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
                         </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(239, 68, 68, 0.1);">
-                            <td style="padding:0.4rem; font-weight:700; color:#f87171;">B</td>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(231,217,166,0.08);">
+                            <td style="padding:0.4rem; font-weight:700; color:#E7D9A6;">B</td>
                             <td>Propuesta de valor y oferta</td>
                             <td>2 días</td>
                             <td>A</td>
-                            <td style="color:#f87171; font-weight:700;">0 días</td>
-                            <td><span style="color:#f87171; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
+                            <td style="color:#E7D9A6; font-weight:700;">0 días</td>
+                            <td><span style="color:#E7D9A6; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
                         </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(239, 68, 68, 0.1);">
-                            <td style="padding:0.4rem; font-weight:700; color:#f87171;">C</td>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(231,217,166,0.08);">
+                            <td style="padding:0.4rem; font-weight:700; color:#E7D9A6;">C</td>
                             <td>Fotografía y página de reservas</td>
                             <td>4 días</td>
                             <td>B</td>
-                            <td style="color:#f87171; font-weight:700;">0 días</td>
-                            <td><span style="color:#f87171; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
+                            <td style="color:#E7D9A6; font-weight:700;">0 días</td>
+                            <td><span style="color:#E7D9A6; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.4rem; font-weight:700;">D</td>
                             <td>Acuerdos con prestadores</td>
                             <td>3 días</td>
                             <td>B</td>
-                            <td style="color:#34d399; font-weight:700;">1 día</td>
-                            <td><span style="color:#34d399; font-size:0.75rem;">Con holgura (13 días)</span></td>
+                            <td style="color:#FFFFFF; font-weight:700;">1 día</td>
+                            <td><span style="color:#FFFFFF; font-size:0.75rem;">Con holgura (13 días)</span></td>
                         </tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(239, 68, 68, 0.1);">
-                            <td style="padding:0.4rem; font-weight:700; color:#f87171;">E</td>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.06); background:rgba(231,217,166,0.08);">
+                            <td style="padding:0.4rem; font-weight:700; color:#E7D9A6;">E</td>
                             <td>Validación y lanzamiento</td>
                             <td>2 días</td>
                             <td>C y D</td>
-                            <td style="color:#f87171; font-weight:700;">0 días</td>
-                            <td><span style="color:#f87171; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
+                            <td style="color:#E7D9A6; font-weight:700;">0 días</td>
+                            <td><span style="color:#E7D9A6; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
                         </tr>
-                        <tr style="background:rgba(239, 68, 68, 0.1);">
-                            <td style="padding:0.4rem; font-weight:700; color:#f87171;">F</td>
+                        <tr style="background:rgba(231,217,166,0.08);">
+                            <td style="padding:0.4rem; font-weight:700; color:#E7D9A6;">F</td>
                             <td>Monitoreo inicial de campaña</td>
                             <td>3 días</td>
                             <td>E</td>
-                            <td style="color:#f87171; font-weight:700;">0 días</td>
-                            <td><span style="color:#f87171; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
+                            <td style="color:#E7D9A6; font-weight:700;">0 días</td>
+                            <td><span style="color:#E7D9A6; font-size:0.75rem; font-weight:700;">CRÍTICA</span></td>
                         </tr>
                     </tbody>
                 </table>
@@ -93,7 +93,7 @@ function setU5Module(mod) {
     } else if (mod === 'kpi') {
         btnKpi?.classList.add('active');
         panel.innerHTML = `
-            <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#38bdf8;"><i class="fas fa-chart-line"></i> Tabla 3. Resultados ficticios al cierre de la campaña</h4>
+            <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#FFFFFF;"><i class="fas fa-chart-line"></i> Tabla 3. Resultados ficticios al cierre de la campaña</h4>
             <div style="overflow-x:auto;">
                 <table style="width:100%; font-size:0.85rem; border-collapse:collapse; color:#fff;">
                     <thead>
@@ -109,36 +109,36 @@ function setU5Module(mod) {
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.4rem; font-weight:700;">Reservas totales</td>
                             <td>80</td>
-                            <td style="font-weight:700; color:#fbbf24;">68</td>
-                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#fbbf24;"></span></td>
+                            <td style="font-weight:700; color:#E7D9A6;">68</td>
+                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#E7D9A6;"></span></td>
                             <td>Se alcanzó 85% de la meta</td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.4rem; font-weight:700;">Tasa de reserva web</td>
                             <td>4.0%</td>
-                            <td style="font-weight:700; color:#fbbf24;">3.2%</td>
-                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#fbbf24;"></span></td>
+                            <td style="font-weight:700; color:#E7D9A6;">3.2%</td>
+                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#E7D9A6;"></span></td>
                             <td>Revisar página y oferta (64 web + 4 teléfono sobre 2,000 sesiones)</td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.4rem; font-weight:700;">Costo por reserva</td>
                             <td>$470 máximo</td>
-                            <td style="font-weight:700; color:#f87171;">$550</td>
-                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#f87171;"></span></td>
+                            <td style="font-weight:700; color:#E7D9A6;">$550</td>
+                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#E7D9A6;"></span></td>
                             <td>Supera el límite previsto ($37,400 ÷ 68 = $550 MXN)</td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.4rem; font-weight:700;">Satisfacción del visitante</td>
                             <td>≥ 4.5/5</td>
-                            <td style="font-weight:700; color:#34d399;">4.6/5</td>
-                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#34d399;"></span></td>
+                            <td style="font-weight:700; color:#FFFFFF;">4.6/5</td>
+                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#FFFFFF;"></span></td>
                             <td>Experiencia favorable (supera la meta)</td>
                         </tr>
                         <tr>
                             <td style="padding:0.4rem; font-weight:700;">Presupuesto utilizado</td>
                             <td>≤ $37,400</td>
-                            <td style="font-weight:700; color:#34d399;">$37,400</td>
-                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#34d399;"></span></td>
+                            <td style="font-weight:700; color:#FFFFFF;">$37,400</td>
+                            <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#FFFFFF;"></span></td>
                             <td>Gasto dentro del límite aprobado</td>
                         </tr>
                     </tbody>
@@ -148,7 +148,7 @@ function setU5Module(mod) {
     } else if (mod === 'presupuesto') {
         btnPres?.classList.add('active');
         panel.innerHTML = `
-            <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#fbbf24;"><i class="fas fa-coins"></i> Tabla 1. Presupuesto de marketing hipotético</h4>
+            <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#E7D9A6;"><i class="fas fa-coins"></i> Tabla 1. Presupuesto de marketing hipotético</h4>
             <div style="overflow-x:auto;">
                 <table style="width:100%; font-size:0.85rem; border-collapse:collapse; color:#fff;">
                     <thead>
@@ -167,8 +167,8 @@ function setU5Module(mod) {
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);"><td>Correo y seguimiento</td><td>Atención y recordatorios</td><td style="text-align:right;">$2,000</td></tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);"><td>Medición e informes</td><td>Evaluar resultados</td><td style="text-align:right;">$2,000</td></tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.1); font-weight:700;"><td>Subtotal</td><td>Suma de actividades</td><td style="text-align:right;">$34,000</td></tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.1); color:#fbbf24;"><td>Contingencia (10%)</td><td>Reserva para ajustes</td><td style="text-align:right;">$3,400</td></tr>
-                        <tr style="font-weight:800; color:#34d399; font-size:0.95rem;"><td>TOTAL</td><td>Presupuesto autorizado</td><td style="text-align:right;">$37,400</td></tr>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.1); color:#E7D9A6;"><td>Contingencia (10%)</td><td>Reserva para ajustes</td><td style="text-align:right;">$3,400</td></tr>
+                        <tr style="font-weight:800; color:#FFFFFF; font-size:0.95rem;"><td>TOTAL</td><td>Presupuesto autorizado</td><td style="text-align:right;">$37,400</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -264,7 +264,7 @@ function actualizarResumenU5() {
     if (elPuntaje) {
         const calif = Math.round((correctos / 4) * 100);
         elPuntaje.textContent = `${calif}%`;
-        elPuntaje.style.color = calif >= 75 ? '#34d399' : (calif >= 50 ? '#fbbf24' : '#f87171');
+        elPuntaje.style.color = calif >= 75 ? '#FFFFFF' : (calif >= 50 ? '#E7D9A6' : '#E7D9A6');
     }
 }
 

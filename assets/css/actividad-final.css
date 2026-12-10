@@ -2807,3 +2807,84 @@ footer {
 .channel-info i {
   color: #FFFFFF;
 }
+
+/* Ajuste académico: simuladores y consola sin colores chillantes (blanco / amarillo tenue) */
+.console-body .log-info,
+.console-body .log-success,
+.console-body .log-header {
+  color: #FFFFFF;
+}
+.console-body .log-warning {
+  color: var(--amarillo-tenue);
+}
+.console-body .log-header {
+  font-weight: 700;
+}
+
+.btn-action-simulate,
+.toggle-btn.active,
+.btn-primary,
+.btn-evaluate {
+  background: color-mix(in srgb, #FFFFFF 14%, var(--surface));
+  color: #FFFFFF;
+  border: 1px solid color-mix(in srgb, #FFFFFF 55%, transparent);
+  box-shadow: none;
+}
+.btn-action-simulate:hover,
+.btn-primary:hover,
+.btn-evaluate:hover {
+  color: #FFFFFF;
+  background: color-mix(in srgb, #FFFFFF 22%, var(--surface));
+  box-shadow: none;
+}
+.btn-action-simulate i,
+.toggle-btn.active i,
+.btn-primary i,
+.btn-evaluate i {
+  color: #FFFFFF;
+}
+
+.node-badge {
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+  border-color: var(--border-color);
+  color: #FFFFFF;
+}
+.node-badge i {
+  color: #FFFFFF;
+}
+
+.td-val {
+  color: #FFFFFF !important;
+}
+
+.channel-packet,
+.channel-packet.active-right,
+.channel-packet.active-left {
+  background: #FFFFFF;
+  color: var(--bg-deep, #0b0f19);
+  box-shadow: 0 0 10px color-mix(in srgb, #FFFFFF 45%, transparent);
+}
+
+.console-dots span:nth-child(1),
+.console-dots span:nth-child(2),
+.console-dots span:nth-child(3) {
+  background: color-mix(in srgb, #FFFFFF 40%, transparent);
+}
+
+.scroll-to-top,
+.scroll-to-top.show,
+.scroll-to-top.visible {
+  background: color-mix(in srgb, #FFFFFF 14%, var(--surface));
+  color: #FFFFFF;
+  border: 1px solid color-mix(in srgb, #FFFFFF 55%, transparent);
+  box-shadow: none;
+}
+
+.u-footer a {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+input[type="range"] {
+  accent-color: #FFFFFF !important;
+}

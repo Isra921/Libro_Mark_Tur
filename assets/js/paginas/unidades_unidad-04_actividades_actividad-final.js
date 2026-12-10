@@ -39,12 +39,12 @@ function actualizarMediosU4() {
     if (badgeBudget) {
         if (sum === 100) {
             badgeBudget.innerHTML = '<i class="fas fa-check"></i> Asignación: 100% ($10,000 MXN)';
-            badgeBudget.style.borderColor = '#10b981';
-            badgeBudget.style.color = '#34d399';
+            badgeBudget.style.borderColor = '#FFFFFF';
+            badgeBudget.style.color = '#FFFFFF';
         } else {
             badgeBudget.innerHTML = `<i class="fas fa-triangle-exclamation"></i> Suma: ${sum}% (Ajustar a 100%)`;
-            badgeBudget.style.borderColor = '#f59e0b';
-            badgeBudget.style.color = '#f59e0b';
+            badgeBudget.style.borderColor = '#E7D9A6';
+            badgeBudget.style.color = '#E7D9A6';
         }
     }
 
@@ -89,7 +89,7 @@ function actualizarMediosU4() {
     const elCpa = document.getElementById('mU4Cpa');
     if (elCpa) {
         elCpa.textContent = `$${costoPorReserva.toFixed(2)} MXN`;
-        elCpa.style.color = costoPorReserva <= 340 ? '#34d399' : (costoPorReserva <= 450 ? '#fbbf24' : '#f87171');
+        elCpa.style.color = costoPorReserva <= 340 ? '#FFFFFF' : (costoPorReserva <= 450 ? '#E7D9A6' : '#E7D9A6');
     }
 
     const nodeRes = document.getElementById('u4NodeReservas');
@@ -196,7 +196,7 @@ function actualizarResumenU4() {
     if (elPuntaje) {
         const calif = Math.round((correctos / 4) * 100);
         elPuntaje.textContent = `${calif}%`;
-        elPuntaje.style.color = calif >= 75 ? '#34d399' : (calif >= 50 ? '#fbbf24' : '#f87171');
+        elPuntaje.style.color = calif >= 75 ? '#FFFFFF' : (calif >= 50 ? '#E7D9A6' : '#E7D9A6');
     }
 }
 

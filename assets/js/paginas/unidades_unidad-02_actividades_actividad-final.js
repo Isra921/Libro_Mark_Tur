@@ -83,19 +83,19 @@ function actualizarSimulacionU2() {
     const elMargen = document.getElementById('mU2MargenUnit');
     if (elMargen) {
         elMargen.textContent = `$${margenContribucionUnit.toLocaleString('es-MX', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} (${margenPct.toFixed(1)}%)`;
-        elMargen.style.color = margenContribucionUnit > 400 ? '#34d399' : (margenContribucionUnit > 0 ? '#fbbf24' : '#f87171');
+        elMargen.style.color = margenContribucionUnit > 400 ? '#FFFFFF' : (margenContribucionUnit > 0 ? '#E7D9A6' : '#E7D9A6');
     }
 
     const elPunto = document.getElementById('mU2PuntoEq');
     if (elPunto) {
         elPunto.textContent = puntoEquilibrioPax > 2000 ? 'Inviable (Déficit)' : `${puntoEquilibrioPax} pasajeros`;
-        elPunto.style.color = puntoEquilibrioPax <= CAPACIDAD_MAXIMA_PAX ? '#38bdf8' : '#f87171';
+        elPunto.style.color = puntoEquilibrioPax <= CAPACIDAD_MAXIMA_PAX ? '#FFFFFF' : '#E7D9A6';
     }
 
     const elOcupacion = document.getElementById('mU2Ocupacion');
     if (elOcupacion) {
         elOcupacion.textContent = tasaOcupacion > 100 ? `${tasaOcupacion.toFixed(1)}% (Sobrecapacidad)` : `${tasaOcupacion.toFixed(1)}% de flota`;
-        elOcupacion.style.color = tasaOcupacion <= 80 ? '#a78bfa' : (tasaOcupacion <= 100 ? '#fbbf24' : '#f87171');
+        elOcupacion.style.color = tasaOcupacion <= 80 ? '#FFFFFF' : (tasaOcupacion <= 100 ? '#E7D9A6' : '#E7D9A6');
     }
 
     // Topología Badge
@@ -104,16 +104,16 @@ function actualizarSimulacionU2() {
     if (elBadge && elPaxNode) {
         if (puntoEquilibrioPax <= CAPACIDAD_MAXIMA_PAX && margenContribucionUnit > 0) {
             elBadge.className = 'node-badge';
-            elBadge.style.background = 'color-mix(in srgb, #10b981 20%, transparent)';
-            elBadge.style.borderColor = '#10b981';
-            elBadge.style.color = '#34d399';
+            elBadge.style.background = 'color-mix(in srgb, #FFFFFF 20%, transparent)';
+            elBadge.style.borderColor = '#FFFFFF';
+            elBadge.style.color = '#FFFFFF';
             elBadge.innerHTML = '<i class="fas fa-circle-check"></i> Viable Operativamente';
             elPaxNode.textContent = `${puntoEquilibrioPax} pax / mes necesarios`;
         } else {
             elBadge.className = 'node-badge';
-            elBadge.style.background = 'color-mix(in srgb, #ef4444 20%, transparent)';
-            elBadge.style.borderColor = '#ef4444';
-            elBadge.style.color = '#f87171';
+            elBadge.style.background = 'color-mix(in srgb, #E7D9A6 20%, transparent)';
+            elBadge.style.borderColor = '#E7D9A6';
+            elBadge.style.color = '#E7D9A6';
             elBadge.innerHTML = '<i class="fas fa-triangle-exclamation"></i> Inviable / Pérdidas';
             elPaxNode.textContent = 'Excede la capacidad de flota (280 pax)';
         }
@@ -130,8 +130,7 @@ function proyectarEscenarioU2() {
     if (statusBadge) statusBadge.classList.add('transmitting');
     if (statusText) statusText.textContent = 'Calculando equilibrio y rentabilidad...';
 
-    logToConsole('
->>> SIMULANDO ESCENARIO COMERCIAL: RUTAS DEL CENTRO', 'header');
+    logToConsole('\n>>> SIMULANDO ESCENARIO COMERCIAL: RUTAS DEL CENTRO', 'header');
 
     setTimeout(() => {
         logToConsole('[PASO 1] Ponderando ingresos brutos según canal directo vs comisión OTA...', 'info');
@@ -220,7 +219,7 @@ function actualizarResumenU2() {
     if (elPuntaje) {
         const calif = Math.round((correctos / 4) * 100);
         elPuntaje.textContent = `${calif}%`;
-        elPuntaje.style.color = calif >= 75 ? '#34d399' : (calif >= 50 ? '#fbbf24' : '#f87171');
+        elPuntaje.style.color = calif >= 75 ? '#FFFFFF' : (calif >= 50 ? '#E7D9A6' : '#E7D9A6');
     }
 }
 
