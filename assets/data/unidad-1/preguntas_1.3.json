@@ -1,6 +1,6 @@
 [
   {
-    "pregunta": "¿A qué se refiere la característica de 'inseparabilidad' en los servicios turísticos?",
+    "pregunta": "¿A qué se refiere la característica de \"inseparabilidad\" en los servicios turísticos?",
     "opciones": [
       "A que la producción y el consumo del servicio ocurren simultáneamente en presencia del cliente.",
       "A que el boleto de avión y la reservación de hotel deben comprarse siempre juntos.",
@@ -11,7 +11,7 @@
     "explicacion": "El cliente experimenta el servicio al mismo tiempo que el personal lo brinda; no hay margen de almacenamiento ni inspección previa."
   },
   {
-    "pregunta": "¿Qué consecuencia directa tiene la 'caducidad' en las empresas turísticas?",
+    "pregunta": "¿Qué consecuencia directa tiene la \"caducidad\" en las empresas turísticas?",
     "opciones": [
       "Los servicios no se pueden almacenar; una habitación o un asiento no vendido hoy es ingreso perdido para siempre.",
       "Los alimentos de los restaurantes deben tirarse a la basura cada dos horas obligatoriamente.",
@@ -101,12 +101,12 @@
   {
     "pregunta": "¿Cuál de los siguientes es un ejemplo de objetivo SMART para un hotel?",
     "opciones": [
-      "Aumentar la ocupación anual del 65% al 75% en los próximos 12 meses.",
+      "Aumentar la ocupación anual del 65 % al 75 % en los próximos 12 meses.",
       "Ser el hotel más bonito y agradable de todo el continente.",
       "Intentar vender más habitaciones en algún momento del año.",
       "Hacer que todos los huéspedes estén muy felices siempre."
     ],
-    "respuesta_correcta": "Aumentar la ocupación anual del 65% al 75% en los próximos 12 meses.",
-    "explicacion": "Es específico (ocupación), medible (del 65% al 75%), alcanzable, relevante y temporal (12 meses)."
+    "respuesta_correcta": "Aumentar la ocupación anual del 65 % al 75 % en los próximos 12 meses.",
+    "explicacion": "Es específico (ocupación), medible (del 65 % al 75 %), alcanzable, relevante y temporal (12 meses)."
   }
 ]

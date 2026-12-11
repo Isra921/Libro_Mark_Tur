@@ -53,7 +53,7 @@
     "type": "opcion_multiple",
     "question": "¿Por qué se conservan en el FODA los mismos factores utilizados en la MEFE y la MEFI?",
     "options": [
-      "Para que exista continuidad entre diagnóstico y propuesta y se pueda explicar por qué aparece cada estrategia.",
+      "Para que exista continuidad entre diagnóstico y propuesta, y se pueda explicar por qué aparece cada estrategia.",
       "Porque la matriz TOWS no admite más de seis factores.",
       "Para obtener una calificación ponderada idéntica a la de la MEFE.",
       "Porque los factores externos no pueden cambiar durante un año."

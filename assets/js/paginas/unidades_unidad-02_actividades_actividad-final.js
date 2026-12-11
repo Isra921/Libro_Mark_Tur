@@ -60,7 +60,11 @@ function actualizarSimulacionU2() {
     if (canalLabel) canalLabel.textContent = `${Math.round(pctDirecto * 100)}% directo / ${Math.round(pctOta * 100)}% OTAs (18% com.)`;
 
     const nodeChannel = document.getElementById('u2NodeChannel');
-    if (nodeChannel) nodeChannel.textContent = `CANAL: ${Math.round(pctDirecto * 100)}% directo / ${Math.round(pctOta * 100)}% OTAs`;
+    if (nodeChannel) nodeChannel.textContent = `CANAL: ${Math.round(pctDirecto * 100)}\u202F% directo / ${Math.round(pctOta * 100)}\u202F% OTAs`;
+
+    const comisionMedia = (pctOta * comisionOtaPct * 100).toFixed(1);
+    const elCom = document.getElementById('u2ComisionPonderada');
+    if (elCom) elCom.textContent = `Comisión media ponderada: ${comisionMedia}\u202F%`;
 
     const ingresoNetoPonderado = (precio * pctDirecto) + (precio * (1 - comisionOtaPct) * pctOta);
     const margenContribucionUnit = ingresoNetoPonderado - costoVar;

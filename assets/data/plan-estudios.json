@@ -1,5 +1,5 @@
 {
-  "titulo": "Plan de Estudios",
+  "titulo": "Plan de estudios",
   "boton_cerrar": "Cerrar ventana",
   "archivo_pdf": "assets/docs/plan-de-estudios-plan-de-marketing.pdf",
   "datos_generales": {
@@ -20,8 +20,8 @@
     "horas_autonomo_semana": "20.0 h / semestre",
     "horas_totales": "72.0 h"
   },
-  "proposito": "Evalúa planes de marketing de diversos productos turísticos, con base en la investigación de mercados y la mezcla de mercadotecnia.",
-  "intencion_educativa": "La unidad de aprendizaje contribuye al perfil de egreso de la Licenciatura en Turismo con el desarrollo de las habilidades de administración y diseño de productos turísticos basados en la investigación de mercados y la mezcla de mercadotecnia. Asimismo, fomenta el liderazgo y la toma de decisiones de comercialización en empresas turísticas. Se relaciona de manera antecedente con Administración y fundamentos de mercadotecnia, Investigación de mercados turísticos y Comercialización de productos turísticos. De forma lateral con Diseño de productos turísticos alternativos y de manera consecuente con Comunicación integral y Marketing digital.",
+  "proposito": "Evalúa planes de marketing de diversos productos turísticos con base en la investigación de mercados y la mezcla de mercadotecnia.",
+  "intencion_educativa": "La unidad de aprendizaje contribuye al perfil de egreso de la Licenciatura en Turismo con el desarrollo de las habilidades de administración y diseño de productos turísticos basados en la investigación de mercados y la mezcla de mercadotecnia. Asimismo, fomenta el liderazgo y la toma de decisiones de comercialización en empresas turísticas. Se relaciona de manera antecedente con Administración y fundamentos de mercadotecnia, Investigación de mercados turísticos y Comercialización de productos turísticos, de forma lateral con Diseño de productos turísticos alternativos y de manera consecuente con Comunicación integral y Marketing digital.",
   "unidades_tematicas": [
     {
       "numero": "I",
@@ -31,10 +31,10 @@
       "horas_autonomo": "2.0 h",
       "temas": [
         "1.1 Fundamentos de plan de marketing.",
-        "1.2 Encuadre basado en las notas metodológicas de Organización Mundial del Turismo (OMT)",
-        "1.3 Empresa turística (Características, Fijación de metas y objetivos, Filosofía empresarial: misión, visión y valores)",
-        "1.4 Análisis de la oferta y la demanda",
-        "1.5 El enfoque industrial del turismo"
+        "1.2 Encuadre basado en las notas metodológicas de Organización Mundial del Turismo (OMT).",
+        "1.3 Empresa turística (características, fijación de metas y objetivos, filosofía empresarial: misión, visión y valores).",
+        "1.4 Análisis de la oferta y la demanda.",
+        "1.5 El enfoque industrial del turismo."
       ]
     },
     {
@@ -44,9 +44,9 @@
       "horas_docente": "18.0 h (9.0 T / 9.0 P)",
       "horas_autonomo": "3.0 h",
       "temas": [
-        "2.1 Segmento de mercado meta y perfil del consumidor",
-        "2.2 Elementos de la mezcla de mercadotecnia (Producto Turístico según OMT, Precio según punto de equilibrio, Branding y posicionamiento, Comunicación integral)",
-        "2.3 Pronósticos de ventas para el primer año de operación (Canales directos e indirectos, ecommerce)"
+        "2.1 Segmento de mercado meta y perfil del consumidor.",
+        "2.2 Elementos de la mezcla de mercadotecnia (producto turístico según OMT, precio según punto de equilibrio, branding y posicionamiento, comunicación integral).",
+        "2.3 Pronósticos de ventas para el primer año de operación (canales directos e indirectos, ecommerce)."
       ]
     },
     {
@@ -56,12 +56,12 @@
       "horas_docente": "16.0 h (8.0 T / 8.0 P)",
       "horas_autonomo": "5.0 h",
       "temas": [
-        "3.1 Análisis del entorno (Interno y Externo)",
-        "3.2 Matriz de Evaluación de Factores Externos (MEFE) y Factores Internos (MEFI)",
-        "3.3 Matriz de Fortalezas, Oportunidades, Debilidades y Amenazas (FODA)",
-        "3.4 Matriz de Boston Consulting Group (BCG)",
-        "3.5 Matriz Producto/Mercado o Vector de crecimiento (ANSOFF)",
-        "3.6 Matriz del Perfil Competitivo (MPC)"
+        "3.1 Análisis del entorno (interno y externo).",
+        "3.2 Matriz de Evaluación de Factores Externos (MEFE) y Factores Internos (MEFI).",
+        "3.3 Matriz de Fortalezas, Oportunidades, Debilidades y Amenazas (FODA).",
+        "3.4 Matriz de Boston Consulting Group (BCG).",
+        "3.5 Matriz Producto/Mercado o Vector de crecimiento (ANSOFF).",
+        "3.6 Matriz del Perfil Competitivo (MPC)."
       ]
     },
     {
@@ -71,29 +71,29 @@
       "horas_docente": "14.0 h (6.0 T / 8.0 P)",
       "horas_autonomo": "5.0 h",
       "temas": [
-        "4.1 Investigación de mercados",
-        "4.2 Formulación e implementación de estrategias del Plan de Marketing (Mejora continua de producto, precio, promoción y plaza)",
-        "4.3 Aplicación de tácticas para cada estrategia del Plan de Marketing",
-        "4.4 Comunicación integral del marketing (CIM: Medios digitales vs analógicos, selección de medios, inbound, symbiotic y social marketing)",
-        "4.5 Plan de medios (Objetivos y Metas)"
+        "4.1 Investigación de mercados.",
+        "4.2 Formulación e implementación de estrategias del Plan de Marketing (mejora continua de producto, precio, promoción y plaza).",
+        "4.3 Aplicación de tácticas para cada estrategia del Plan de Marketing.",
+        "4.4 Comunicación integral del marketing (CIM: medios digitales vs. analógicos, selección de medios, inbound, symbiotic y social marketing).",
+        "4.5 Plan de medios (objetivos y metas)."
       ]
     },
     {
       "numero": "V",
-      "titulo": "Presupuesto, ruta crítica, mecanismos de evaluación y control del Plan de Marketing",
+      "titulo": "Presupuesto, ruta crítica, mecanismos de evaluación y control del plan de marketing",
       "competencia": "Evalúa el plan de mercadotecnia con base en la ruta crítica.",
       "horas_docente": "16.0 h (8.0 T / 8.0 P)",
       "horas_autonomo": "5.0 h",
       "temas": [
-        "5.1 Presupuesto",
-        "5.2 Ruta crítica",
-        "5.3 Medidas y mecanismos de evaluación y control del Plan de Marketing",
-        "5.4 Reporte ejecutivo (Presentación y Conclusiones)"
+        "5.1 Presupuesto.",
+        "5.2 Ruta crítica.",
+        "5.3 Medidas y mecanismos de evaluación y control del plan de marketing.",
+        "5.4 Reporte ejecutivo (presentación y conclusiones)."
       ]
     }
   ],
   "evaluacion": [
-    "Evaluación diagnóstica (Saberes previamente adquiridos)",
+    "Evaluación diagnóstica (saberes previamente adquiridos)",
     "Portafolio de evidencias: Reporte de indagación",
     "Proyecto integrador (Fase 1: Clasificación OMT, Fase 2: Filosofía y mezcla promocional, Fase 3: Matrices estratégicas, Fase 4: Procesos, distribución y precios, Fase 5: Presupuesto y proyección de ventas)",
     "Organizadores gráficos y exposiciones",

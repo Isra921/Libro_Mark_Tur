@@ -585,7 +585,7 @@
             font-size: 1.1rem;
             margin-bottom: 20px;
             line-height: 1.5;
-            text-align: justify;
+            text-align: left;
         }
 
         .options {
@@ -955,7 +955,7 @@
     max-width: 920px;
     margin: 0 0 16px;
     line-height: 1.65;
-    text-align: justify;
+    text-align: left;
     text-justify: inter-word;
     hyphens: auto;
 }
