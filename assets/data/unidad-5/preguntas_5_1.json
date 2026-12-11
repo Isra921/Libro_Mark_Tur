@@ -66,7 +66,7 @@
     "explicacion": "La suma de las 7 actividades promocionales da un subtotal de $34,000 MXN."
   },
   {
-    "pregunta": "¿Cuánto representa el monto de contingencia (10%) y cuál es el presupuesto total autorizado en el ejemplo ecoturístico?",
+    "pregunta": "¿Cuánto representa el monto de contingencia (10 %) y cuál es el presupuesto total autorizado en el ejemplo ecoturístico?",
     "opciones": [
       "$3,400 MXN de contingencia, sumando un total autorizado de $37,400 MXN.",
       "$3,000 MXN de contingencia, sumando un total autorizado de $33,000 MXN.",
@@ -74,7 +74,7 @@
       "$10,000 MXN de contingencia, sumando un total autorizado de $44,000 MXN."
     ],
     "respuesta_correcta": "$3,400 MXN de contingencia, sumando un total autorizado de $37,400 MXN.",
-    "explicacion": "El 10% de contingencia ($3,400 MXN) sobre el subtotal ($34,000 MXN) integra el total autorizado de $37,400 MXN."
+    "explicacion": "El 10 % de contingencia ($3,400 MXN) sobre el subtotal ($34,000 MXN) integra el total autorizado de $37,400 MXN."
   },
   {
     "pregunta": "Si se proyectan 80 reservas a $1,250 MXN cada una, ¿cuál es el ingreso estimado y el margen de contribución con un costo variable de $650 MXN?",

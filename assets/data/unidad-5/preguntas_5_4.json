@@ -11,7 +11,7 @@
     "explicacion": "El reporte ejecutivo prioriza hallazgos clave, implicaciones financieras y decisiones sobre el detalle técnico."
   },
   {
-    "pregunta": "¿Cómo pueden abordarse 'reporte ejecutivo', 'presentación' y 'conclusiones' según la unidad (IPN, 2022)?",
+    "pregunta": "¿Cómo pueden abordarse \"reporte ejecutivo\", \"presentación\" y \"conclusiones\" según la unidad (IPN, 2022)?",
     "opciones": [
       "Pueden integrarse en un solo documento o exposición con información comprobable y coherente entre sí.",
       "Deben mantenerse como tres materias independientes que nunca deben cruzarse.",
@@ -46,13 +46,13 @@
   {
     "pregunta": "En el ejemplo de síntesis ejecutiva ecoturística, ¿cuál fue el resultado de cumplimiento de reservas y de gasto?",
     "opciones": [
-      "Consiguió 68 de las 80 reservas previstas (85% de cumplimiento) y el gasto respetó el límite aprobado ($37,400 MXN).",
-      "Consiguió 80 de las 80 reservas y superó el presupuesto autorizado en un 20%.",
-      "Consiguió sólo 30 reservas y devolvió el 50% del dinero asignado a la campaña.",
+      "Consiguió 68 de las 80 reservas previstas (85 % de cumplimiento) y el gasto respetó el límite aprobado ($37,400 MXN).",
+      "Consiguió 80 de las 80 reservas y superó el presupuesto autorizado en un 20 %.",
+      "Consiguió sólo 30 reservas y devolvió el 50 % del dinero asignado a la campaña.",
       "Consiguió 100 reservas duplicando el presupuesto asignado originalmente."
     ],
-    "respuesta_correcta": "Consiguió 68 de las 80 reservas previstas (85% de cumplimiento) y el gasto respetó el límite aprobado ($37,400 MXN).",
-    "explicacion": "Se cumplió el 85% de las reservas y el presupuesto gastado no excedió el límite aprobado de $37,400 MXN."
+    "respuesta_correcta": "Consiguió 68 de las 80 reservas previstas (85 % de cumplimiento) y el gasto respetó el límite aprobado ($37,400 MXN).",
+    "explicacion": "Se cumplió el 85 % de las reservas y el presupuesto gastado no excedió el límite aprobado de $37,400 MXN."
   },
   {
     "pregunta": "¿Qué desviación financiera se presentó en el costo por reserva de la síntesis ejecutiva?",

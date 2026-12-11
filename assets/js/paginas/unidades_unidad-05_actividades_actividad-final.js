@@ -111,12 +111,12 @@ function setU5Module(mod) {
                             <td>80</td>
                             <td style="font-weight:700; color:#E7D9A6;">68</td>
                             <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#E7D9A6;"></span></td>
-                            <td>Se alcanzó 85% de la meta</td>
+                            <td>Se alcanzó 85 % de la meta</td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.4rem; font-weight:700;">Tasa de reserva web</td>
-                            <td>4.0%</td>
-                            <td style="font-weight:700; color:#E7D9A6;">3.2%</td>
+                            <td>4.0 %</td>
+                            <td style="font-weight:700; color:#E7D9A6;">3.2 %</td>
                             <td><span style="display:inline-block; width:10px; height:10px; border-radius:50%; background:#E7D9A6;"></span></td>
                             <td>Revisar página y oferta (64 web + 4 teléfono sobre 2,000 sesiones)</td>
                         </tr>
@@ -167,7 +167,7 @@ function setU5Module(mod) {
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);"><td>Correo y seguimiento</td><td>Atención y recordatorios</td><td style="text-align:right;">$2,000</td></tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);"><td>Medición e informes</td><td>Evaluar resultados</td><td style="text-align:right;">$2,000</td></tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.1); font-weight:700;"><td>Subtotal</td><td>Suma de actividades</td><td style="text-align:right;">$34,000</td></tr>
-                        <tr style="border-bottom:1px solid rgba(255,255,255,0.1); color:#E7D9A6;"><td>Contingencia (10%)</td><td>Reserva para ajustes</td><td style="text-align:right;">$3,400</td></tr>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.1); color:#E7D9A6;"><td>Contingencia (10 %)</td><td>Reserva para ajustes</td><td style="text-align:right;">$3,400</td></tr>
                         <tr style="font-weight:800; color:#FFFFFF; font-size:0.95rem;"><td>TOTAL</td><td>Presupuesto autorizado</td><td style="text-align:right;">$37,400</td></tr>
                     </tbody>
                 </table>
@@ -210,7 +210,7 @@ function simularAuditoriaU5() {
     setTimeout(() => {
         logToConsole('[DICTAMEN CPM] Ruta crítica A–B–C–E–F = 14 días laborales sin retrasos.', 'success');
         logToConsole('[HOLGURA EVALUADA] Actividad D cuenta con 1 día de holgura total respecto a la red.', 'info');
-        logToConsole('[DESVIACIÓN DETECTADA] Cumplimiento de reservas: 85% (68 de 80) elevó el costo por reserva a $550 MXN (meta: $470).', 'warning');
+        logToConsole('[DESVIACIÓN DETECTADA] Cumplimiento de reservas: 85 % (68 de 80) elevó el costo por reserva a $550 MXN (meta: $470).', 'warning');
         logToConsole('[CALIDAD PROBADA] Satisfacción del visitante: 4.6/5 puntos (meta: ≥ 4.5). Experiencia favorable.', 'success');
         logToConsole('[RECOMENDACIÓN EJECUTIVA] Mantener atributos de satisfacción del recorrido y revisar usabilidad y proceso digital de reservas antes de incrementar publicidad.', 'header');
 
@@ -237,13 +237,23 @@ function responderRetoU5(btn, id, esCorrecta, feedback) {
     const fb = parent.querySelector('.feedback-banner');
     if (fb) {
         fb.hidden = false;
-        fb.className = `feedback-banner ${esCorrecta ? 'feedback-correct' : 'feedback-incorrect'}`;
+        fb.className = `feedback-banner show ${esCorrecta ? 'success' : 'error'}`;
         const icon = fb.querySelector('.feedback-icon');
         if (icon) icon.innerHTML = esCorrecta ? '<i class="fas fa-circle-check"></i>' : '<i class="fas fa-triangle-exclamation"></i>';
         const txt = fb.querySelector('.feedback-text');
         if (txt) txt.innerHTML = `<strong>${esCorrecta ? '¡Decisión acertada!' : 'Decisión incorrecta:'}</strong> ${feedback}`;
     }
 
+    actualizarResumenU5();
+}
+
+function reiniciarRetosU5() {
+    Object.keys(u5State).forEach(k => { u5State[k] = null; });
+    document.querySelectorAll('.challenge-item .option-btn').forEach(b => b.classList.remove('correct', 'incorrect'));
+    document.querySelectorAll('.challenge-item .feedback-banner').forEach(fb => {
+        fb.hidden = true;
+        fb.className = 'feedback-banner';
+    });
     actualizarResumenU5();
 }
 
@@ -263,7 +273,7 @@ function actualizarResumenU5() {
     const elPuntaje = document.getElementById('u5PuntajeFinal');
     if (elPuntaje) {
         const calif = Math.round((correctos / 4) * 100);
-        elPuntaje.textContent = `${calif}%`;
+        elPuntaje.textContent = `${calif} %`;
         elPuntaje.style.color = calif >= 75 ? '#FFFFFF' : (calif >= 50 ? '#E7D9A6' : '#E7D9A6');
     }
 }

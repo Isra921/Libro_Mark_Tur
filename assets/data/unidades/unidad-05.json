@@ -6,7 +6,7 @@
   "lema": "Asignando recursos, ordenando tiempos y evaluando el desempeño comercial.",
   "duracion_horas": 16,
   "introduccion": [
-    "Esta fase de ejecución y control de un plan de marketing, es muy significativa ya que la aplicación de estrategias establece un valor dentro de este aunado a ello es muy importante considerar los recursos, tiempos y métricas."
+    "Esta fase de ejecución y control de un plan de marketing es muy significativa, ya que la aplicación de estrategias establece un valor dentro de éste; aunado a ello, es muy importante considerar los recursos, tiempos y métricas."
   ],
   "video": {
     "titulo": "Video introductorio: Presupuesto, ruta crítica y control",
@@ -61,7 +61,7 @@
     }
   ],
   "actividad_final": {
-    "nombre": "Actividad final: Presupuesto, Ruta Crítica (CPM) y Tablero de Control: Caso Ecoturismo",
+    "nombre": "Actividad final: Presupuesto, Ruta Crítica y Control Gerencial; Ecoturismo",
     "descripcion": "Modela el presupuesto por objetivos y tareas, calcula la ruta crítica de lanzamiento y analiza desviaciones de KPIs en un tablero gerencial.",
     "url": "unidades/unidad-05/actividades/actividad-final.html"
   },

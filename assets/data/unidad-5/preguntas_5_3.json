@@ -14,7 +14,7 @@
     "pregunta": "En servicios turísticos, ¿por qué es importante combinar resultados comerciales con indicadores operativos y de calidad?",
     "opciones": [
       "Porque si las ventas crecen pero aumentan quejas por sobrecupo o mala atención, la ganancia aparente perjudica la reputación.",
-      "Porque los reglamentos de hotelería exigen no superar el 50% de ocupación.",
+      "Porque los reglamentos de hotelería exigen no superar el 50 % de ocupación.",
       "Porque los indicadores de calidad sustituyen los reportes de ingresos contables.",
       "Porque la satisfacción del cliente no influye en la continuidad del negocio."
     ],
@@ -25,7 +25,7 @@
     "pregunta": "¿Qué criterio debe seguirse al seleccionar los indicadores del plan turístico?",
     "opciones": [
       "Seleccionar pocos KPI que representen el embudo completo: alcance, conversión en reservas, eficiencia del gasto y satisfacción.",
-      "Recolectar cientos de variables secundarias aunque no se analicen.",
+      "Recolectar cientos de variables secundarias, aunque no se analicen.",
       "Monitorear únicamente las visualizaciones en redes sociales sin revisar ventas.",
       "Medir exclusivamente los egresos de combustible de las camionetas de transporte."
     ],
@@ -35,13 +35,13 @@
   {
     "pregunta": "En la campaña ecoturística, la meta era de 80 reservas y se alcanzaron 68. ¿Cuál fue el cumplimiento?",
     "opciones": [
-      "Se alcanzó el 85% de la meta (68 de 80 reservas).",
-      "Se alcanzó el 100% de la meta prevista.",
-      "Se alcanzó el 50% de la meta proyectada.",
-      "Se superó la meta alcanzando un 115% de ventas."
+      "Se alcanzó el 85 % de la meta (68 de 80 reservas).",
+      "Se alcanzó el 100 % de la meta prevista.",
+      "Se alcanzó el 50 % de la meta proyectada.",
+      "Se superó la meta alcanzando un 115 % de ventas."
     ],
-    "respuesta_correcta": "Se alcanzó el 85% de la meta (68 de 80 reservas).",
-    "explicacion": "68 reservas conseguidas entre 80 proyectadas representa un 85% de cumplimiento de la meta."
+    "respuesta_correcta": "Se alcanzó el 85 % de la meta (68 de 80 reservas).",
+    "explicacion": "68 reservas conseguidas entre 80 proyectadas representa un 85 % de cumplimiento de la meta."
   },
   {
     "pregunta": "¿Cuál fue el costo por reserva real obtenido en la campaña ecoturística y cómo se interpreta frente a la meta?",
@@ -66,15 +66,15 @@
     "explicacion": "El 4.6/5 demuestra que el producto ofrecido es satisfactorio y que el visitante vivió una experiencia de valor."
   },
   {
-    "pregunta": "Si hubo 2,000 sesiones web y la tasa de reserva fue de 3.2%, ¿cuántas reservas provinieron de la página y cuántas por teléfono?",
+    "pregunta": "Si hubo 2,000 sesiones web y la tasa de reserva fue de 3.2 %, ¿cuántas reservas provinieron de la página y cuántas por teléfono?",
     "opciones": [
-      "64 reservas en línea (2,000 x 3.2%) y 4 restantes procedentes de atención telefónica.",
+      "64 reservas en línea (2,000 x 3.2 %) y 4 restantes procedentes de atención telefónica.",
       "68 reservas en línea y ninguna por atención telefónica.",
       "32 reservas en línea y 36 por atención telefónica.",
       "50 reservas en línea y 18 por mostrador presencial."
     ],
-    "respuesta_correcta": "64 reservas en línea (2,000 x 3.2%) y 4 restantes procedentes de atención telefónica.",
-    "explicacion": "2,000 sesiones al 3.2% dan 64 reservas directas en la web; las 4 restantes para completar 68 llegaron por teléfono."
+    "respuesta_correcta": "64 reservas en línea (2,000 x 3.2 %) y 4 restantes procedentes de atención telefónica.",
+    "explicacion": "2,000 sesiones al 3.2 % dan 64 reservas directas en la web; las 4 restantes para completar 68 llegaron por teléfono."
   },
   {
     "pregunta": "¿Qué información reúne el tablero de control semanal recomendado?",
@@ -88,14 +88,14 @@
     "explicacion": "Reúne indicadores comerciales y de servicio con el mismo periodo y responsables para detectar desviaciones a tiempo."
   },
   {
-    "pregunta": "¿Qué son los 'umbrales y medidas correctivas' en el mecanismo de control?",
+    "pregunta": "¿Qué son los \"umbrales y medidas correctivas\" en el mecanismo de control?",
     "opciones": [
-      "Criterios de alerta (ej. conversión < 3.5% en dos revisiones) para actuar examinando página o formularios antes de gastar más.",
+      "Criterios de alerta (ej. conversión < 3.5 % en dos revisiones) para actuar examinando página o formularios antes de gastar más.",
       "Límites de crédito bancario que no pueden sobrepasarse en la operación.",
       "Horarios máximos de check-in permitidos a los viajeros en el hotel.",
       "Precios mínimos fijados obligatoriamente por la Secretaría de Turismo."
     ],
-    "respuesta_correcta": "Criterios de alerta (ej. conversión < 3.5% en dos revisiones) para actuar examinando página o formularios antes de gastar más.",
+    "respuesta_correcta": "Criterios de alerta (ej. conversión < 3.5 % en dos revisiones) para actuar examinando página o formularios antes de gastar más.",
     "explicacion": "Los umbrales activan revisiones oportunas de usabilidad o atención antes de incrementar la pauta publicitaria."
   },
   {

@@ -505,3 +505,16 @@ button.u-side-link:hover { background: var(--primary-soft); color: var(--text-li
   .u-pager { grid-template-columns: 1fr; }
   .u-pager__link.is-next { text-align: left; }
 }
+
+/* Botón "Ver tema": un solo color para todos los temas, texto en blanco. */
+.u-topic-card__link {
+  background: color-mix(in srgb, #FFFFFF 12%, transparent);
+  border: 1px solid color-mix(in srgb, #FFFFFF 45%, transparent);
+  color: #FFFFFF;
+}
+a.u-topic-card__link:hover,
+a.u-topic-card__link:focus-visible {
+  background: color-mix(in srgb, #FFFFFF 20%, transparent);
+  color: #FFFFFF;
+}
+.u-topic-card__activity i { color: #FFFFFF; }

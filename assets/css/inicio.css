@@ -2739,3 +2739,17 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px s
   background: color-mix(in srgb, #FFFFFF 20%, transparent) !important;
 }
 .cta-button i, .secondary-button i { color: #FFFFFF !important; }
+
+/* Botón de acceso a la Unidad 1: mismo tono sobrio que "Ver unidades", sin verde brillante. */
+.hero-actions .secondary-button {
+    background: color-mix(in srgb, #FFFFFF 12%, transparent);
+    border: 1px solid color-mix(in srgb, #FFFFFF 55%, transparent);
+    color: #FFFFFF;
+}
+
+.hero-actions .secondary-button:hover,
+.hero-actions .secondary-button:focus-visible {
+    background: color-mix(in srgb, #FFFFFF 20%, transparent);
+    border-color: color-mix(in srgb, #FFFFFF 55%, transparent);
+    color: #FFFFFF;
+}

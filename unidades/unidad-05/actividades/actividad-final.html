@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="../../../assets/css/comun.css?v=20261116d">
     <link rel="stylesheet" href="../../../assets/css/actividad-final.css?v=20261210a">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Actividad final: Presupuesto, Ruta Crítica (CPM) y Tablero de Control | EST</title>
+    <title>Actividad final: Presupuesto, Ruta Crítica y Control Gerencial; Ecoturismo | EST</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" type="image/jpeg" href="../../../assets/img/EST.jpeg">
     <link rel="shortcut icon" type="image/jpeg" href="../../../assets/img/EST.jpeg">
@@ -29,11 +29,11 @@
         <header class="evaluation-header" id="inicio">
             <div class="header-title-content">
                 <p class="eyebrow">UNIDAD 5 · EVALUACIÓN INTEGRADORA</p>
-                <h1>Actividad final: Presupuesto, Ruta Crítica (CPM) y Tablero de Control</h1>
+                <h1>Actividad final: Presupuesto, Ruta Crítica y Control Gerencial; Ecoturismo</h1>
                 <div class="header-badges">
                     <span class="header-badge header-badge-upcoming"><i class="fas fa-tree" aria-hidden="true"></i> Caso: Campaña Ecoturística</span>
                     <span class="header-badge"><i class="fas fa-diagram-project" aria-hidden="true"></i> Red CPM (14 Días) &amp; Tablero de Control</span>
-                    <span class="header-badge header-badge-accent"><i class="fas fa-award" aria-hidden="true"></i> Ponderación: 100%</span>
+                    <span class="header-badge header-badge-accent"><i class="fas fa-award" aria-hidden="true"></i> Ponderación: 100 %</span>
                 </div>
             </div>
         </header>
@@ -51,7 +51,7 @@
                                 <span class="legend-tag">Presupuesto, CPM &amp; Control</span>
                             </h3>
                             <p>
-                                Una agencia comercializa recorridos guiados de un día en una reserva natural. El proyecto cuenta con un <strong>presupuesto autorizado de $37,400 MXN</strong> ($34,000 subtotal + 10% contingencia) y una red de actividades pre-lanzamiento con una <strong>Ruta Crítica estimada de 14 días laborales</strong>. Al cierre de la campaña, deberás analizar la red CPM, evaluar las desviaciones de KPIs en el tablero de control (68 de 80 reservas logradas, costo por reserva de $550 MXN vs $470 meta, satisfacción de 4.6/5) y emitir la recomendación ejecutiva para la toma de decisiones gerenciales.
+                                Una agencia comercializa recorridos guiados de un día en una reserva natural. El proyecto cuenta con un <strong>presupuesto autorizado de $37,400 MXN</strong> ($34,000 subtotal + 10 % contingencia) y una red de actividades pre-lanzamiento con una <strong>Ruta Crítica estimada de 14 días laborales</strong>. Al cierre de la campaña, deberás analizar la red CPM, evaluar las desviaciones de KPIs en el tablero de control (68 de 80 reservas logradas, costo por reserva de $550 MXN vs $470 meta, satisfacción de 4.6/5) y emitir la recomendación ejecutiva para la toma de decisiones gerenciales.
                             </p>
                         </div>
                     </div>
@@ -147,9 +147,14 @@
 
                     <!-- Retos de Decisión Táctica -->
                     <section class="challenges-card" aria-labelledby="challengesTitle">
-                        <div class="challenges-header">
-                            <h2 id="challengesTitle"><i class="fas fa-vial-circle-check" style="color:#FFFFFF;"></i> Retos Prácticos de Decisión · Unidad 5</h2>
-                            <p>Resuelve cada reto fundamentando tus decisiones en la planeación presupuestal, la ruta crítica CPM, los mecanismos de control y el reporte ejecutivo.</p>
+                        <div class="challenges-header" style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+                            <div>
+                                <h2 id="challengesTitle"><i class="fas fa-vial-circle-check" style="color:#FFFFFF;"></i> Retos Prácticos de Decisión · Unidad 5</h2>
+                                <p>Resuelve cada reto fundamentando tus decisiones en la planeación presupuestal, la ruta crítica CPM, los mecanismos de control y el reporte ejecutivo.</p>
+                            </div>
+                            <button type="button" class="toggle-btn" id="btnReiniciarRetosU5" onclick="reiniciarRetosU5()">
+                                <i class="fas fa-rotate-left"></i> Reiniciar retos
+                            </button>
                         </div>
 
                         <!-- Reto 1 -->
@@ -160,7 +165,7 @@
                             </div>
                             <h3 class="challenge-title">Método de Asignación y Comprobación Financiera Básica</h3>
                             <p class="challenge-desc">
-                                Para la campaña ecoturística, se define un presupuesto por objetivos y tareas con un subtotal de $34,000 MXN y 10% de contingencia ($3,400 MXN), sumando un total autorizado de $37,400 MXN. Si se proyectan 80 reservas a $1,250 MXN con un costo variable unitario de $650 MXN, ¿cuántas reservas mínimas se requieren para cubrir únicamente el presupuesto de marketing?
+                                Para la campaña ecoturística, se define un presupuesto por objetivos y tareas con un subtotal de $34,000 MXN y 10 % de contingencia ($3,400 MXN), sumando un total autorizado de $37,400 MXN. Si se proyectan 80 reservas a $1,250 MXN con un costo variable unitario de $650 MXN, ¿cuántas reservas mínimas se requieren para cubrir únicamente el presupuesto de marketing?
                             </p>
                             <div class="challenge-options">
                                 <button type="button" class="option-btn" onclick="responderRetoU5(this, 1, false, 'No se puede dividir el presupuesto entre el ingreso total sin restar el costo variable de operación.')">
@@ -170,7 +175,7 @@
                                     <span><strong>B)</strong> Al menos 63 reservas, ya que con un margen de contribución unitario de $600 MXN ($1,250 − $650), se requieren 37,400 ÷ 600 = 62.33 reservas (redondeado hacia arriba).</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU5(this, 1, false, '80 reservas es la proyección comercial total para generar $100,000 MXN, no el mínimo de cobertura publicitaria.')">
-                                    <span><strong>C)</strong> 80 reservas, ya que el presupuesto exige vender el 100% de la capacidad proyectada.</span>
+                                    <span><strong>C)</strong> 80 reservas, ya que el presupuesto exige vender el 100 % de la capacidad proyectada.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU5(this, 1, false, 'Ignorar el margen de contribución impide calcular la viabilidad financiera del gasto.')">
                                     <span><strong>D)</strong> 50 reservas calculadas al azar sin considerar los costos variables.</span>
@@ -220,13 +225,13 @@
                             </div>
                             <h3 class="challenge-title">Interpretación de Desviaciones de KPIs y Medida Correctiva</h3>
                             <p class="challenge-desc">
-                                Al cierre de la campaña, el presupuesto gastado fue de $37,400 MXN y se lograron 68 reservas (meta: 80). El costo por reserva resultó en $550 MXN (meta: $470 máximo) y la tasa web fue de 3.2% (meta: 4.0%) sobre 2,000 sesiones. ¿Cómo se interpreta este resultado y cuál es el mecanismo de control aplicable?
+                                Al cierre de la campaña, el presupuesto gastado fue de $37,400 MXN y se lograron 68 reservas (meta: 80). El costo por reserva resultó en $550 MXN (meta: $470 máximo) y la tasa web fue de 3.2 % (meta: 4.0 %) sobre 2,000 sesiones. ¿Cómo se interpreta este resultado y cuál es el mecanismo de control aplicable?
                             </p>
                             <div class="challenge-options">
                                 <button type="button" class="option-btn" onclick="responderRetoU5(this, 3, false, 'Ignorar las desviaciones agota recursos e incrementa la ineficiencia publicitaria.')">
                                     <span><strong>A)</strong> Duplicar el gasto en publicidad de inmediato sin auditar la página de reservas ni los formularios.</span>
                                 </button>
-                                <button type="button" class="option-btn" onclick="responderRetoU5(this, 3, true, 'Interpretación oficial del tema 5.3: El costo por reserva ($37,400 ÷ 68 = $550) superó el límite previsto; la tasa web de 3.2% representó 64 reservas en línea y 4 por teléfono. Como medida de umbral, se deben examinar errores de la página y formularios antes de aumentar la inversión publicitaria.')">
+                                <button type="button" class="option-btn" onclick="responderRetoU5(this, 3, true, 'Interpretación oficial del tema 5.3: El costo por reserva ($37,400 ÷ 68 = $550) superó el límite previsto; la tasa web de 3.2 % representó 64 reservas en línea y 4 por teléfono. Como medida de umbral, se deben examinar errores de la página y formularios antes de aumentar la inversión publicitaria.')">
                                     <span><strong>B)</strong> Aunque no se excedió el presupuesto, la captación resultó menos eficiente ($550 por reserva vs $470 meta). Se lograron 64 reservas web y 4 por teléfono; la medida de control recomendada es examinar errores de la página y formularios antes de aumentar la inversión.</span>
                                 </button>
                                 <button type="button" class="option-btn" onclick="responderRetoU5(this, 3, false, 'Modificar la meta a posteriori para que coincida con el resultado viola la ética del control.')">
@@ -250,7 +255,7 @@
                             </div>
                             <h3 class="challenge-title">Recomendación Ejecutiva de Cierre de Campaña</h3>
                             <p class="challenge-desc">
-                                Con base en la síntesis ejecutiva de la campaña ecoturística (satisfacción de 4.6/5 puntos, 85% de cumplimiento de reservas y costo unitario de $550 MXN), ¿cuál es la recomendación ejecutiva para el siguiente periodo comercial?
+                                Con base en la síntesis ejecutiva de la campaña ecoturística (satisfacción de 4.6/5 puntos, 85 % de cumplimiento de reservas y costo unitario de $550 MXN), ¿cuál es la recomendación ejecutiva para el siguiente periodo comercial?
                             </p>
                             <div class="challenge-options">
                                 <button type="button" class="option-btn" onclick="responderRetoU5(this, 4, false, 'Aumentar publicidad cuando el embudo web falla eleva los costos sin mejorar la conversión.')">
@@ -285,10 +290,10 @@
                             <li><span class="summary-label">Empresa</span> <strong class="summary-val">Agencia Ecoturística</strong></li>
                             <li><span class="summary-label">Presupuesto</span> <strong class="summary-val">$37,400 MXN</strong></li>
                             <li><span class="summary-label">Ruta Crítica</span> <strong class="summary-val">14 días laborales</strong></li>
-                            <li><span class="summary-label">Cumplimiento</span> <strong class="summary-val">85% (68 / 80)</strong></li>
+                            <li><span class="summary-label">Cumplimiento</span> <strong class="summary-val">85 % (68 / 80)</strong></li>
                             <li><span class="summary-label">Costo/Reserva</span> <strong class="summary-val">$550 MXN</strong></li>
                             <li><span class="summary-label">Progreso Retos</span> <strong class="summary-val" id="u5RetosCompletados">0 / 4</strong></li>
-                            <li><span class="summary-label">Calificación</span> <strong class="summary-val" id="u5PuntajeFinal" style="color:#FFFFFF;">0%</strong></li>
+                            <li><span class="summary-label">Calificación</span> <strong class="summary-val" id="u5PuntajeFinal" style="color:#FFFFFF;">0 %</strong></li>
                         </ul>
                     </div>
 
@@ -322,7 +327,7 @@
   </footer>
     </div>
 
-    <script src="../../../assets/js/paginas/unidades_unidad-05_actividades_actividad-final.js?v=20261210a"></script>
+    <script src="../../../assets/js/paginas/unidades_unidad-05_actividades_actividad-final.js?v=20261210b"></script>
     <script src="../../../assets/js/data-manager.js?v=20261116d"></script>
     <script src="../../../assets/js/componentes.js?v=20261116d"></script>
 </body>

@@ -195,13 +195,23 @@ function responderRetoU3(btn, id, esCorrecta, feedback) {
     const fb = parent.querySelector('.feedback-banner');
     if (fb) {
         fb.hidden = false;
-        fb.className = `feedback-banner ${esCorrecta ? 'feedback-correct' : 'feedback-incorrect'}`;
+        fb.className = `feedback-banner show ${esCorrecta ? 'success' : 'error'}`;
         const icon = fb.querySelector('.feedback-icon');
         if (icon) icon.innerHTML = esCorrecta ? '<i class="fas fa-circle-check"></i>' : '<i class="fas fa-triangle-exclamation"></i>';
         const txt = fb.querySelector('.feedback-text');
         if (txt) txt.innerHTML = `<strong>${esCorrecta ? '¡Decisión acertada!' : 'Decisión incorrecta:'}</strong> ${feedback}`;
     }
 
+    actualizarResumenU3();
+}
+
+function reiniciarRetosU3() {
+    Object.keys(u3State).forEach(k => { u3State[k] = null; });
+    document.querySelectorAll('.challenge-item .option-btn').forEach(b => b.classList.remove('correct', 'incorrect'));
+    document.querySelectorAll('.challenge-item .feedback-banner').forEach(fb => {
+        fb.hidden = true;
+        fb.className = 'feedback-banner';
+    });
     actualizarResumenU3();
 }
 

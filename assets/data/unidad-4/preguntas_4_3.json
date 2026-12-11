@@ -1,6 +1,6 @@
 [
   {
-    "pregunta": "¿Qué cuatro elementos indispensables debe especificar toda táctica operativa?",
+    "pregunta": "¿Cuáles son los cuatro elementos indispensables que debe especificar toda táctica operativa?",
     "opciones": [
       "Qué se hará, quién lo hará, cuándo y con qué indicador se revisará.",
       "El eslogan comercial, el logotipo, los colores y las redes sociales.",
@@ -11,7 +11,7 @@
     "explicacion": "Una táctica exige definir la acción concreta, el responsable, el plazo de ejecución y el indicador de seguimiento."
   },
   {
-    "pregunta": "En la matriz de tácticas del hotel boutique, ¿qué táctica corresponde a la estrategia 'Mejorar la experiencia de descanso'?",
+    "pregunta": "En la matriz de tácticas del hotel boutique, ¿qué táctica corresponde a la estrategia \"Mejorar la experiencia de descanso\"?",
     "opciones": [
       "Revisar ruido y asignación de habitaciones; encuesta breve al salir.",
       "Probar paquete de dos noches entre semana con desayuno incluido.",
@@ -22,7 +22,7 @@
     "explicacion": "La táctica operativa de descanso es revisar ruido y asignación de cuartos, evaluada por Operaciones en semanas 1 a 4."
   },
   {
-    "pregunta": "¿Cuál es el indicador asignado para la estrategia 'Mejorar la experiencia de descanso'?",
+    "pregunta": "¿Cuál es el indicador asignado para la estrategia \"Mejorar la experiencia de descanso\"?",
     "opciones": [
       "Quejas de ruido por 100 estancias.",
       "Margen de contribución por reserva.",
@@ -33,7 +33,7 @@
     "explicacion": "El indicador directo para evaluar la experiencia de descanso son las quejas de ruido por cada 100 estancias."
   },
   {
-    "pregunta": "¿Quién es el responsable y cuál es el plazo para la táctica 'Probar paquete de dos noches entre semana con desayuno'?",
+    "pregunta": "¿Quién es el responsable y cuál es el plazo para la táctica \"Probar paquete de dos noches entre semana con desayuno\"?",
     "opciones": [
       "Gerencia comercial, Semanas 3 a 6.",
       "Operaciones, Semanas 1 a 4.",
@@ -44,7 +44,7 @@
     "explicacion": "La Gerencia comercial lidera la prueba del paquete de dos noches entre las semanas 3 y 6."
   },
   {
-    "pregunta": "¿Qué indicador mide el éxito de la táctica 'Aumentar el valor percibido' mediante el paquete de dos noches?",
+    "pregunta": "¿Qué indicador mide el éxito de la táctica \"Aumentar el valor percibido\" mediante el paquete de dos noches?",
     "opciones": [
       "Margen de contribución por reserva.",
       "Visitas totales a la página web.",
@@ -55,7 +55,7 @@
     "explicacion": "El paquete busca aumentar el valor percibido protegiendo y midiendo el margen de contribución generado por cada reserva."
   },
   {
-    "pregunta": "¿Cuál es el indicador de la táctica 'Crear dos anuncios con fotografías reales y condiciones visibles'?",
+    "pregunta": "¿Cuál es el indicador de la táctica \"Crear dos anuncios con fotografías reales y condiciones visibles\"?",
     "opciones": [
       "Costo por consulta calificada.",
       "Margen de contribución por reserva.",
@@ -66,7 +66,7 @@
     "explicacion": "Evalúa la eficiencia de los anuncios para generar consultas verdaderamente interesadas al menor costo unitario."
   },
   {
-    "pregunta": "¿Qué táctica tiene como responsable a 'Reservaciones y proveedor web' en las semanas 1 a 2?",
+    "pregunta": "¿Qué táctica tiene como responsable a \"Reservaciones y proveedor web\" en las semanas 1 a 2?",
     "opciones": [
       "Reducir pasos del formulario y revisar pagos desde teléfono.",
       "Revisar ruido y asignación de habitaciones en el hotel.",

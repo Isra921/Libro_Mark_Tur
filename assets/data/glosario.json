@@ -476,7 +476,7 @@
         },
         {
           "termino": "Inicio temprano (IT)",
-          "definicion": "Momento más próximo en que puede iniciar una tarea una vez concluidas satisfactoriamente todas sus predecesoras."
+          "definicion": "Momento más próximo en que puede iniciar una tarea, una vez concluidas satisfactoriamente todas sus predecesoras."
         },
         {
           "termino": "Medición de resultados",
@@ -504,7 +504,7 @@
         },
         {
           "termino": "Pase hacia atrás",
-          "definicion": "Cálculo en la red CPM que retrocede desde el hito final determinando los inicios y fines tardíos y las holguras de las tareas."
+          "definicion": "Cálculo en la red CPM que retrocede desde el hito final determinando los inicios y fines tardíos, y las holguras de las tareas."
         },
         {
           "termino": "Presupuesto de marketing",
@@ -512,11 +512,11 @@
         },
         {
           "termino": "Reporte ejecutivo",
-          "definicion": "Documento de síntesis directiva que presenta de forma concisa el desempeño del plan, desviaciones y decisiones estratégicas."
+          "definicion": "Documento de síntesis directiva que presenta, de forma concisa, el desempeño del plan, desviaciones y decisiones estratégicas."
         },
         {
           "termino": "Reserva de contingencia",
-          "definicion": "Porcentaje presupuestal precautorio (usualmente 10%) destinado a mitigar variaciones imprevistas de costos o ajustes operativos."
+          "definicion": "Porcentaje presupuestal precautorio (usualmente 10 %) destinado a mitigar variaciones imprevistas de costos o ajustes operativos."
         },
         {
           "termino": "Ruta crítica",
