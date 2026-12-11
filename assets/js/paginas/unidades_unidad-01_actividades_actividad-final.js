@@ -288,7 +288,7 @@ function generarPDFFinal() {
     y += 5;
 
     const temasRetos = [
-        { id: 1, tema: 'Tema 1.1: Fundamentos de Plan de Marketing', desc: 'Objetivos SMART y estrategia de diferenciación para hotel boutique.' },
+        { id: 1, tema: 'Tema 1.1: Fundamentos de plan de marketing', desc: 'Objetivos SMART y estrategia de diferenciación para hotel boutique.' },
         { id: 2, tema: 'Tema 1.2: Notas de la OMT', desc: 'Diferenciación de turistas vs excursionistas y desestacionalización.' },
         { id: 3, tema: 'Tema 1.3: Empresa Turística', desc: 'Estrategia omnicanal y desintermediación de OTAs para MiPyMEs.' },
         { id: 4, tema: 'Tema 1.4: Análisis de la Oferta y la Demanda', desc: 'Gestión de flujos y control de capacidad de carga en Pueblo Mágico.' },

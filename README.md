@@ -9,7 +9,7 @@ Polilibro académico interactivo desarrollado para la **Unidad de Aprendizaje de
 - **Inicio**: Portal introductorio, presentación institucional, justificación pedagógica y acceso directo a los módulos.
 - **Catálogo de Unidades**: Navegación modular por las unidades temáticas de la asignatura.
 - **Unidad 1: Encuadre empresarial**:
-  - 1.1 Fundamentos de Plan de Marketing
+  - 1.1 Fundamentos de plan de marketing
   - 1.2 Notas de la OMT
   - 1.3 Empresa turística
   - 1.4 Análisis de la oferta y la demanda
