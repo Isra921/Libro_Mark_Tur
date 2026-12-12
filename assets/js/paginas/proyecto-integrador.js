@@ -85,19 +85,76 @@
     // ---------- Vista: Instrucciones ----------
 
     function renderInstrucciones(data) {
-        const bloques = UI.lista(data.bloques_esperados).map(b => `
-            <div class="pi-media-box">
-                <h3><i class="fas fa-folder-open" aria-hidden="true"></i> ${UI.esc(b.titulo)}</h3>
-                <p>${UI.esc(b.descripcion)}</p>
+        const datos = UI.lista(data.datos_generales).map(d => `
+            <div class="pi-kpi-card">
+                <span class="pi-kpi-card__label">${UI.esc(d.etiqueta)}</span>
+                <strong class="pi-kpi-card__value" style="font-size: 1.02rem;">${UI.esc(d.valor)}</strong>
             </div>`).join('');
+
+        const intro = data.introduccion
+            ? `<section class="pi-panel">
+                    <div class="pi-panel__head">
+                        <h2 class="pi-panel__title"><i class="fas fa-bullseye" aria-hidden="true"></i> ${UI.esc(data.introduccion.titulo)}</h2>
+                    </div>
+                    <p style="margin: 0 0 16px; color: var(--text-soft); line-height: 1.7;">${UI.esc(data.introduccion.texto)}</p>
+                    ${datos ? `<div class="pi-kpi-grid" style="margin-bottom: 0;">${datos}</div>` : ''}
+               </section>`
+            : '';
+
+        const fases = UI.lista(data.fases);
+
+        const botonesFiltro = fases.map(f => `
+            <button type="button" class="pi-phase-tab" data-inst-filtro="${UI.esc(f.id)}">
+                <i class="fas ${UI.esc(f.icono)}" aria-hidden="true"></i>
+                <span>${UI.esc(f.etiqueta)}</span>
+            </button>`).join('');
+
+        const tarjetasFases = fases.map((f, idx) => {
+            const actividades = UI.lista(f.actividades).map((act, aIdx) => {
+                const subpuntos = UI.lista(act.subpuntos).map(sp => `
+                    <li style="margin-top: 6px; color: var(--text-soft);">
+                        <strong style="color: var(--text-light);">${UI.esc(sp.nombre)}:</strong> ${UI.esc(sp.detalle)}
+                    </li>`).join('');
+
+                return `
+                    <div class="pi-formula-card">
+                        <h4>${idx + 1}.${aIdx + 1}. ${UI.esc(act.titulo)}</h4>
+                        <p>${UI.esc(act.descripcion)}</p>
+                        ${subpuntos ? `<ul style="margin: 8px 0 0; padding-left: 20px;">${subpuntos}</ul>` : ''}
+                    </div>`;
+            }).join('');
+
+            return `
+                <article class="pi-panel" data-inst-fase="${UI.esc(f.id)}">
+                    <div class="pi-panel__head">
+                        <span class="pi-badge">${UI.esc(f.vinculo_programa)}</span>
+                        <h3 class="pi-panel__title" style="margin-top: 10px;">
+                            <i class="fas ${UI.esc(f.icono)}" aria-hidden="true"></i> ${UI.esc(f.titulo)}
+                        </h3>
+                        <p class="pi-panel__subtitle"><strong>Objetivo:</strong> ${UI.esc(f.objetivo)}</p>
+                    </div>
+                    <div class="pi-formula-list" style="margin: 0;">${actividades}</div>
+                </article>`;
+        }).join('');
 
         return `
             ${hero('Proyecto integrador · Sección 1', data.titulo, data.subtitulo)}
-            <section class="pi-panel">
-                <div class="pi-note">
-                    <strong>Estructura preparada para integración:</strong> ${UI.esc(data.nota_integracion)}
+            ${intro}
+            <section aria-labelledby="piFasesDesarrolloTitulo">
+                <div class="pi-panel" style="margin-bottom: 18px;">
+                    <div class="pi-panel__head" style="margin-bottom: 12px;">
+                        <h2 class="pi-panel__title" id="piFasesDesarrolloTitulo">2. Desarrollo del proyecto por fases (vinculado al programa)</h2>
+                        <p class="pi-panel__subtitle">Filtra por fase específica o consulta todas las etapas de forma continua.</p>
+                    </div>
+                    <nav class="pi-phases-nav" style="margin-bottom: 0;" aria-label="Filtrar instrucciones por fase">
+                        <button type="button" class="pi-phase-tab is-active" data-inst-filtro="ALL">
+                            <i class="fas fa-layer-group" aria-hidden="true"></i>
+                            <span>Todas las fases (${fases.length})</span>
+                        </button>
+                        ${botonesFiltro}
+                    </nav>
                 </div>
-                <div class="pi-media-grid">${bloques}</div>
+                <div id="piInstruccionesLista">${tarjetasFases}</div>
             </section>
             <div class="pi-pager">
                 <a class="u-btn" href="${UI.esc(DataManager.ruta('unidades/unidad-05/proyecto-integrador/index.html'))}">
@@ -107,6 +164,22 @@
                     Ir al ejemplo Burbuja de Sidra <i class="fas fa-arrow-right" aria-hidden="true"></i>
                 </a>
             </div>`;
+    }
+
+    function inicializarFiltrosInstrucciones() {
+        const botones = document.querySelectorAll('[data-inst-filtro]');
+        const paneles = document.querySelectorAll('[data-inst-fase]');
+        if (!botones.length || !paneles.length) return;
+
+        botones.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filtro = btn.dataset.instFiltro;
+                botones.forEach(b => b.classList.toggle('is-active', b === btn));
+                paneles.forEach(panel => {
+                    panel.style.display = (filtro === 'ALL' || panel.dataset.instFase === filtro) ? '' : 'none';
+                });
+            });
+        });
     }
 
     // ---------- Vista: Rúbrica ----------
@@ -643,6 +716,7 @@
             } else if (vista === 'instrucciones') {
                 const data = await DataManager.getArchivo(`${BASE_JSON}instrucciones.json`);
                 app.innerHTML = renderInstrucciones(data);
+                inicializarFiltrosInstrucciones();
                 app.setAttribute('aria-busy', 'false');
             } else if (vista === 'rubrica') {
                 const data = await DataManager.getArchivo(`${BASE_JSON}rubrica.json`);
