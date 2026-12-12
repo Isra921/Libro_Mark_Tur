@@ -269,6 +269,165 @@
             </section>`;
     }
 
+    function renderIntroduccionBurbuja(data) {
+        const parrafos = UI.lista(data.parrafos).map(p => `
+            <p style="margin: 0 0 14px; color: var(--text-soft); line-height: 1.7;">${UI.esc(p)}</p>`).join('');
+
+        const ejes = UI.lista(data.ejes_clave).map(e => `
+            <article class="pi-conclusion-card">
+                <h3><i class="fas ${UI.esc(e.icono)}" aria-hidden="true"></i> ${UI.esc(e.titulo)}</h3>
+                <p>${UI.esc(e.texto)}</p>
+            </article>`).join('');
+
+        return `
+            <section class="pi-panel">
+                <div class="pi-panel__head">
+                    <h2 class="pi-panel__title">${UI.esc(data.titulo)}</h2>
+                    <p class="pi-panel__subtitle">${UI.esc(data.subtitulo)}</p>
+                </div>
+                <div class="pi-note pi-note--info" style="margin-top: 0;">${UI.esc(data.nota_fuente)}</div>
+                ${parrafos}
+                <div class="pi-conclusions-grid">${ejes}</div>
+            </section>`;
+    }
+
+    function renderFase1(data) {
+        const constDatos = UI.lista(data.constitucion?.datos).map(d => `
+            <div class="pi-kpi-card">
+                <span class="pi-kpi-card__label">${UI.esc(d.etiqueta)}</span>
+                <strong class="pi-kpi-card__value" style="font-size: 1.08rem;">${UI.esc(d.valor)}</strong>
+                <span class="pi-kpi-card__detail">${UI.esc(d.detalle)}</span>
+            </div>`).join('');
+
+        const valoresCards = UI.lista(data.filosofia?.valores).map(v => `
+            <article class="pi-conclusion-card">
+                <h3><i class="fas ${UI.esc(v.icono)}" aria-hidden="true"></i> ${UI.esc(v.nombre)}</h3>
+                <p>${UI.esc(v.descripcion)}</p>
+            </article>`).join('');
+
+        const od = data.oferta_demanda || {};
+        const indicadoresOd = UI.lista(od.indicadores_destino).map(k => `
+            <div class="pi-kpi-card">
+                <span class="pi-kpi-card__label">${UI.esc(k.etiqueta)}</span>
+                <strong class="pi-kpi-card__value">${UI.esc(k.valor)}</strong>
+                <span class="pi-kpi-card__detail">${UI.esc(k.detalle)}</span>
+            </div>`).join('');
+
+        const parrafosOd = UI.lista(od.contexto_parrafos).map(p => `
+            <p style="margin: 0 0 12px; color: var(--text-soft); line-height: 1.7;">${UI.esc(p)}</p>`).join('');
+
+        const graficasOd = UI.lista(od.graficas).map(g => `
+            <figure class="pi-media-box" style="margin: 0;">
+                <h4 style="margin: 0 0 10px; color: var(--text-light); font-size: 0.98rem;">${UI.esc(g.titulo)}</h4>
+                <img src="${UI.esc(DataManager.ruta(g.imagen))}" alt="${UI.esc(g.alt)}" style="width: 100%; height: auto; border-radius: var(--radius-sm); background: #ffffff; display: block;">
+                <figcaption style="margin-top: 10px; font-size: 0.84rem; color: var(--text-muted); line-height: 1.5;">
+                    ${UI.esc(g.fuente)}
+                    ${g.url_fuente ? `<br><a href="${UI.esc(g.url_fuente)}" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: underline;">${UI.esc(g.url_fuente)}</a>` : ''}
+                </figcaption>
+            </figure>`).join('');
+
+        const perfilLista = UI.lista(od.perfil_turistas).map(item => `<li>${UI.esc(item)}</li>`).join('');
+
+        const compFilas = UI.lista(od.competidores_directos).map((c, idx) => `
+            <tr>
+                <td>${idx + 1}</td>
+                <td><strong>${UI.esc(c.nombre)}</strong></td>
+                <td>${UI.esc(c.factor)}</td>
+            </tr>`).join('');
+
+        const fuentesLista = UI.lista(od.fuentes_seccion).map(f => `
+            <li>
+                ${UI.esc(f.etiqueta)}:
+                <a href="${UI.esc(f.url)}" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: underline; word-break: break-all;">${UI.esc(f.url)}</a>
+            </li>`).join('');
+
+        const metasCards = UI.lista(data.fijacion_metas?.metas).map((m, idx) => `
+            <div class="pi-formula-card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">
+                    <h4 style="margin: 0;">Meta ${idx + 1}: ${UI.esc(m.titulo)}</h4>
+                    <span class="pi-badge">${UI.esc(m.indicador)}</span>
+                </div>
+                <p style="margin: 0;">${UI.esc(m.descripcion)}</p>
+            </div>`).join('');
+
+        return `
+            <div class="pi-note pi-note--info">${UI.esc(data.nota_fuente)}</div>
+
+            <section class="pi-panel" id="fase1-constitucion">
+                <div class="pi-panel__head">
+                    <h2 class="pi-panel__title">${UI.esc(data.constitucion.titulo)}</h2>
+                    <p class="pi-panel__subtitle">${UI.esc(data.constitucion.nota_fuente)}</p>
+                </div>
+                <div class="pi-kpi-grid" style="margin-bottom: 0;">${constDatos}</div>
+            </section>
+
+            <section class="pi-panel" id="fase1-filosofia">
+                <div class="pi-panel__head">
+                    <h2 class="pi-panel__title">${UI.esc(data.filosofia.titulo)}</h2>
+                    <p class="pi-panel__subtitle">${UI.esc(data.filosofia.nota_fuente)}</p>
+                </div>
+                <div class="pi-media-grid" style="margin-top: 0; margin-bottom: 18px;">
+                    <div class="pi-media-box">
+                        <h3><i class="fas fa-compass" aria-hidden="true"></i> Misión</h3>
+                        <p style="margin: 0;">${UI.esc(data.filosofia.mision)}</p>
+                    </div>
+                    <div class="pi-media-box">
+                        <h3><i class="fas fa-eye" aria-hidden="true"></i> Visión</h3>
+                        <p style="margin: 0;">${UI.esc(data.filosofia.vision)}</p>
+                    </div>
+                </div>
+                <h3 style="margin: 0 0 12px; font-size: 1.05rem; color: var(--text-light);">Valores institucionales</h3>
+                <div class="pi-conclusions-grid" style="margin-top: 0;">${valoresCards}</div>
+            </section>
+
+            <section class="pi-panel" id="fase1-oferta-demanda">
+                <div class="pi-panel__head">
+                    <h2 class="pi-panel__title">${UI.esc(od.titulo)}</h2>
+                    <p class="pi-panel__subtitle">${UI.esc(od.nota_fuente)}</p>
+                </div>
+                <div class="pi-kpi-grid">${indicadoresOd}</div>
+                ${parrafosOd}
+
+                <div class="pi-media-grid" style="margin: 18px 0;">${graficasOd}</div>
+
+                <div class="pi-note pi-note--info">${UI.esc(od.analisis_oportunidad)}</div>
+
+                <div class="pi-media-grid" style="margin-top: 16px;">
+                    <div class="pi-media-box">
+                        <h3><i class="fas fa-users-viewfinder" aria-hidden="true"></i> Demanda y perfil de turistas</h3>
+                        <p>${UI.esc(od.demanda_descripcion)}</p>
+                        <ul>${perfilLista}</ul>
+                    </div>
+                    <div class="pi-media-box">
+                        <h3><i class="fas fa-campground" aria-hidden="true"></i> Oferta y competencia directa</h3>
+                        <p>${UI.esc(od.oferta_descripcion)}</p>
+                        <div class="pi-table-wrap" style="margin: 10px 0 0;">
+                            <table class="pi-table" style="min-width: 100%;" aria-label="Competidores directos de Burbuja de Sidra">
+                                <thead>
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Establecimiento competidor</th>
+                                        <th>Criterio de selección</th>
+                                    </tr>
+                                </thead>
+                                <tbody>${compFilas}</tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                ${fuentesLista ? `<div class="pi-note" style="margin-top: 16px; margin-bottom: 0;"><strong>Referencias consultadas en esta sección:</strong><ul style="margin: 8px 0 0; padding-left: 18px;">${fuentesLista}</ul></div>` : ''}
+            </section>
+
+            <section class="pi-panel" id="fase1-metas">
+                <div class="pi-panel__head">
+                    <h2 class="pi-panel__title">${UI.esc(data.fijacion_metas.titulo)}</h2>
+                    <p class="pi-panel__subtitle">${UI.esc(data.fijacion_metas.nota_fuente)}</p>
+                </div>
+                <div class="pi-formula-list" style="margin: 0;">${metasCards}</div>
+            </section>`;
+    }
+
     function renderTacticas(sec) {
         const items = UI.lista(sec.items);
         const tarjetas = items.map(it => {
@@ -679,6 +838,10 @@
         let cuerpo = '';
         if (faseData.estado === 'en_preparacion') {
             cuerpo = renderEnPreparacion(faseData);
+        } else if (faseActual.id === 'introduccion') {
+            cuerpo = renderIntroduccionBurbuja(faseData);
+        } else if (faseActual.id === 'fase-1') {
+            cuerpo = renderFase1(faseData);
         } else if (faseActual.id === 'fase-4') {
             cuerpo = renderFase4(faseData);
         } else if (faseActual.id === 'conclusiones') {

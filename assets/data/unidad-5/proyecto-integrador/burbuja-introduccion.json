@@ -1,12 +1,29 @@
 {
   "id": "introduccion",
   "titulo": "Introducción",
-  "subtitulo": "Ejemplo de un plan de marketing: Burbuja de Sidra",
-  "estado": "en_preparacion",
-  "nota_integracion": "Apartado preparado para la integración de la introducción del ejemplo Burbuja de Sidra (página 3 del documento fuente) por parte del integrante asignado.",
-  "apartados_previstos": [
-    "Contexto del proyecto en Zacatlán de las Manzanas, Puebla",
-    "Propuesta de valor y vínculo con la comunidad local",
-    "Alcance general del plan de marketing"
+  "subtitulo": "Ejemplo de un plan de marketing: Burbuja de Sidra (página 3)",
+  "estado": "disponible",
+  "nota_fuente": "Documento fuente: Plan de Marketing «Burbuja de Sidra» (p. 3). ",
+  "parrafos": [
+    "Con el siguiente plan de marketing buscamos desarrollar de mejor manera el proyecto Burbuja de Sidra, que se desarrolla en Zacatlán de las Manzanas, Puebla. La idea central es ofrecer confort, descanso, contacto con la naturaleza y actividades recreativas, tomando como parte importante la identidad local: como el cultivo de manzanas y la tradición sidrera de la zona.",
+    "Algo importante que resaltar es que, más allá de explotar el centro turístico de Zacatlán, Burbuja de Sidra busca cubrir las necesidades del viajero que desea tener mayor contacto con la naturaleza y relajarse, sin perder el lujo y confort de un hotel. Esto se logrará trabajando en conjunto con la comunidad local, buscando proveedores de la región, promoviendo los productos locales, generando fuentes de empleo y, sobre todo, buscando operar bajo prácticas responsables con el medio ambiente.",
+    "Se desarrolló la evaluación del entorno turístico, cuál sería el mercado potencial, quiénes serían nuestros principales consumidores y el perfil de los mismos. Esto lo hicimos para definir las estrategias que permitan posicionar la marca, atraer consumidores, concretar ventas y, sobre todo, lograr que Burbuja de Sidra sea un negocio rentable y sostenible con el paso del tiempo."
+  ],
+  "ejes_clave": [
+    {
+      "titulo": "Destino e identidad local",
+      "icono": "fa-apple-whole",
+      "texto": "Ubicado en Zacatlán de las Manzanas, Puebla, integrando el cultivo de manzana y la tradición sidrera regional en la experiencia de hospedaje."
+    },
+    {
+      "titulo": "Glamping sustentable y comunitario",
+      "icono": "fa-leaf",
+      "texto": "Confort y contacto con la naturaleza mediante proveedores regionales, impulso a productos locales, generación de empleo y operación ambientalmente responsable."
+    },
+    {
+      "titulo": "Enfoque estratégico y rentabilidad",
+      "icono": "fa-chart-line",
+      "texto": "Evaluación del entorno turístico y definición del mercado potencial para posicionar la marca, concretar ventas y asegurar un negocio sostenible."
+    }
   ]
 }
