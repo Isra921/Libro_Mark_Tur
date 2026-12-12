@@ -350,7 +350,12 @@
                 <p style="margin: 0;">${UI.esc(m.descripcion)}</p>
             </div>`).join('');
 
+        const introTexto = data.introduccion || data.nota_fuente;
+
         return `
+            ${introTexto ? `<div class="pi-note pi-note--info">${UI.esc(introTexto)}</div>` : ''}
+
+            <section class="pi-panel" id="fase1-constitucion">
             ${data.nota_fuente ? `<div class="pi-note pi-note--info">${UI.esc(data.nota_fuente)}</div>` : ''}
 
             <section class="pi-panel" id="fase1-constitucion">
