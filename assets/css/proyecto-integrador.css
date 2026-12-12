@@ -3,27 +3,6 @@
    Estilos modulares alineados con la paleta verde botella (EST - IPN)
    ========================================================================== */
 
-.pi-breadcrumb {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 18px;
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
-.pi-breadcrumb a {
-  color: var(--primary);
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.pi-breadcrumb a:hover {
-  color: var(--primary-hover);
-  text-decoration: underline;
-}
-
 .pi-hero {
   background:
     radial-gradient(520px 220px at 100% 0%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%),

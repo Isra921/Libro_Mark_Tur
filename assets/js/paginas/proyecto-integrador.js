@@ -19,16 +19,6 @@
         return `${signo}$${abs}`;
     };
 
-    function breadcrumb(items) {
-        const html = items.map((item, idx) => {
-            if (idx === items.length - 1 || !item.url) {
-                return `<span aria-current="page">${UI.esc(item.texto)}</span>`;
-            }
-            return `<a href="${UI.esc(DataManager.ruta(item.url))}">${UI.esc(item.texto)}</a> <span aria-hidden="true">›</span>`;
-        }).join(' ');
-        return `<nav class="pi-breadcrumb" aria-label="Ruta de navegación">${html}</nav>`;
-    }
-
     function hero(eyebrow, titulo, lead, extra = '') {
         return `
             <section class="pi-hero">
@@ -62,12 +52,6 @@
         }).join('');
 
         return `
-            ${breadcrumb([
-                { texto: 'Inicio', url: 'index.html' },
-                { texto: 'Unidades', url: 'unidades.html' },
-                { texto: 'Unidad V', url: 'unidades/unidad-05/index.html' },
-                { texto: 'Proyecto integrador' }
-            ])}
             ${hero('Unidad V · Proyecto integrador', proyecto.titulo, proyecto.subtitulo)}
             <section aria-label="Secciones del proyecto integrador">
                 <div class="pi-sections-grid">${tarjetas}</div>
@@ -89,12 +73,6 @@
             </div>`).join('');
 
         return `
-            ${breadcrumb([
-                { texto: 'Inicio', url: 'index.html' },
-                { texto: 'Unidad V', url: 'unidades/unidad-05/index.html' },
-                { texto: 'Proyecto integrador', url: 'unidades/unidad-05/proyecto-integrador/index.html' },
-                { texto: 'Instrucciones' }
-            ])}
             ${hero('Proyecto integrador · Sección 1', data.titulo, data.subtitulo)}
             <section class="pi-panel">
                 <div class="pi-note">
@@ -117,12 +95,6 @@
     function renderRubrica(data) {
         const niveles = UI.lista(data.niveles).map(n => `<th>${UI.esc(n)}</th>`).join('');
         return `
-            ${breadcrumb([
-                { texto: 'Inicio', url: 'index.html' },
-                { texto: 'Unidad V', url: 'unidades/unidad-05/index.html' },
-                { texto: 'Proyecto integrador', url: 'unidades/unidad-05/proyecto-integrador/index.html' },
-                { texto: 'Rúbrica de evaluación' }
-            ])}
             ${hero('Proyecto integrador · Sección 3', data.titulo, data.subtitulo)}
             <section class="pi-panel">
                 <div class="pi-note">
@@ -616,12 +588,6 @@
             : `<a class="u-btn u-btn--primary" href="${UI.esc(DataManager.ruta('unidades/unidad-05/proyecto-integrador/rubrica.html'))}">Ir a Rúbrica de evaluación <i class="fas fa-arrow-right" aria-hidden="true"></i></a>`;
 
         app.innerHTML = `
-            ${breadcrumb([
-                { texto: 'Inicio', url: 'index.html' },
-                { texto: 'Unidad V', url: 'unidades/unidad-05/index.html' },
-                { texto: 'Proyecto integrador', url: 'unidades/unidad-05/proyecto-integrador/index.html' },
-                { texto: 'Ejemplo: Burbuja de Sidra' }
-            ])}
             ${hero('Proyecto integrador · Sección 2', 'Ejemplo de un plan de marketing: Burbuja de Sidra', 'Caso aplicado de glamping temático en Zacatlán de las Manzanas, Puebla. Selecciona una fase para consultarla de manera independiente.')}
             <nav class="pi-phases-nav" aria-label="Fases del ejemplo Burbuja de Sidra">${navFases}</nav>
             <div id="piFaseContenido">${cuerpo}</div>
