@@ -285,7 +285,7 @@
                     <h2 class="pi-panel__title">${UI.esc(data.titulo)}</h2>
                     <p class="pi-panel__subtitle">${UI.esc(data.subtitulo)}</p>
                 </div>
-                <div class="pi-note pi-note--info" style="margin-top: 0;">${UI.esc(data.nota_fuente)}</div>
+                ${data.nota_fuente ? `<div class="pi-note pi-note--info" style="margin-top: 0;">${UI.esc(data.nota_fuente)}</div>` : ''}
                 ${parrafos}
                 <div class="pi-conclusions-grid">${ejes}</div>
             </section>`;
@@ -351,12 +351,12 @@
             </div>`).join('');
 
         return `
-            <div class="pi-note pi-note--info">${UI.esc(data.nota_fuente)}</div>
+            ${data.nota_fuente ? `<div class="pi-note pi-note--info">${UI.esc(data.nota_fuente)}</div>` : ''}
 
             <section class="pi-panel" id="fase1-constitucion">
                 <div class="pi-panel__head">
                     <h2 class="pi-panel__title">${UI.esc(data.constitucion.titulo)}</h2>
-                    <p class="pi-panel__subtitle">${UI.esc(data.constitucion.nota_fuente)}</p>
+                    ${data.constitucion.nota_fuente ? `<p class="pi-panel__subtitle">${UI.esc(data.constitucion.nota_fuente)}</p>` : ''}
                 </div>
                 <div class="pi-kpi-grid" style="margin-bottom: 0;">${constDatos}</div>
             </section>
@@ -364,7 +364,7 @@
             <section class="pi-panel" id="fase1-filosofia">
                 <div class="pi-panel__head">
                     <h2 class="pi-panel__title">${UI.esc(data.filosofia.titulo)}</h2>
-                    <p class="pi-panel__subtitle">${UI.esc(data.filosofia.nota_fuente)}</p>
+                    ${data.filosofia.nota_fuente ? `<p class="pi-panel__subtitle">${UI.esc(data.filosofia.nota_fuente)}</p>` : ''}
                 </div>
                 <div class="pi-media-grid" style="margin-top: 0; margin-bottom: 18px;">
                     <div class="pi-media-box">
@@ -383,7 +383,7 @@
             <section class="pi-panel" id="fase1-oferta-demanda">
                 <div class="pi-panel__head">
                     <h2 class="pi-panel__title">${UI.esc(od.titulo)}</h2>
-                    <p class="pi-panel__subtitle">${UI.esc(od.nota_fuente)}</p>
+                    ${od.nota_fuente ? `<p class="pi-panel__subtitle">${UI.esc(od.nota_fuente)}</p>` : ''}
                 </div>
                 <div class="pi-kpi-grid">${indicadoresOd}</div>
                 ${parrafosOd}
@@ -422,7 +422,7 @@
             <section class="pi-panel" id="fase1-metas">
                 <div class="pi-panel__head">
                     <h2 class="pi-panel__title">${UI.esc(data.fijacion_metas.titulo)}</h2>
-                    <p class="pi-panel__subtitle">${UI.esc(data.fijacion_metas.nota_fuente)}</p>
+                    ${data.fijacion_metas.nota_fuente ? `<p class="pi-panel__subtitle">${UI.esc(data.fijacion_metas.nota_fuente)}</p>` : ''}
                 </div>
                 <div class="pi-formula-list" style="margin: 0;">${metasCards}</div>
             </section>`;
@@ -852,10 +852,15 @@
 
         const anterior = fases[indice - 1];
         const siguiente = fases[indice + 1];
+        const rutaMenu = UI.esc(DataManager.ruta('unidades/unidad-05/proyecto-integrador/index.html'));
 
         const btnAnterior = anterior
             ? `<button type="button" class="u-btn" data-fase="${UI.esc(anterior.id)}"><i class="fas fa-arrow-left" aria-hidden="true"></i> ${UI.esc(anterior.etiqueta)}</button>`
-            : `<a class="u-btn" href="${UI.esc(DataManager.ruta('unidades/unidad-05/proyecto-integrador/index.html'))}"><i class="fas fa-arrow-left" aria-hidden="true"></i> Menú del proyecto</a>`;
+            : `<a class="u-btn" href="${rutaMenu}"><i class="fas fa-th-large" aria-hidden="true"></i> Menú del proyecto</a>`;
+
+        const btnMenuCentral = anterior
+            ? `<a class="u-btn" href="${rutaMenu}"><i class="fas fa-th-large" aria-hidden="true"></i> Menú del proyecto</a>`
+            : '';
 
         const btnSiguiente = siguiente
             ? `<button type="button" class="u-btn u-btn--primary" data-fase="${UI.esc(siguiente.id)}">${UI.esc(siguiente.etiqueta)} <i class="fas fa-arrow-right" aria-hidden="true"></i></button>`
@@ -865,7 +870,7 @@
             ${hero('Proyecto integrador · Sección 2', 'Ejemplo de un plan de marketing: Burbuja de Sidra', 'Caso aplicado de glamping temático en Zacatlán de las Manzanas, Puebla. Selecciona una fase para consultarla de manera independiente.')}
             <nav class="pi-phases-nav" aria-label="Fases del ejemplo Burbuja de Sidra">${navFases}</nav>
             <div id="piFaseContenido">${cuerpo}</div>
-            <div class="pi-pager">${btnAnterior}${btnSiguiente}</div>`;
+            <div class="pi-pager">${btnAnterior}${btnMenuCentral}${btnSiguiente}</div>`;
 
         app.setAttribute('aria-busy', 'false');
         inicializarFiltrosTacticas();
