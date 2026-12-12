@@ -32,9 +32,27 @@
     // ---------- Vista: Portada del Proyecto Integrador ----------
 
     function renderInicio(proyecto) {
+        const datos = UI.lista(proyecto.datos_generales).map(d => `
+            <div class="pi-kpi-card">
+                <span class="pi-kpi-card__label">${UI.esc(d.etiqueta)}</span>
+                <strong class="pi-kpi-card__value" style="font-size: 1.05rem;">${UI.esc(d.valor)}</strong>
+            </div>`).join('');
+
+        const introObj = proyecto.introduccion_objetivo
+            ? `<section class="pi-panel" aria-labelledby="piIntroObjTitulo">
+                    <div class="pi-panel__head">
+                        <h2 class="pi-panel__title" id="piIntroObjTitulo">
+                            <i class="fas fa-bullseye" aria-hidden="true"></i> ${UI.esc(proyecto.introduccion_objetivo.titulo)}
+                        </h2>
+                    </div>
+                    <p style="margin: 0 0 16px; color: var(--text-soft); line-height: 1.7;">${UI.esc(proyecto.introduccion_objetivo.texto)}</p>
+                    ${datos ? `<div class="pi-kpi-grid" style="margin-bottom: 0;">${datos}</div>` : ''}
+               </section>`
+            : '';
+
         const tarjetas = UI.lista(proyecto.secciones).map(sec => {
-            const esEjemplo = sec.id === 'ejemplo';
-            const badgeClass = esEjemplo ? 'pi-badge' : 'pi-badge pi-badge--pending';
+            const disponible = String(sec.estado || '').toLowerCase().startsWith('disponible');
+            const badgeClass = disponible ? 'pi-badge' : 'pi-badge pi-badge--pending';
             return `
                 <article class="pi-section-card">
                     <div>
@@ -53,6 +71,7 @@
 
         return `
             ${hero('Unidad V · Proyecto integrador', proyecto.titulo, proyecto.subtitulo)}
+            ${introObj}
             <section aria-label="Secciones del proyecto integrador">
                 <div class="pi-sections-grid">${tarjetas}</div>
             </section>
@@ -343,7 +362,6 @@
                 <span class="pi-kpi-card__detail">${UI.esc(k.subtexto)}</span>
             </div>`).join('');
 
-        // Gráfica comparativa de ingresos, costos, presupuesto y resultado preliminar (sobre $945,350)
         const baseMax = 945350;
         const barrasFin = [
             { label: 'Ingresos por ventas (511 noches)', monto: 945350 },
@@ -632,7 +650,7 @@
                 app.setAttribute('aria-busy', 'false');
             } else if (vista === 'ejemplo') {
                 const params = new URLSearchParams(window.location.search);
-                const faseInicial = params.get('fase') || 'fase-4';
+                const faseInicial = params.get('fase') || 'introduccion';
                 await cargarFaseEjemplo(proyecto, faseInicial, app);
             }
         } catch (error) {

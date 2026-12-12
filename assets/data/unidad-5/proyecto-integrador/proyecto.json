@@ -1,15 +1,37 @@
 {
   "titulo": "Proyecto integrador: Plan de marketing",
-  "subtitulo": "Aplicación práctica de los conocimientos de la asignatura mediante el desarrollo de un plan de marketing turístico.",
+  "subtitulo": "Plan de marketing para un nuevo producto turístico",
   "unidad": "unidad-05",
+  "datos_generales": [
+    {
+      "etiqueta": "Asignatura",
+      "valor": "Plan de Marketing"
+    },
+    {
+      "etiqueta": "Semestre",
+      "valor": "VII"
+    },
+    {
+      "etiqueta": "Profesor",
+      "valor": "Dr. Roberto Patiño A."
+    },
+    {
+      "etiqueta": "Producto final",
+      "valor": "Documento ejecutivo y presentación oral"
+    }
+  ],
+  "introduccion_objetivo": {
+    "titulo": "Introducción y objetivo del proyecto",
+    "texto": "El objetivo de este proyecto integrador es que, trabajando en equipos, los estudiantes desarrollen un Plan de Marketing completo y profesional para el lanzamiento de un nuevo producto o servicio turístico en un destino real de su elección en México. El proyecto abarcará desde el análisis situacional de la empresa y su entorno, hasta la definición de estrategias, tácticas, el presupuesto y los mecanismos de control, incluyendo el cálculo de la rentabilidad y el punto de equilibrio. El producto final será un documento ejecutivo y una presentación oral."
+  },
   "secciones": [
     {
       "id": "instrucciones",
       "titulo": "Instrucciones del proyecto integrador",
-      "descripcion": "Lineamientos generales, estructura por fases y entregables del proyecto final de la asignatura.",
+      "descripcion": "Objetivo, indicaciones y actividades correspondientes a cada una de las cinco fases vinculadas al programa de estudios.",
       "icono": "fa-clipboard-list",
       "url": "unidades/unidad-05/proyecto-integrador/instrucciones.html",
-      "estado": "Estructura preparada"
+      "estado": "Disponible"
     },
     {
       "id": "ejemplo",
@@ -17,15 +39,15 @@
       "descripcion": "Caso aplicado de un glamping temático en Zacatlán de las Manzanas, Puebla, organizado por fases independientes.",
       "icono": "fa-briefcase",
       "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html",
-      "estado": "Fase IV, Conclusiones y Bibliografía disponibles"
+      "estado": "Disponible (Introducción, Fase I, Fase IV, Conclusiones y Bibliografía)"
     },
     {
       "id": "rubrica",
       "titulo": "Rúbrica de evaluación",
-      "descripcion": "Criterios de desempeño, niveles de logro y ponderación para la evaluación del proyecto integrador.",
+      "descripcion": "Criterios de evaluación, niveles de desempeño esperados y ponderación para la calificación del proyecto integrador.",
       "icono": "fa-list-check",
       "url": "unidades/unidad-05/proyecto-integrador/rubrica.html",
-      "estado": "Estructura preparada"
+      "estado": "Disponible"
     }
   ],
   "fases_ejemplo": [
@@ -34,7 +56,7 @@
       "etiqueta": "Introducción",
       "titulo": "Introducción",
       "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-introduccion.json",
-      "disponible": false,
+      "disponible": true,
       "icono": "fa-compass"
     },
     {
@@ -42,7 +64,7 @@
       "etiqueta": "Fase I",
       "titulo": "Fase I: Encuadre empresarial y análisis situacional",
       "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-1.json",
-      "disponible": false,
+      "disponible": true,
       "icono": "fa-building"
     },
     {
