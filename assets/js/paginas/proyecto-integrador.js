@@ -185,25 +185,45 @@
     // ---------- Vista: Rúbrica ----------
 
     function renderRubrica(data) {
+        const resumen = UI.lista(data.resumen_evaluacion).map(r => `
+            <div class="pi-kpi-card">
+                <span class="pi-kpi-card__label">${UI.esc(r.etiqueta)}</span>
+                <strong class="pi-kpi-card__value">${UI.esc(r.valor)}</strong>
+                <span class="pi-kpi-card__detail">${UI.esc(r.detalle)}</span>
+            </div>`).join('');
+
         const niveles = UI.lista(data.niveles).map(n => `<th>${UI.esc(n)}</th>`).join('');
+        const filas = UI.lista(data.criterios).map(c => `
+            <tr>
+                <td><strong>${UI.esc(c.numero)}. ${UI.esc(c.criterio)}</strong></td>
+                <td>${UI.esc(c.excelente)}</td>
+                <td>${UI.esc(c.bueno)}</td>
+                <td>${UI.esc(c.suficiente)}</td>
+                <td>${UI.esc(c.insuficiente)}</td>
+                <td class="pi-num"><strong>${UI.esc(c.ponderacion)}</strong></td>
+            </tr>`).join('');
+
         return `
             ${hero('Proyecto integrador · Sección 3', data.titulo, data.subtitulo)}
             <section class="pi-panel">
-                <div class="pi-note">
-                    <strong>Estructura preparada para integración:</strong> ${UI.esc(data.nota_integracion)}
+                <div class="pi-note pi-note--info" style="margin-top: 0;">
+                    <strong>Valoración académica:</strong> ${UI.esc(data.nota_ponderacion)}
                 </div>
+                ${resumen ? `<div class="pi-kpi-grid">${resumen}</div>` : ''}
                 <div class="pi-table-wrap">
-                    <table class="pi-table" aria-label="Estructura de rúbrica de evaluación">
+                    <table class="pi-table" style="min-width: 820px;" aria-label="Rúbrica de evaluación del proyecto integrador">
                         <thead>
                             <tr>
-                                <th>Criterio</th>
+                                <th style="min-width: 180px;">Criterio</th>
                                 ${niveles}
-                                <th>Ponderación</th>
+                                <th class="pi-num">Pond.</th>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
-                                <td colspan="6">Pendiente de integración por el integrante responsable (archivo <code>assets/data/unidad-5/proyecto-integrador/rubrica.json</code>).</td>
+                            ${filas}
+                            <tr class="is-total">
+                                <td colspan="5">PONDERACIÓN TOTAL DEL PROYECTO INTEGRADOR</td>
+                                <td class="pi-num">100 %</td>
                             </tr>
                         </tbody>
                     </table>

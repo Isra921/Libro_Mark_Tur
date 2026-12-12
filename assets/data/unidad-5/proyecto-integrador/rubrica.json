@@ -2,13 +2,103 @@
   "id": "rubrica",
   "titulo": "Rúbrica de evaluación del proyecto integrador",
   "subtitulo": "Criterios de desempeño y ponderación para la evaluación del plan de marketing",
-  "estado": "en_preparacion",
-  "nota_integracion": "Esta sección cuenta con la estructura modular lista para que el integrante responsable incorpore los criterios, niveles de desempeño y ponderaciones de la rúbrica oficial.",
+  "estado": "disponible",
+  "nota_ponderacion": "Ponderación Total: 100 % (equivalente al 100 % de la calificación del proyecto), el cual representa el 70 % de la evaluación del tercer parcial.",
+  "resumen_evaluacion": [
+    {
+      "etiqueta": "Criterios evaluados",
+      "valor": "8 rubros",
+      "detalle": "Abarcan de la Fase I a la Fase V, reporte y exposición"
+    },
+    {
+      "etiqueta": "Ponderación del proyecto",
+      "valor": "100 %",
+      "detalle": "Suma total de los criterios de evaluación"
+    },
+    {
+      "etiqueta": "Valor en el tercer parcial",
+      "valor": "70 %",
+      "detalle": "Peso sobre la calificación del tercer parcial"
+    }
+  ],
   "niveles": [
     "Excelente (90–100 %)",
     "Bueno (80–89 %)",
     "Suficiente (70–79 %)",
     "Insuficiente (< 70 %)"
   ],
-  "criterios": []
+  "criterios": [
+    {
+      "numero": 1,
+      "criterio": "Encuadre empresarial y análisis inicial (Fase I)",
+      "excelente": "La empresa y su filosofía están definidas de forma clara, creativa y profesional. El análisis de oferta/demanda es profundo y relevante.",
+      "bueno": "La empresa y su filosofía están claramente definidas. El análisis de oferta/demanda es adecuado.",
+      "suficiente": "La empresa y su filosofía se definen, pero son genéricas. El análisis de oferta/demanda es superficial.",
+      "insuficiente": "La empresa y su filosofía son confusas o están incompletas. El análisis de oferta/demanda es pobre o inexistente.",
+      "ponderacion": "10 %"
+    },
+    {
+      "numero": 2,
+      "criterio": "Mezcla de marketing (Fase II)",
+      "excelente": "La mezcla de marketing (Producto, Precio, Plaza, Promoción) está excepcionalmente desarrollada, coherente y alineada con el mercado meta. La investigación de mercados es evidente.",
+      "bueno": "La mezcla de marketing está bien desarrollada y es coherente con el mercado meta.",
+      "suficiente": "La mezcla de marketing está presente, pero algunos elementos son débiles o no están bien integrados.",
+      "insuficiente": "La mezcla de marketing es incompleta, incoherente o no está alineada con el mercado meta.",
+      "ponderacion": "20 %"
+    },
+    {
+      "numero": 3,
+      "criterio": "Análisis estratégico (Fase III)",
+      "excelente": "Las matrices estratégicas (FODA, BCG, Ansoff, MPC) son correctas, están bien analizadas y se utilizan de forma impecable para generar estrategias innovadoras y viables.",
+      "bueno": "Las matrices son correctas y se utilizan para generar estrategias adecuadas.",
+      "suficiente": "Las matrices tienen algunos errores o el análisis es muy básico. Las estrategias derivadas son genéricas.",
+      "insuficiente": "Las matrices son incorrectas o no se presentan. No hay una conexión clara entre el análisis y las estrategias.",
+      "ponderacion": "20 %"
+    },
+    {
+      "numero": 4,
+      "criterio": "Análisis financiero y presupuesto (Fase IV)",
+      "excelente": "El presupuesto es detallado y realista. El cálculo del punto de equilibrio (multiproducto), markup y rentabilidad es preciso y se explica claramente. Demuestra viabilidad financiera.",
+      "bueno": "El presupuesto es adecuado. Los cálculos financieros son correctos, aunque la explicación o el análisis de los resultados podría ser más profundo.",
+      "suficiente": "El presupuesto es básico. Los cálculos financieros tienen errores menores o están incompletos.",
+      "insuficiente": "El presupuesto es poco realista o está ausente. Los cálculos financieros son incorrectos o no se incluyen.",
+      "ponderacion": "15 %"
+    },
+    {
+      "numero": 5,
+      "criterio": "Plan de medios, tácticas y ruta crítica (Fase IV y V)",
+      "excelente": "Las tácticas son creativas, específicas y están directamente vinculadas a las estrategias. El plan de medios es detallado y la ruta crítica (Gantt) es clara y factible.",
+      "bueno": "Las tácticas son adecuadas y están vinculadas a las estrategias. El plan de medios y la ruta crítica son claros.",
+      "suficiente": "Las tácticas son genéricas o su vinculación a la estrategia es débil. El plan de medios o la ruta crítica son vagos.",
+      "insuficiente": "Las tácticas no se presentan o no tienen relación con las estrategias. No hay un plan de medios o ruta crítica.",
+      "ponderacion": "10 %"
+    },
+    {
+      "numero": 6,
+      "criterio": "Mecanismos de control y evaluación (Fase V)",
+      "excelente": "Se definen KPIs específicos, medibles, alcanzables, relevantes y con plazos definidos (SMART). El proceso de control es claro y robusto.",
+      "bueno": "Se definen KPIs relevantes, aunque algunos podrían ser más específicos o medibles.",
+      "suficiente": "Se mencionan algunos KPIs, pero son vagos o difíciles de medir.",
+      "insuficiente": "No se definen KPIs o mecanismos de control claros.",
+      "ponderacion": "5 %"
+    },
+    {
+      "numero": 7,
+      "criterio": "Reporte escrito (Formato y estilo)",
+      "excelente": "El documento es impecable, profesional, bien estructurado, sin errores ortográficos y con una excelente redacción. Sigue el formato de reporte ejecutivo.",
+      "bueno": "El documento es claro, bien estructurado y con pocos errores de forma.",
+      "suficiente": "El documento es aceptable, pero tiene problemas de estructura, redacción u ortografía.",
+      "insuficiente": "El documento es desorganizado, difícil de seguir y con múltiples errores.",
+      "ponderacion": "10 %"
+    },
+    {
+      "numero": 8,
+      "criterio": "Presentación oral",
+      "excelente": "La presentación es clara, dinámica, profesional y convincente. Todos los miembros participan activamente y responden a las preguntas con solidez.",
+      "bueno": "La presentación es clara y profesional. La mayoría de los miembros participan y responden adecuadamente.",
+      "suficiente": "La presentación es aceptable, pero la comunicación o la participación del equipo es desigual.",
+      "insuficiente": "La presentación es pobre, desorganizada o no se defiende bien el proyecto.",
+      "ponderacion": "10 %"
+    }
+  ]
 }
