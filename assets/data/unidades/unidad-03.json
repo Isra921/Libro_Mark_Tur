@@ -88,6 +88,14 @@
     "descripcion": "Aplica diagnósticos MEFE, MEFI, cruces TOWS, cartera BCG, Ansoff y perfil competitivo MPC para la toma de decisiones estratégicas.",
     "url": "unidades/unidad-03/actividades/actividad-final.html"
   },
+  "proyecto_integrador": {
+    "eyebrow": "Vinculación con el proyecto integrador",
+    "nombre": "Ejemplo Burbuja de Sidra · Fase III: Análisis estratégico",
+    "descripcion": "Accede directamente a la fase de análisis estratégico y formulación de estrategias del ejemplo Burbuja de Sidra en el Proyecto integrador.",
+    "boton": "Ir a Fase III del ejemplo",
+    "icono": "fa-chess-knight",
+    "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html?fase=fase-3"
+  },
   "objetivo": "Elaborar matrices estratégicas a partir de su clasificación y del análisis del entorno, comprendiendo qué pregunta responde cada herramienta, cómo construirla y cuáles son sus límites, para transformar el diagnóstico de una empresa turística en decisiones comprobables.",
   "competencias": [
     "Elabora matrices estratégicas a partir de su clasificación y análisis del entorno.",
@@ -97,6 +105,10 @@
     "Traduce las decisiones estratégicas en acciones con responsables, plazos e indicadores de seguimiento."
   ],
   "material_apoyo": [
+    {
+      "nombre": "Ejemplo Burbuja de Sidra: Análisis estratégico (Fase III)",
+      "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html?fase=fase-3"
+    },
     {
       "nombre": "Referencias bibliográficas de la unidad",
       "url": "unidades/unidad-03/referencias.html"

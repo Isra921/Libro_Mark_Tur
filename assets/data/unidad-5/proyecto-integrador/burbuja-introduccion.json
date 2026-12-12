@@ -1,0 +1,12 @@
+{
+  "id": "introduccion",
+  "titulo": "Introducción",
+  "subtitulo": "Ejemplo de un plan de marketing: Burbuja de Sidra",
+  "estado": "en_preparacion",
+  "nota_integracion": "Apartado preparado para la integración de la introducción del ejemplo Burbuja de Sidra (página 3 del documento fuente) por parte del integrante asignado.",
+  "apartados_previstos": [
+    "Contexto del proyecto en Zacatlán de las Manzanas, Puebla",
+    "Propuesta de valor y vínculo con la comunidad local",
+    "Alcance general del plan de marketing"
+  ]
+}

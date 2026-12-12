@@ -196,6 +196,24 @@
             </section>`;
     }
 
+    function proyectoIntegrador(unidad) {
+        const pi = unidad.proyecto_integrador;
+        if (!pi) return '';
+        const icono = pi.icono || 'fa-briefcase';
+        const textoBoton = pi.boton || 'Consultar apartado';
+        const contenido = `${UI.esc(textoBoton)} <i class="fas fa-arrow-right" aria-hidden="true"></i>`;
+        return `
+            <section class="u-final" id="proyecto-integrador" aria-labelledby="h-proyecto-integrador">
+                <span class="u-final__icon"><i class="fas ${UI.esc(icono)}" aria-hidden="true"></i></span>
+                <div class="u-final__text">
+                    <p class="u-eyebrow">${UI.esc(pi.eyebrow || 'Proyecto integrador')}</p>
+                    <h2 class="u-final__title" id="h-proyecto-integrador">${UI.esc(pi.nombre)}</h2>
+                    ${pi.descripcion ? `<p>${UI.esc(pi.descripcion)}</p>` : ''}
+                </div>
+                ${UI.enlace({ url: pi.url, contenido, clase: 'u-btn u-btn--primary' })}
+            </section>`;
+    }
+
     /**
      * Enlace del panel lateral. Si no hay URL, se muestra bloqueado y con un
      * mensaje (motivo) al pasar el cursor o enfocar con teclado.
@@ -348,6 +366,7 @@
                         ${introduccion(unidad)}
                         ${temas(unidad)}
                         ${actividadFinal(unidad)}
+                        ${proyectoIntegrador(unidad)}
                     </div>
                     ${lateral(unidad)}
                 </div>

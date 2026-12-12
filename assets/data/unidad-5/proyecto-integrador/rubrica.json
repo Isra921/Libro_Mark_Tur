@@ -1,0 +1,14 @@
+{
+  "id": "rubrica",
+  "titulo": "Rúbrica de evaluación del proyecto integrador",
+  "subtitulo": "Criterios de desempeño y ponderación para la evaluación del plan de marketing",
+  "estado": "en_preparacion",
+  "nota_integracion": "Esta sección cuenta con la estructura modular lista para que el integrante responsable incorpore los criterios, niveles de desempeño y ponderaciones de la rúbrica oficial.",
+  "niveles": [
+    "Excelente (90–100 %)",
+    "Bueno (80–89 %)",
+    "Suficiente (70–79 %)",
+    "Insuficiente (< 70 %)"
+  ],
+  "criterios": []
+}

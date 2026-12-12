@@ -1,0 +1,21 @@
+{
+  "id": "instrucciones",
+  "titulo": "Instrucciones del proyecto integrador",
+  "subtitulo": "Plan de marketing para un nuevo producto turístico",
+  "estado": "en_preparacion",
+  "nota_integracion": "Esta sección cuenta con la estructura modular lista para que el integrante responsable incorpore las instrucciones oficiales del proyecto integrador.",
+  "bloques_esperados": [
+    {
+      "titulo": "1. Introducción y objetivo del proyecto",
+      "descripcion": "Propósito general del proyecto integrador, alcance en equipo y productos finales esperados."
+    },
+    {
+      "titulo": "2. Desarrollo del proyecto por fases (vinculado al programa)",
+      "descripcion": "Desglose de actividades de la Fase I a la Fase V alineadas con las unidades temáticas del polilibro."
+    },
+    {
+      "titulo": "3. Lineamientos de entrega y presentación",
+      "descripcion": "Formato del reporte ejecutivo y criterios de la presentación oral."
+    }
+  ]
+}

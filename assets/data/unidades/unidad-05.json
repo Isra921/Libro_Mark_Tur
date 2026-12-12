@@ -65,11 +65,23 @@
     "descripcion": "Modela el presupuesto por objetivos y tareas, calcula la ruta crítica de lanzamiento y analiza desviaciones de KPIs en un tablero gerencial.",
     "url": "unidades/unidad-05/actividades/actividad-final.html"
   },
+  "proyecto_integrador": {
+    "eyebrow": "Proyecto integrador",
+    "nombre": "Proyecto integrador: Plan de marketing",
+    "descripcion": "Consulta de manera independiente las instrucciones del proyecto integrador, el ejemplo aplicado Burbuja de Sidra y la rúbrica de evaluación.",
+    "boton": "Abrir proyecto integrador",
+    "icono": "fa-briefcase",
+    "url": "unidades/unidad-05/proyecto-integrador/index.html"
+  },
   "objetivo": "Evaluar el plan de mercadotecnia con base en la ruta crítica y mecanismos de control para optimizar la toma de decisiones gerenciales en turismo.",
   "competencias": [
     "Evalúa el plan de mercadotecnia con base en la ruta crítica."
   ],
   "material_apoyo": [
+    {
+      "nombre": "Proyecto integrador: Plan de marketing",
+      "url": "unidades/unidad-05/proyecto-integrador/index.html"
+    },
     {
       "nombre": "Referencias bibliográficas de la unidad",
       "url": "unidades/unidad-05/referencias.html"

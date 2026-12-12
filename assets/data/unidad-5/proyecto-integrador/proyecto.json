@@ -1,0 +1,89 @@
+{
+  "titulo": "Proyecto integrador: Plan de marketing",
+  "subtitulo": "Aplicación práctica de los conocimientos de la asignatura mediante el desarrollo de un plan de marketing turístico.",
+  "unidad": "unidad-05",
+  "secciones": [
+    {
+      "id": "instrucciones",
+      "titulo": "Instrucciones del proyecto integrador",
+      "descripcion": "Lineamientos generales, estructura por fases y entregables del proyecto final de la asignatura.",
+      "icono": "fa-clipboard-list",
+      "url": "unidades/unidad-05/proyecto-integrador/instrucciones.html",
+      "estado": "Estructura preparada"
+    },
+    {
+      "id": "ejemplo",
+      "titulo": "Ejemplo de un plan de marketing: Burbuja de Sidra",
+      "descripcion": "Caso aplicado de un glamping temático en Zacatlán de las Manzanas, Puebla, organizado por fases independientes.",
+      "icono": "fa-briefcase",
+      "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html",
+      "estado": "Fase IV, Conclusiones y Bibliografía disponibles"
+    },
+    {
+      "id": "rubrica",
+      "titulo": "Rúbrica de evaluación",
+      "descripcion": "Criterios de desempeño, niveles de logro y ponderación para la evaluación del proyecto integrador.",
+      "icono": "fa-list-check",
+      "url": "unidades/unidad-05/proyecto-integrador/rubrica.html",
+      "estado": "Estructura preparada"
+    }
+  ],
+  "fases_ejemplo": [
+    {
+      "id": "introduccion",
+      "etiqueta": "Introducción",
+      "titulo": "Introducción",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-introduccion.json",
+      "disponible": false,
+      "icono": "fa-compass"
+    },
+    {
+      "id": "fase-1",
+      "etiqueta": "Fase I",
+      "titulo": "Fase I: Encuadre empresarial y análisis situacional",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-1.json",
+      "disponible": false,
+      "icono": "fa-building"
+    },
+    {
+      "id": "fase-2",
+      "etiqueta": "Fase II",
+      "titulo": "Fase II: Investigación de mercados y mezcla de mercadotecnia",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-2.json",
+      "disponible": false,
+      "icono": "fa-users-viewfinder"
+    },
+    {
+      "id": "fase-3",
+      "etiqueta": "Fase III",
+      "titulo": "Fase III: Análisis estratégico y formulación de estrategias",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-3.json",
+      "disponible": false,
+      "icono": "fa-chess-knight"
+    },
+    {
+      "id": "fase-4",
+      "etiqueta": "Fase IV",
+      "titulo": "Fase IV: Plan táctico, presupuesto y evaluación",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-4.json",
+      "disponible": true,
+      "icono": "fa-chart-pie"
+    },
+    {
+      "id": "conclusiones",
+      "etiqueta": "Conclusiones",
+      "titulo": "Conclusiones del ejemplo",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-conclusiones.json",
+      "disponible": true,
+      "icono": "fa-flag-checkered"
+    },
+    {
+      "id": "bibliografia",
+      "etiqueta": "Bibliografía",
+      "titulo": "Bibliografía",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-bibliografia.json",
+      "disponible": true,
+      "icono": "fa-book"
+    }
+  ]
+}

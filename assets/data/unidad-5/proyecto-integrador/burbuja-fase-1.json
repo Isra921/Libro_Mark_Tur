@@ -1,0 +1,13 @@
+{
+  "id": "fase-1",
+  "titulo": "Fase I: Encuadre empresarial y análisis situacional",
+  "subtitulo": "Ejemplo de un plan de marketing: Burbuja de Sidra",
+  "estado": "en_preparacion",
+  "nota_integracion": "Apartado preparado para la integración de la Fase I (páginas 4 a 8 del documento fuente) por parte del integrante asignado.",
+  "apartados_previstos": [
+    "1. Constitución de la empresa",
+    "2. Filosofía empresarial (misión, visión y valores)",
+    "3. Análisis de la oferta y la demanda",
+    "4. Fijación de metas"
+  ]
+}
