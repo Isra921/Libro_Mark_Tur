@@ -15,7 +15,7 @@
   {
     "id": 2,
     "type": "opcion_multiple",
-    "question": "Ofrecer retiros empresariales a organizaciones que nunca han comprado a Rutas del Centro corresponde a:",
+    "question": "¿A qué corresponde ofrecer retiros empresariales a organizaciones que nunca han comprado a Rutas del Centro?",
     "options": [
       "Diversificación",
       "Penetración de mercado",

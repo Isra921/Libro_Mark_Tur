@@ -1,0 +1,192 @@
+{
+  "id": "instrucciones",
+  "titulo": "Instrucciones del proyecto integrador",
+  "subtitulo": "Plan de marketing para un nuevo producto turístico",
+  "estado": "disponible",
+  "datos_generales": [
+    {
+      "etiqueta": "Asignatura",
+      "valor": "Plan de Marketing"
+    },
+    {
+      "etiqueta": "Semestre",
+      "valor": "VII"
+    },
+    {
+      "etiqueta": "Profesor",
+      "valor": "Dr. Roberto Patiño A."
+    },
+    {
+      "etiqueta": "Entregables finales",
+      "valor": "Documento ejecutivo y presentación oral (15-20 min)"
+    }
+  ],
+  "introduccion": {
+    "titulo": "1. Introducción y objetivo del proyecto",
+    "texto": "El objetivo de este proyecto integrador es que, trabajando en equipos, los estudiantes desarrollen un Plan de Marketing completo y profesional para el lanzamiento de un nuevo producto o servicio turístico en un destino real de su elección en México. El proyecto abarcará desde el análisis situacional de la empresa y su entorno, hasta la definición de estrategias, tácticas, el presupuesto y los mecanismos de control, incluyendo el cálculo de la rentabilidad y el punto de equilibrio. El producto final será un documento ejecutivo y una presentación oral."
+  },
+  "fases": [
+    {
+      "id": "fase-1",
+      "etiqueta": "Fase I",
+      "titulo": "Fase I: Encuadre empresarial y análisis situacional",
+      "vinculo_programa": "Basado en Unidad Temática I",
+      "icono": "fa-building",
+      "objetivo": "Definir la empresa turística, su filosofía y realizar un análisis inicial del mercado.",
+      "actividades": [
+        {
+          "titulo": "Constitución de la empresa",
+          "descripcion": "Definir el nombre, giro y tipo de sociedad (investigar qué es una SAS, S. de R.L. de C.V., etc., utilizando los recursos digitales sugeridos en el programa, como «Tu Empresa GOBMX»)."
+        },
+        {
+          "titulo": "Filosofía empresarial",
+          "descripcion": "Redactar la misión, visión y valores de la empresa turística."
+        },
+        {
+          "titulo": "Análisis de la oferta y la demanda",
+          "descripcion": "Realizar un análisis preliminar del sector turístico donde operará. Identificar a los principales competidores y describir el perfil general de los turistas que visitan el destino. Apoyarse en las notas metodológicas de la OMT para clasificar el producto turístico."
+        },
+        {
+          "titulo": "Fijación de metas",
+          "descripcion": "Establecer las metas generales de la empresa para los próximos 3 años (ej. posicionamiento, participación de mercado)."
+        }
+      ]
+    },
+    {
+      "id": "fase-2",
+      "etiqueta": "Fase II",
+      "titulo": "Fase II: Investigación de mercados y mezcla de mercadotecnia",
+      "vinculo_programa": "Basado en Unidad Temática II y Prácticas 1, 2, 3 y 4",
+      "icono": "fa-users-viewfinder",
+      "objetivo": "Definir el mercado meta y desarrollar los elementos de la mezcla de marketing para el producto turístico.",
+      "actividades": [
+        {
+          "titulo": "Segmentación y perfil del consumidor",
+          "descripcion": "Definir el segmento de mercado meta y crear un buyer persona detallado (perfil del consumidor)."
+        },
+        {
+          "titulo": "Desarrollo del producto turístico",
+          "descripcion": "Describir el nuevo producto turístico en sus diferentes niveles (básico, real, aumentado), basándose en las notas de la OMT."
+        },
+        {
+          "titulo": "Estrategia de precios y cálculo de rentabilidad",
+          "descripcion": "Determinar la estrategia de fijación de precios. Calcular el costo unitario del producto. Calcular el markup que se aplicará en la cadena de distribución (agencia, touroperador, etc.)."
+        },
+        {
+          "titulo": "Pronóstico de ventas",
+          "descripcion": "Elaborar un pronóstico de ventas para el primer año de operación, desglosado por mes o temporada."
+        },
+        {
+          "titulo": "Estrategia de distribución (Plaza)",
+          "descripcion": "Definir los canales de distribución (directos e indirectos) que se utilizarán. Considerar el comercio electrónico."
+        },
+        {
+          "titulo": "Estrategia de comunicación integral (Promoción)",
+          "descripcion": "Definir los objetivos de comunicación y las primeras ideas para la mezcla promocional (publicidad, relaciones públicas, promoción de ventas, etc.). Desarrollar un anuncio publicitario basado en lo visto en clase."
+        },
+        {
+          "titulo": "Importancia del branding",
+          "descripcion": "Diseñar una propuesta de marca (nombre, logotipo, eslogan) que refleje el posicionamiento deseado."
+        }
+      ]
+    },
+    {
+      "id": "fase-3",
+      "etiqueta": "Fase III",
+      "titulo": "Fase III: Análisis estratégico y formulación de estrategias",
+      "vinculo_programa": "Basado en Unidad Temática III y IV",
+      "icono": "fa-chess-knight",
+      "objetivo": "Analizar el entorno y la competencia para formular las estrategias de marketing más adecuadas, utilizando herramientas de planeación estratégica.",
+      "actividades": [
+        {
+          "titulo": "Análisis del entorno",
+          "descripcion": "Realizar un análisis PESTEL (Político, Económico, Social, Tecnológico, Ecológico y Legal) para identificar oportunidades y amenazas, así como un análisis interno para identificar fortalezas y debilidades."
+        },
+        {
+          "titulo": "Matrices de análisis estratégico",
+          "descripcion": "Elaborar las siguientes matrices estratégicas:",
+          "subpuntos": [
+            {
+              "nombre": "Matriz de Perfil Competitivo (MPC)",
+              "detalle": "Comparar a la empresa con sus dos competidores más directos."
+            },
+            {
+              "nombre": "Matriz FODA",
+              "detalle": "Cruce de Fortalezas, Oportunidades, Debilidades y Amenazas para generar estrategias (FO, FA, DO, DA)."
+            },
+            {
+              "nombre": "Matriz BCG (Boston Consulting Group)",
+              "detalle": "Clasificar el nuevo producto (o la línea de productos de la empresa) en la matriz (Estrella, Interrogante, Vaca o Perro). Cálculo de la rentabilidad de la línea de productos, justificando su posición en la matriz."
+            },
+            {
+              "nombre": "Matriz de Ansoff (Producto/Mercado)",
+              "detalle": "Definir la estrategia de crecimiento (penetración de mercado, desarrollo de producto, desarrollo de mercado o diversificación)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fase-4",
+      "etiqueta": "Fase IV",
+      "titulo": "Fase IV: Plan táctico, presupuesto y evaluación",
+      "vinculo_programa": "Basado en Unidad Temática IV y V",
+      "icono": "fa-chart-pie",
+      "objetivo": "Detallar las acciones tácticas, elaborar el presupuesto y definir cómo se evaluará el éxito del plan.",
+      "actividades": [
+        {
+          "titulo": "Aplicación de tácticas",
+          "descripcion": "Para cada estrategia definida en la Fase III, detallar las tácticas específicas para las «7 P's». Por ejemplo, si la estrategia es «aumentar la presencia digital», las tácticas podrían ser «campaña en Instagram con influencers» o «optimización SEO del sitio web»."
+        },
+        {
+          "titulo": "Plan de medios",
+          "descripcion": "Definir el plan de medios detallado (objetivos, metas, selección de medios digitales vs. analógicos) para las acciones promocionales."
+        },
+        {
+          "titulo": "Presupuesto",
+          "descripcion": "Elaborar un presupuesto detallado que incluya todos los costos de implementación del plan de marketing para el primer año (producción de materiales, pauta publicitaria, salarios, etc.)."
+        },
+        {
+          "titulo": "Análisis financiero",
+          "descripcion": "Desarrollar los cálculos financieros clave del proyecto:",
+          "subpuntos": [
+            {
+              "nombre": "Punto de equilibrio para varios productos",
+              "detalle": "Calcular el punto de equilibrio en unidades y en pesos, considerando la mezcla de productos que ofrecerá la empresa (si aplica). Si es un solo producto, calcular su punto de equilibrio."
+            },
+            {
+              "nombre": "Proyección de rentabilidad",
+              "detalle": "Proyectar el estado de resultados simple para el primer año y calcular la rentabilidad esperada (ROI)."
+            }
+          ]
+        },
+        {
+          "titulo": "Ruta crítica",
+          "descripcion": "Elaborar un cronograma de actividades (Diagrama de Gantt) para la implementación del plan durante el primer año."
+        }
+      ]
+    },
+    {
+      "id": "fase-5",
+      "etiqueta": "Fase V",
+      "titulo": "Fase V: Reporte ejecutivo y presentación final",
+      "vinculo_programa": "Basado en Unidad Temática V",
+      "icono": "fa-flag-checkered",
+      "objetivo": "Sintetizar todo el trabajo en un documento profesional y presentarlo de manera convincente.",
+      "actividades": [
+        {
+          "titulo": "Reporte ejecutivo",
+          "descripcion": "Integrar todas las fases anteriores en un documento formal que incluya: portada, índice, introducción, desarrollo por capítulos, conclusiones y recomendaciones, y anexos."
+        },
+        {
+          "titulo": "Mecanismos de evaluación y control",
+          "descripcion": "Definir los KPIs (Key Performance Indicators) que se utilizarán para medir el éxito del plan (ej. % de aumento de ventas, tráfico web, engagement en redes sociales, nivel de satisfacción del cliente) y la frecuencia de su medición (mensual, trimestral)."
+        },
+        {
+          "titulo": "Presentación oral",
+          "descripcion": "Preparar una presentación ejecutiva de 15 a 20 minutos para defender el plan de marketing ante el profesor y los compañeros, simulando una presentación ante los directivos de la empresa."
+        }
+      ]
+    }
+  ]
+}

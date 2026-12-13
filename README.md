@@ -50,6 +50,8 @@ Polilibro académico interactivo desarrollado para la **Unidad de Aprendizaje de
   - 5.4 Reporte ejecutivo: estructura gerencial y toma de decisiones
   - Actividades de aprendizaje por tema (10 reactivos formativos por tema alineados al contenido).
   - Actividad final integradora: Presupuesto, Ruta Crítica (CPM) y Tablero de Control (caso oficial Campaña Ecoturística $37,400 MXN, ruta crítica CPM de 14 días y 4 retos de decisión).
+  - **Proyecto integrador: Plan de marketing** (`unidades/unidad-05/proyecto-integrador/`):
+    - Secciones independientes para **Instrucciones del proyecto integrador**, **Ejemplo: Burbuja de Sidra** (fases modulares en JSON con desarrollo completo de **Fase IV: Plan táctico, presupuesto y evaluación**, **Conclusiones** y **Bibliografía**, además de acceso directo a la **Fase III** desde la Unidad III) y **Rúbrica de evaluación**.
   - Apartado centralizado de Referencias Bibliográficas con anclajes directos desde las citas en texto.
 
 ---

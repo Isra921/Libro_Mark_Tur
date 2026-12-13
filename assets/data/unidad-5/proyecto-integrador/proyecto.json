@@ -1,0 +1,111 @@
+{
+  "titulo": "Proyecto integrador: Plan de marketing",
+  "subtitulo": "Plan de marketing para un nuevo producto turístico",
+  "unidad": "unidad-05",
+  "datos_generales": [
+    {
+      "etiqueta": "Asignatura",
+      "valor": "Plan de Marketing"
+    },
+    {
+      "etiqueta": "Semestre",
+      "valor": "VII"
+    },
+    {
+      "etiqueta": "Profesor",
+      "valor": "Dr. Roberto Patiño A."
+    },
+    {
+      "etiqueta": "Producto final",
+      "valor": "Documento ejecutivo y presentación oral"
+    }
+  ],
+  "introduccion_objetivo": {
+    "titulo": "Introducción y objetivo del proyecto",
+    "texto": "El objetivo de este proyecto integrador es que, trabajando en equipos, los estudiantes desarrollen un Plan de Marketing completo y profesional para el lanzamiento de un nuevo producto o servicio turístico en un destino real de su elección en México. El proyecto abarcará desde el análisis situacional de la empresa y su entorno, hasta la definición de estrategias, tácticas, el presupuesto y los mecanismos de control, incluyendo el cálculo de la rentabilidad y el punto de equilibrio. El producto final será un documento ejecutivo y una presentación oral."
+  },
+  "secciones": [
+    {
+      "id": "instrucciones",
+      "titulo": "Instrucciones del proyecto integrador",
+      "descripcion": "Objetivo, indicaciones y actividades correspondientes a cada una de las cinco fases vinculadas al programa de estudios.",
+      "icono": "fa-clipboard-list",
+      "url": "unidades/unidad-05/proyecto-integrador/instrucciones.html",
+      "estado": "Disponible"
+    },
+    {
+      "id": "ejemplo",
+      "titulo": "Ejemplo de un plan de marketing: Burbuja de Sidra",
+      "descripcion": "Caso aplicado de un glamping temático en Zacatlán de las Manzanas, Puebla, organizado por fases independientes.",
+      "icono": "fa-briefcase",
+      "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html",
+      "estado": "Disponible (Introducción, Fase I, Fase IV, Conclusiones y Bibliografía)"
+    },
+    {
+      "id": "rubrica",
+      "titulo": "Rúbrica de evaluación",
+      "descripcion": "Criterios de evaluación, niveles de desempeño esperados y ponderación para la calificación del proyecto integrador.",
+      "icono": "fa-list-check",
+      "url": "unidades/unidad-05/proyecto-integrador/rubrica.html",
+      "estado": "Disponible"
+    }
+  ],
+  "fases_ejemplo": [
+    {
+      "id": "introduccion",
+      "etiqueta": "Introducción",
+      "titulo": "Introducción",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-introduccion.json",
+      "disponible": true,
+      "icono": "fa-compass"
+    },
+    {
+      "id": "fase-1",
+      "etiqueta": "Fase I",
+      "titulo": "Fase I: Encuadre empresarial y análisis situacional",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-1.json",
+      "disponible": true,
+      "icono": "fa-building"
+    },
+    {
+      "id": "fase-2",
+      "etiqueta": "Fase II",
+      "titulo": "Fase II: Investigación de mercados y mezcla de mercadotecnia",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-2.json",
+      "disponible": false,
+      "icono": "fa-users-viewfinder"
+    },
+    {
+      "id": "fase-3",
+      "etiqueta": "Fase III",
+      "titulo": "Fase III: Análisis estratégico y formulación de estrategias",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-3.json",
+      "disponible": false,
+      "icono": "fa-chess-knight"
+    },
+    {
+      "id": "fase-4",
+      "etiqueta": "Fase IV",
+      "titulo": "Fase IV: Plan táctico, presupuesto y evaluación",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-fase-4.json",
+      "disponible": true,
+      "icono": "fa-chart-pie"
+    },
+    {
+      "id": "conclusiones",
+      "etiqueta": "Conclusiones",
+      "titulo": "Conclusiones del ejemplo",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-conclusiones.json",
+      "disponible": true,
+      "icono": "fa-flag-checkered"
+    },
+    {
+      "id": "bibliografia",
+      "etiqueta": "Bibliografía",
+      "titulo": "Bibliografía",
+      "archivo": "assets/data/unidad-5/proyecto-integrador/burbuja-bibliografia.json",
+      "disponible": true,
+      "icono": "fa-book"
+    }
+  ]
+}

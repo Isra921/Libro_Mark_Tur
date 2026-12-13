@@ -4,12 +4,12 @@
     "type": "opcion_multiple",
     "question": "¿Qué hace la matriz del perfil competitivo (MPC)?",
     "options": [
-      "Compara empresas mediante factores críticos de éxito comunes, con los mismos pesos y una escala de 1 a 4.",
+      "Compara empresas mediante factores críticos de éxito comunes con los mismos pesos y una escala de 1 a 4.",
       "Clasifica productos según crecimiento del mercado y participación relativa.",
       "Valora únicamente la respuesta de la empresa ante oportunidades y amenazas.",
       "Relaciona productos y mercados actuales o nuevos."
     ],
-    "answer": "Compara empresas mediante factores críticos de éxito comunes, con los mismos pesos y una escala de 1 a 4.",
+    "answer": "Compara empresas mediante factores críticos de éxito comunes con los mismos pesos y una escala de 1 a 4.",
     "explicacion": "La suma ponderada permite observar diferencias relativas, sin convertirlas en medidas exactas de superioridad competitiva (David, 2011, pp. 81–82)."
   },
   {

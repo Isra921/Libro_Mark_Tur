@@ -1,0 +1,45 @@
+{
+  "id": "bibliografia",
+  "titulo": "Bibliografía del ejemplo: Burbuja de Sidra",
+  "subtitulo": "Referencias de la página 33 del documento fuente y fuentes citadas en las secciones desarrolladas",
+  "estado": "disponible",
+  "nota_editorial": "Referencias presentadas en formato APA 7.ª edición cuando el documento fuente aporta los datos completos, conservando los enlaces originales y sin incorporar ISBN ni inventar autores, fechas o títulos faltantes.",
+  "referencias": [
+    {
+      "tipo": "Documento institucional",
+      "anio": "2024",
+      "cita": "H. Ayuntamiento de Zacatlán. (2024). Plan Municipal de Desarrollo 2024-2027. Gobierno Municipal de Zacatlán.",
+      "url": ""
+    },
+    {
+      "tipo": "Informe institucional",
+      "anio": "2025",
+      "cita": "H. Ayuntamiento de Zacatlán. (2025). Informe de actividad turística del municipio de Zacatlán.",
+      "url": ""
+    },
+    {
+      "tipo": "Boletín oficial",
+      "anio": "2026",
+      "cita": "H. Ayuntamiento de Zacatlán. (2026, 10 de enero). Zacatlán se consolida como el mejor Pueblo Mágico fuera de la zona conurbada de Puebla.",
+      "url": "https://zacatlan.gob.mx/boletines/2026/01/10/zacatlan-se-consolida-como-el-mejor-pueblo-magico-fuera-de-la-zona-conurbada-de-puebla/"
+    },
+    {
+      "tipo": "Sistema de información",
+      "anio": "2025",
+      "cita": "Secretaría de Turismo. (2025). DataTur: Sistema de información turística.",
+      "url": "https://datatur.sectur.gob.mx/SitePages/inicio.aspx"
+    },
+    {
+      "tipo": "Programa oficial del curso",
+      "anio": "2022",
+      "cita": "Instituto Politécnico Nacional. (2022). Programa de estudios: Plan de marketing [Programa de estudios]. Escuela Superior de Turismo.",
+      "url": ""
+    },
+    {
+      "tipo": "Fuente del documento original (datos incompletos)",
+      "anio": "s. f.",
+      "cita": "Trabajo académico previo citado en el documento fuente: «Investigación de mercados Burbuja de sidra, auditoría propia» (elaboración propia del equipo autor del caso).",
+      "url": ""
+    }
+  ]
+}

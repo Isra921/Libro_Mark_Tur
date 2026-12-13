@@ -1,0 +1,370 @@
+{
+  "id": "fase-4",
+  "titulo": "Fase IV: Plan táctico, presupuesto y evaluación",
+  "subtitulo": "Ejemplo de un plan de marketing: Burbuja de Sidra (páginas 27 a 31)",
+  "estado": "disponible",
+  "introduccion": "En esta fase se traducen las estrategias formuladas en la Fase III en acciones tácticas concretas, se define el plan de medios digitales y analógicos, se cuantifica el presupuesto anual de marketing, se evalúa la viabilidad financiera del proyecto y se programa la ruta crítica de implementación para el primer año.",
+  "aplicacion_tacticas": {
+    "titulo": "1. Aplicación de tácticas",
+    "descripcion": "Relación directa entre las estrategias derivadas del cruce FODA (Fase III) y las tácticas operativas propuestas para el proyecto Burbuja de Sidra.",
+    "nota_fuente": "Elaboración propia del documento fuente (pp. 23-24 y 27).",
+    "items": [
+      {
+        "codigo": "F1, O3",
+        "cuadrante": "FO",
+        "cuadrante_nombre": "Estrategia FO (Ofensiva)",
+        "estrategia_foda": "Creación de paquete con productos locales usando la temática con el nicho poco atendido para ofrecer una experiencia que nadie más puede ofrecer.",
+        "tactica": "Diseñar un paquete temático especial o exclusivo, ya sean noches temáticas con degustaciones artesanales o alguna otra actividad interesante; de esta manera integraremos productos locales."
+      },
+      {
+        "codigo": "F4, O3",
+        "cuadrante": "FO",
+        "cuadrante_nombre": "Estrategia FO (Ofensiva)",
+        "estrategia_foda": "Se da a conocer en redes sociales y a OTAs los distintivos y certificaciones para acercarnos a mercados que busquen seguridad de calidad.",
+        "tactica": "Configurar fichas en OTAs y campañas con una gran segmentación en redes sociales; de esta manera se destacan sellos y certificaciones tanto en calidad como en seguridad."
+      },
+      {
+        "codigo": "F1, O4",
+        "cuadrante": "FO",
+        "cuadrante_nombre": "Estrategia FO (Ofensiva)",
+        "estrategia_foda": "Se usa el concepto temático para entrar a los programas de Pueblos Mágicos y obtener financiamiento de SECTUR.",
+        "tactica": "Integrar un expediente que vincule el concepto temático del producto con el concepto de glamping y los lineamientos de promociones turísticas y convocatorias de apoyo."
+      },
+      {
+        "codigo": "F1, A2",
+        "cuadrante": "FA",
+        "cuadrante_nombre": "Estrategia FA (Defensiva)",
+        "estrategia_foda": "Debido a la temática, puede venderse para eventos y bodas para compensar las temporadas bajas.",
+        "tactica": "Crear tarifas grupales y promociones especiales con el fin de hacer frente a temporadas bajas."
+      },
+      {
+        "codigo": "F2, A1",
+        "cuadrante": "FA",
+        "cuadrante_nombre": "Estrategia FA (Defensiva)",
+        "estrategia_foda": "Se presentarán actividades bajo techo para evitar todas al aire libre y así no cancelar visitas.",
+        "tactica": "Establecer protocolos de contingencia con base en los datos de la Comisión Ambiental de la Megalópolis (CAMe), con el fin de realizar un itinerario alternativo."
+      },
+      {
+        "codigo": "F3, A4",
+        "cuadrante": "FA",
+        "cuadrante_nombre": "Estrategia FA (Defensiva)",
+        "estrategia_foda": "Aprovechar la poca competencia temática en el destino.",
+        "tactica": "Posicionar la marca como un gran referente de la temática dentro de Zacatlán, mediante contenido educativo y comparativo para resaltar lo que diferencia al proyecto de otros alojamientos."
+      },
+      {
+        "codigo": "O1, D1",
+        "cuadrante": "DO",
+        "cuadrante_nombre": "Estrategia DO (Reorientación)",
+        "estrategia_foda": "Gracias a la capacitación constante de los trabajadores, no se requieren terceros para realizar el mantenimiento del glamping y se reducen los costos.",
+        "tactica": "Implementar de manera mensual un programa de capacitación interna sobre el mantenimiento preventivo de unidades y áreas comunes."
+      },
+      {
+        "codigo": "O3, D3",
+        "cuadrante": "DO",
+        "cuadrante_nombre": "Estrategia DO (Reorientación)",
+        "estrategia_foda": "La poca libertad de alteración del entorno natural puede fungir como estrategia de venta para el nicho de mercado, ya que favorece la experiencia del visitante.",
+        "tactica": "Acondicionar espacios adecuados con el fin de reforzar la confianza del huésped y consolidar una imagen auténtica y sostenible."
+      },
+      {
+        "codigo": "D4, O4",
+        "cuadrante": "DO",
+        "cuadrante_nombre": "Estrategia DO (Reorientación)",
+        "estrategia_foda": "Debido al limitado presupuesto de iniciación, el apoyo institucional puede favorecer la infraestructura del destino.",
+        "tactica": "Crear rutas de acceso y señalizaciones visibles vinculadas a cámaras con ayuda de autoridades locales."
+      }
+    ]
+  },
+  "plan_medios": {
+    "titulo": "2. Plan de medios",
+    "nota_fuente": "Elaboración propia del documento fuente (p. 28).",
+    "objetivo_general": "Posicionar a Burbuja de Sidra como una opción de glamping temático, sustentable y auténtico en Zacatlán de las Manzanas con el fin de obtener reservas directas y por medio de OTAs.",
+    "objetivos_especificos": [
+      {
+        "objetivo": "Dar a conocer el concepto de manzanas, sidra y prácticas sustentables con certificaciones.",
+        "meta": "Lograr un alto impacto de manera sostenible en redes sociales y mantener una fuerte alianza con la comunidad local."
+      },
+      {
+        "objetivo": "Generar solicitudes de reserva para gran parte de las unidades, impulsando paquetes de productos locales y eventos especiales.",
+        "meta": "Lograr una tasa de ocupación equilibrada y sostenible de acuerdo con la capacidad de las unidades."
+      },
+      {
+        "objetivo": "Crear confianza con los huéspedes de manera que perciban seguridad, relación calidad-precio y autenticidad del producto.",
+        "meta": "Fortalecer la reputación de marca y la conversión hacia reservas confirmadas."
+      }
+    ],
+    "medios_digitales": [
+      {
+        "medio": "Redes sociales (Instagram y TikTok)",
+        "detalle": "Promoción mediante videos cortos o reels mostrando la experiencia de hospedarse en una burbuja, recorridos, degustaciones y eventos próximos."
+      }
+    ],
+    "medios_analogicos": [
+      {
+        "medio": "Material impreso (folletos y códigos QR)",
+        "detalle": "Folletos y códigos QR colocados de forma responsable en zonas muy concurridas para apoyar la publicidad de Burbuja de Sidra."
+      }
+    ],
+    "estrategias_comunicacion_promocion": [
+      {
+        "herramienta": "Publicidad y contenido audiovisual",
+        "accion": "Producción de sesiones fotográficas y video para transmitir el concepto temático en medios digitales e impresos."
+      },
+      {
+        "herramienta": "Relaciones públicas y creadores",
+        "accion": "Colaboración con creadores de contenido y negocios locales de Zacatlán para generar confianza y alcance orgánico."
+      },
+      {
+        "herramienta": "Gestión de redes y OTAs",
+        "accion": "Administración continua de canales digitales directos (sitio web, WhatsApp Business, redes sociales) y plataformas de reserva (OTAs)."
+      },
+      {
+        "herramienta": "Promoción de ventas",
+        "accion": "Tarifas grupales, paquetes temáticos con productos locales y promociones especiales para temporadas bajas."
+      }
+    ]
+  },
+  "presupuesto": {
+    "titulo": "3. Presupuesto",
+    "nota_fuente": "Documento fuente (p. 29).",
+    "total_documento": 106080,
+    "total_calculado": 106170,
+    "diferencia_observada": 90,
+    "conceptos": [
+      {
+        "concepto": "Sesión fotográfica y video",
+        "frecuencia": 2,
+        "costo_unitario": 4500,
+        "costo_anual": 9000
+      },
+      {
+        "concepto": "Diseño e impresión de folletos",
+        "frecuencia": 4,
+        "costo_unitario": 1200,
+        "costo_anual": 4800
+      },
+      {
+        "concepto": "Señales, guías de unidad y avisos de contingencia",
+        "frecuencia": 1,
+        "costo_unitario": 3500,
+        "costo_anual": 3500
+      },
+      {
+        "concepto": "Colaboraciones con creadores de contenido",
+        "frecuencia": 6,
+        "costo_unitario": 2500,
+        "costo_anual": 15000
+      },
+      {
+        "concepto": "Compensación / Honorarios de gestión de marketing, redes y OTAs",
+        "frecuencia": 12,
+        "costo_unitario": 4500,
+        "costo_anual": 54000
+      },
+      {
+        "concepto": "Capacitación del equipo",
+        "frecuencia": 4,
+        "costo_unitario": 1500,
+        "costo_anual": 6000
+      },
+      {
+        "concepto": "Imprevistos",
+        "frecuencia": 1,
+        "costo_unitario": 13870,
+        "costo_anual": 13870
+      }
+    ]
+  },
+  "analisis_financiero": {
+    "titulo": "4. Análisis financiero",
+    "subtitulo": "Punto de equilibrio para varios productos y proyección de rentabilidad (pp. 29-31)",
+    "indicadores_base": [
+      {
+        "etiqueta": "Precio promedio por noche-unidad",
+        "valor": "$1,850.00 MXN",
+        "detalle": "Tarifa promedio considerada en el análisis"
+      },
+      {
+        "etiqueta": "Costos variables por noche-unidad",
+        "valor": "$650.00 MXN",
+        "detalle": "Consumos, limpieza, lavandería y amenidades"
+      },
+      {
+        "etiqueta": "Contribución marginal unitaria",
+        "valor": "$1,200.00 MXN",
+        "detalle": "64.86 % sobre el precio promedio"
+      },
+      {
+        "etiqueta": "Presupuesto anual de marketing",
+        "valor": "$106,080.00 MXN",
+        "detalle": "Cifra utilizada por el documento (suma real: $106,170.00)"
+      },
+      {
+        "etiqueta": "Inversión inicial estimada",
+        "valor": "$1,215,000.00 MXN",
+        "detalle": "Capital requerido para puesta en marcha"
+      },
+      {
+        "etiqueta": "Proyección de ventas (Año 1)",
+        "valor": "511 noches-unidad",
+        "detalle": "35 % de ocupación sobre 1,460 noches disponibles (4 unidades × 365 días)"
+      },
+      {
+        "etiqueta": "Ingresos proyectados anuales",
+        "valor": "$945,350.00 MXN",
+        "detalle": "511 noches × $1,850.00 MXN"
+      }
+    ],
+    "procedimientos": [
+      {
+        "titulo": "Contribución marginal unitaria",
+        "formula": "Contribución marginal = Precio promedio − Costo variable unitario",
+        "sustitucion": "$1,850.00 − $650.00 = $1,200.00 MXN",
+        "interpretacion": "Por cada noche-unidad vendida, el proyecto genera $1,200.00 MXN disponibles para cubrir los gastos de marketing y costos fijos."
+      },
+      {
+        "titulo": "Punto de equilibrio en unidades (noches-unidad)",
+        "formula": "PE (unidades) = Presupuesto anual de marketing / Contribución marginal unitaria",
+        "sustitucion": "$106,080.00 / $1,200.00 = 88.4 noches ≈ 88 noches",
+        "interpretacion": "Se requieren aproximadamente 88 noches-unidad vendidas al año únicamente para cubrir el presupuesto anual de marketing (equivalente al 17.3 % de las 511 noches proyectadas)."
+      },
+      {
+        "titulo": "Porcentaje de contribución marginal y punto de equilibrio en pesos",
+        "formula": "% Contribución marginal = Contribución marginal / Precio promedio  |  PE ($) = Presupuesto / % Contribución marginal",
+        "sustitucion": "% CM = $1,200.00 / $1,850.00 = 0.6486 (64.86 %)  →  PE ($) = $106,080.00 / 0.6486 = $163,552.27 MXN",
+        "interpretacion": "Las ventas mínimas necesarias para cubrir el presupuesto de marketing ascienden a $163,552.27 MXN (nota: sin redondear el divisor, $106,080 / (1,200/1,850) = $163,540.00 MXN)."
+      },
+      {
+        "titulo": "Retorno de inversión (ROI)",
+        "formula": "ROI = (Resultado preliminar / Inversión inicial) × 100",
+        "sustitucion": "($507,120.00 / $1,215,000.00) × 100 = 41.74 %",
+        "interpretacion": "El beneficio operativo preliminar antes de otros gastos no contemplados representa un rendimiento del 41.74 % anual sobre la inversión inicial."
+      },
+      {
+        "titulo": "Periodo de recuperación de la inversión (Payback)",
+        "formula": "Periodo de recuperación = Inversión inicial / Resultado preliminar anual",
+        "sustitucion": "$1,215,000.00 / $507,120.00 = 2.39 años (2.3958 ≈ 2.40 años)",
+        "interpretacion": "Manteniendo estos resultados preliminares, la inversión inicial se recuperaría en aproximadamente 2 años y 5 meses."
+      }
+    ],
+    "estado_resultados": [
+      {
+        "concepto": "Ingresos por ventas (511 noches × $1,850.00)",
+        "importe": 945350,
+        "tipo": "ingreso"
+      },
+      {
+        "concepto": "(−) Costos variables estimados (511 noches × $650.00)",
+        "importe": -332150,
+        "tipo": "costo"
+      },
+      {
+        "concepto": "Utilidad bruta / contribución marginal total",
+        "importe": 613200,
+        "tipo": "subtotal"
+      },
+      {
+        "concepto": "(−) Presupuesto anual de marketing",
+        "importe": -106080,
+        "tipo": "costo"
+      },
+      {
+        "concepto": "Resultado preliminar (beneficio operativo antes de otros gastos no contemplados)",
+        "importe": 507120,
+        "tipo": "total"
+      }
+    ],
+    "resumen_kpis": [
+      {
+        "nombre": "Punto de equilibrio (unidades)",
+        "valor": "88.4 noches",
+        "subtexto": "Cubre presupuesto de marketing"
+      },
+      {
+        "nombre": "Punto de equilibrio (pesos)",
+        "valor": "$163,552.27",
+        "subtexto": "Margen de contribución: 64.86 %"
+      },
+      {
+        "nombre": "Resultado preliminar Año 1",
+        "valor": "$507,120.00",
+        "subtexto": "Antes de otros gastos fijos"
+      },
+      {
+        "nombre": "Retorno de inversión (ROI)",
+        "valor": "41.74 %",
+        "subtexto": "Sobre $1,215,000.00 iniciales"
+      },
+      {
+        "nombre": "Periodo de recuperación",
+        "valor": "2 años y 5 meses",
+        "subtexto": "2.39 años según documento"
+      }
+    ]
+  },
+  "ruta_critica": {
+    "titulo": "5. Ruta crítica",
+    "subtitulo": "Plan de Marketing — Primer Año (M1 a M12)",
+    "descripcion": "Cronograma de actividades reconstruido a partir del diagrama de Gantt de la página 31 del documento original.",
+    "meses": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10", "M11", "M12"],
+    "actividades": [
+      { "id": "A1", "nombre": "Planeación empresarial", "inicio": 1, "fin": 2, "critica": false, "hito": null },
+      { "id": "A2", "nombre": "Trámites y permisos", "inicio": 1, "fin": 4, "critica": true, "hito": null },
+      { "id": "A3", "nombre": "Adecuación del terreno", "inicio": 3, "fin": 6, "critica": false, "hito": 6 },
+      { "id": "A4", "nombre": "Construcción y equipamiento", "inicio": 4, "fin": 8, "critica": true, "hito": 8 },
+      { "id": "A5", "nombre": "Identidad y página web", "inicio": 1, "fin": 5, "critica": false, "hito": null },
+      { "id": "A6", "nombre": "Contratación y capacitación", "inicio": 4, "fin": 8, "critica": true, "hito": null },
+      { "id": "A7", "nombre": "Campaña de lanzamiento", "inicio": 7, "fin": 8, "critica": false, "hito": null },
+      { "id": "A8", "nombre": "Inicio de operaciones", "inicio": 8, "fin": 12, "critica": true, "hito": 8 },
+      { "id": "A9", "nombre": "Estrategia en redes y OTAs", "inicio": 7, "fin": 12, "critica": true, "hito": null },
+      { "id": "A10", "nombre": "Evaluación de resultados", "inicio": 9, "fin": 12, "critica": false, "hito": null },
+      { "id": "A11", "nombre": "Alianzas y promoción local", "inicio": 6, "fin": 12, "critica": true, "hito": null }
+    ],
+    "observaciones_faltantes": [
+      "El documento original presenta únicamente el gráfico de Gantt (p. 31) sin tabla numérica de duraciones en días/semanas, actividades predecesoras formales ni cálculo de holguras (ES, EF, LS, LF) propios del método CPM.",
+      "En el encabezado de la imagen original aparece duplicada la columna «Mes 6 (M6)»; en esta versión web se normaliza la línea temporal a los 12 meses reales del primer año (M1 a M12).",
+      "Las barras en rojo e hitos con estrella (A2, A4, A6, A8, A9, A11 y los hitos de A3, A4 y A8) conservan la distinción visual del diagrama original."
+    ]
+  },
+  "validacion_academica": {
+    "titulo": "Observaciones de validación académica (para revisión con el profesor)",
+    "descripcion": "Se conservan íntegramente las cifras del documento original sin modificarlas unilateralmente. A continuación se documentan las inconsistencias matemáticas detectadas para su validación docente:",
+    "observaciones": [
+      {
+        "ubicacion": "Pág. 29 · Fase IV, apartado 3 (Presupuesto)",
+        "problema": "La suma aritmética de los 7 conceptos presupuestarios difiere del total reportado en la tabla.",
+        "original": "Total reportado en el documento: $106,080.00 MXN.",
+        "correcto": "$9,000 + $4,800 + $3,500 + $15,000 + $54,000 + $6,000 + $13,870 = $106,170.00 MXN (diferencia de $90.00 MXN). Con $106,170.00, el resultado preliminar sería $507,030.00 y el ROI de 41.73 %."
+      },
+      {
+        "ubicacion": "Pág. 30 · Fase IV, apartado 4 (Punto de equilibrio)",
+        "problema": "El punto de equilibrio se calcula dividiendo únicamente el presupuesto anual de marketing ($106,080) sin incluir otros costos fijos operativos; además, se redondea el porcentaje de contribución marginal a 4 decimales (0.6486).",
+        "original": "PE ($) = $106,080 / 0.6486 = $163,552.27 MXN; PE (unidades) = 88.4 noches.",
+        "correcto": "Sin redondeo intermedio (1,200 / 1,850), PE ($) = $163,540.00 MXN (y con suma real de $106,170.00 sería $163,678.75 MXN y 88.48 noches). Asimismo, conviene precisar si existen otros costos fijos operativos."
+      },
+      {
+        "ubicacion": "Pág. 31 · Fase IV, apartado 4 (Periodo de recuperación)",
+        "problema": "Truncamiento en el cociente del periodo de recuperación.",
+        "original": "1,215,000 / 507,120 = 2.39 años.",
+        "correcto": "1,215,000 / 507,120 = 2.39588... ≈ 2.40 años (equivalente a ~2 años y 4.75 meses)."
+      },
+      {
+        "ubicacion": "Pág. 12 · Fase II, apartado 3 (Estrategia de precios)",
+        "problema": "El precio promedio reportado no coincide con el promedio de las dos tarifas propuestas en la tabla inmediatamente superior.",
+        "original": "Glamping parejas: $1,800 MXN; Glamping familiar: $1,500 MXN. Precio promedio reportado: $1,850 MXN.",
+        "correcto": "El promedio simple entre $1,800 y $1,500 es $1,650.00 MXN (aunque en pág. 13 se proponen tarifas por temporada de $1,800 a $3,000)."
+      },
+      {
+        "ubicacion": "Pág. 13 · Fase II, apartado 3 (Costo unitario y comisión del intermediario)",
+        "problema": "Inconsistencia en la resta de contribución por noche y en la base utilizada para calcular la comisión del 15 %.",
+        "original": "Ingreso $1,850 − Costo variable $350 = Contribución $900. En Markup: Precio público $1,850, Comisión (15 %): $187.50, Ingreso antes de otros gastos: $1,062.50.",
+        "correcto": "$1,850 − $350 = $1,500.00 MXN (no $900). El 15 % de $1,850 es $277.50 MXN (no $187.50, que corresponde al 15 % de $1,250) y el ingreso neto sería $1,572.50 MXN. Además, en pág. 14 y 29 el costo variable cambia a $650."
+      },
+      {
+        "ubicacion": "Pág. 7 vs. Págs. 14, 21 y 32 (Número de unidades)",
+        "problema": "Diferencia en la capacidad instalada del glamping entre secciones.",
+        "original": "Pág. 7 menciona 10 unidades; págs. 14, 21 y 32 utilizan 4 unidades (4 × 365 = 1,460 noches).",
+        "correcto": "Confirmar con el docente si el escenario base del ejemplo corresponde a 4 unidades iniciales con proyección futura a 10."
+      }
+    ]
+  }
+}

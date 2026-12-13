@@ -1,0 +1,167 @@
+{
+  "id": "fase-1",
+  "titulo": "Fase I: Encuadre empresarial y análisis situacional",
+  "subtitulo": "Ejemplo de un plan de marketing: Burbuja de Sidra (páginas 4 a 8)",
+  "estado": "disponible",
+  "introduccion": "En esta fase se establece la identidad legal y corporativa de Burbuja de Sidra, se define su filosofía empresarial (misión, visión y valores), se analiza el comportamiento de la oferta y la demanda turística en Zacatlán mediante indicadores oficiales y se fijan las metas estratégicas de posicionamiento, ocupación y calidad operativa.",
+  "constitucion": {
+    "titulo": "1. Constitución de la empresa",
+    "nota_fuente": "Elaboración propia del documento fuente (p. 4).",
+    "datos": [
+      {
+        "etiqueta": "Nombre de la empresa",
+        "valor": "Burbuja de Sidra",
+        "detalle": "Hace referencia a la identidad de Zacatlán de las Manzanas, brindando la experiencia de hospedarse en una burbuja inspirada en la tradicional sidra de Zacatlán."
+      },
+      {
+        "etiqueta": "Giro de la empresa",
+        "valor": "Prestadora de servicios turísticos",
+        "detalle": "Enfocada en el servicio de alojamiento con experiencias de naturaleza y recreación."
+      },
+      {
+        "etiqueta": "Tipo de sociedad",
+        "valor": "Sociedad de Responsabilidad Limitada de Capital Variable (S. de R.L. de C.V.)",
+        "detalle": "Permite la participación de varios socios y limita su responsabilidad al monto de sus aportaciones."
+      }
+    ]
+  },
+  "filosofia": {
+    "titulo": "2. Filosofía empresarial",
+    "nota_fuente": "Elaboración propia del documento fuente (pp. 4-5).",
+    "mision": "Proporcionar experiencias de hospedaje únicas en contacto con la naturaleza que sean confortables para nuestros huéspedes, ofreciendo una experiencia cultural, responsable y auténtica en Zacatlán de las Manzanas.",
+    "vision": "Posicionarnos como una empresa líder de hospedaje reconocida en Zacatlán de las Manzanas por ofrecer experiencias relacionadas con la identidad local, siendo una empresa innovadora y sustentable que se convierta en una opción atractiva para viajeros que buscan conectar con la naturaleza.",
+    "valores": [
+      {
+        "nombre": "Sustentabilidad",
+        "icono": "fa-seedling",
+        "descripcion": "Reducir el impacto ambiental y cuidar los recursos naturales."
+      },
+      {
+        "nombre": "Hospitalidad",
+        "icono": "fa-handshake-angle",
+        "descripcion": "Brindar un trato amable, respetuoso y personalizado."
+      },
+      {
+        "nombre": "Responsabilidad",
+        "icono": "fa-shield-halved",
+        "descripcion": "Cumplir con las normas de seguridad, higiene y operación."
+      },
+      {
+        "nombre": "Respeto",
+        "icono": "fa-heart",
+        "descripcion": "Promover una convivencia respetuosa entre huéspedes, comunidad, mascotas y naturaleza."
+      },
+      {
+        "nombre": "Identidad local",
+        "icono": "fa-landmark",
+        "descripcion": "Valorar la cultura, gastronomía y productos de Zacatlán."
+      },
+      {
+        "nombre": "Innovación",
+        "icono": "fa-lightbulb",
+        "descripcion": "Crear experiencias diferentes dentro del alojamiento turístico."
+      },
+      {
+        "nombre": "Inclusión",
+        "icono": "fa-users",
+        "descripcion": "Ofrecer espacios y servicios que consideren diferentes tipos de visitantes."
+      }
+    ]
+  },
+  "oferta_demanda": {
+    "titulo": "3. Análisis de la oferta y la demanda",
+    "nota_fuente": "Fuentes: DataTur (SECTUR) y boletín oficial del H. Ayuntamiento de Zacatlán (pp. 5-7).",
+    "indicadores_destino": [
+      {
+        "etiqueta": "Afluencia turística en Zacatlán",
+        "valor": "1,021,022 visitantes",
+        "detalle": "Consolidado como el Mejor Pueblo Mágico de Puebla y de México según cifras de DataTur."
+      },
+      {
+        "etiqueta": "Crecimiento respecto a 2024",
+        "valor": "+7.46 %",
+        "detalle": "Incremento sostenido en la llegada de turistas al municipio."
+      },
+      {
+        "etiqueta": "Eventos ancla del destino",
+        "valor": "Turismo cultural y deportivo",
+        "detalle": "ATMEX, Blue-Ruta, Ruta del Pulque, Feria de los Muertos, Mi Navidad en Zacatlán, Spartan y Copa Nacional Indígena."
+      }
+    ],
+    "contexto_parrafos": [
+      "El municipio de Zacatlán sigue consolidándose como el Mejor Pueblo Mágico de Puebla y de México; así lo reflejan las cifras de DataTur publicadas por el Gobierno del Estado para mostrar el crecimiento en afluencia turística que han tenido los Pueblos Mágicos, los museos, las zonas arqueológicas y la capital poblana.",
+      "A Zacatlán llegaron 1,021,022 visitantes, lo que significa un crecimiento de 7.46 por ciento de afluencia turística con respecto a 2024, contando con eventos tan importantes como ATMEX (la convención de turismo de aventura más importante de América Latina), la Blue-Ruta, la Ruta del Pulque, así como la Feria de los Muertos y Mi Navidad en Zacatlán. También en 2025 el Pueblo Mágico se posicionó como un importante destino de turismo deportivo con la organización del Spartan, la Carrera Artesana, la Copa Nacional Indígena «Oscar Diablo» Castellanos —donde el municipio contó con la visita del exjugador de la NBA Horacio Llamas—, así como el Torneo Nacional de Futbol 7."
+    ],
+    "graficas": [
+      {
+        "titulo": "Figura 1. Llegadas de turistas a Puebla (2023–2026)",
+        "imagen": "assets/img/unidad-05/burbuja-llegadas-puebla.png",
+        "alt": "Gráfica de barras de llegadas de turistas a Puebla por categoría de estrellas de 2023 a 2026",
+        "fuente": "Elaboración propia del documento fuente con datos de DataTur (SECTUR).",
+        "url_fuente": "https://datatur.sectur.gob.mx/SitePages/inicio.aspx"
+      },
+      {
+        "titulo": "Figura 2. Porcentaje de ocupación en Puebla (2023–2026)",
+        "imagen": "assets/img/unidad-05/burbuja-ocupacion-puebla.png",
+        "alt": "Gráfica de barras del porcentaje de ocupación hotelera en Puebla por categoría de estrellas de 2023 a 2026",
+        "fuente": "Elaboración propia del documento fuente con datos de DataTur (SECTUR).",
+        "url_fuente": "https://datatur.sectur.gob.mx/SitePages/inicio.aspx"
+      }
+    ],
+    "analisis_oportunidad": "Para Burbuja de Sidra, establecerse en Zacatlán, Puebla, favorece un crecimiento y desarrollo efectivos: gracias a la ocupación hotelera, la alta afluencia de visitantes en Puebla y la creciente llegada de turistas a Zacatlán, la demanda de empresas de hospedaje continúa en aumento. Además, la empresa ofrece una propuesta diferenciada respecto a un establecimiento tradicional al integrar contacto con la naturaleza, experiencias personalizadas y elementos tradicionales de Zacatlán.",
+    "demanda_descripcion": "La demanda turística en Zacatlán está relacionada principalmente con visitantes que buscan conocer un destino de montaña, realizar actividades recreativas, disfrutar paisajes y conocer su cultura y gastronomía.",
+    "perfil_turistas": [
+      "Familias que buscan actividades recreativas.",
+      "Jóvenes y adultos que disfrutan del turismo de naturaleza.",
+      "Turistas con intereses gastronómicos tradicionales.",
+      "Viajeros que desean hospedarse en lugares pet-friendly.",
+      "Parejas interesadas en salidas románticas y en salir de la rutina."
+    ],
+    "oferta_descripcion": "Existen diversos tipos de establecimientos de hospedaje en Zacatlán, tales como glampings, cabañas y hoteles alrededor de las zonas verdes del lugar elegido.",
+    "competidores_directos": [
+      {
+        "nombre": "Cabañas Huerta La Misión",
+        "factor": "Cercanía con el terreno designado"
+      },
+      {
+        "nombre": "Zacatlán de las Manzanas Puebla Inn",
+        "factor": "Cercanía con el terreno designado"
+      },
+      {
+        "nombre": "Campamento Monina",
+        "factor": "Cercanía con el terreno designado"
+      }
+    ],
+    "fuentes_seccion": [
+      {
+        "etiqueta": "Boletín oficial H. Ayuntamiento de Zacatlán (10 de enero de 2026)",
+        "url": "https://zacatlan.gob.mx/boletines/2026/01/10/zacatlan-se-consolida-como-el-mejor-pueblo-magico-fuera-de-la-zona-conurbada-de-puebla/"
+      },
+      {
+        "etiqueta": "Sistema Nacional de Información Estadística del Sector Turismo de México (DataTur - SECTUR)",
+        "url": "https://datatur.sectur.gob.mx/SitePages/inicio.aspx"
+      }
+    ]
+  },
+  "fijacion_metas": {
+    "titulo": "4. Fijación de metas",
+    "nota_fuente": "Elaboración propia del documento fuente (pp. 7-8).",
+    "metas": [
+      {
+        "titulo": "Posicionamiento y reputación digital",
+        "indicador": "Top 5 en Zacatlán · 4.5 ★ en Tripadvisor",
+        "descripcion": "El glamping Burbuja de Sidra se proyecta como uno de los 5 mejores alojamientos para hospedarse en el pueblo de Zacatlán de las Manzanas, manteniendo una calificación mínima de 4.5 en la plataforma Tripadvisor."
+      },
+      {
+        "titulo": "Ocupación y capacidad operativa",
+        "indicador": "50 % temp. baja · 90–100 % temp. alta (10 unidades)",
+        "descripcion": "Se proyecta alcanzar una ocupación mínima de 50 % en temporadas bajas y de 90 % a 100 % en temporadas altas, operando con 10 unidades."
+      },
+      {
+        "titulo": "Calidad en el servicio y estandarización",
+        "indicador": "Cero quejas de limpieza y procesos estandarizados",
+        "descripcion": "El glamping no recibe quejas ni reseñas negativas en cuanto a limpieza y experiencia general del huésped, y cuenta con procesos estandarizados para check-in, mantenimiento y operación que permiten el óptimo funcionamiento del establecimiento."
+      }
+    ]
+  }
+}

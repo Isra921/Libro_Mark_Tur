@@ -229,7 +229,7 @@
             background: var(--card-bg);
             border-radius: 15px;
             border-left: 4px solid var(--secondary);
-            text-align: justify;
+            text-align: left;
         }
 
         .section {
@@ -284,7 +284,7 @@
 
         .content p {
             margin-bottom: 15px;
-            text-align: justify;
+            text-align: left;
         }
 
         .content ul, .content ol {
@@ -806,7 +806,7 @@ h1 {
   background: var(--card-bg);
   border-radius: 15px;
   border-left: 4px solid var(--secondary);
-  text-align: justify;
+  text-align: left;
 }
 .intro-tema-3-2 {
   max-width: 900px;
@@ -815,7 +815,7 @@ h1 {
   background: var(--card-bg);
   border-radius: 15px;
   border-left: 4px solid var(--secondary);
-  text-align: justify;
+  text-align: left;
 }
 .intro-tema-3-2 ul {
   padding-left: 2rem;
@@ -882,7 +882,7 @@ h1 {
 
 .content p {
   margin-bottom: 15px;
-  text-align: justify;
+  text-align: left;
 }
 
 .content ul,
@@ -1209,7 +1209,7 @@ footer {
 .arbol-animado p {
   line-height: 1.5;
   margin: 8px 0 14px;
-  text-align: justify;
+  text-align: left;
 }
 
 .layout-arbol {

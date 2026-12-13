@@ -1,0 +1,39 @@
+{
+  "id": "conclusiones",
+  "titulo": "Conclusiones del ejemplo: Burbuja de Sidra",
+  "subtitulo": "Síntesis final del caso práctico (página 32 del documento fuente)",
+  "estado": "disponible",
+  "aviso_editorial": "Las siguientes conclusiones corresponden exclusivamente al ejemplo aplicado «Burbuja de Sidra» y no sustituyen la conclusión general del polilibro Marketing en Turismo.",
+  "ejes": [
+    {
+      "titulo": "Propuesta de valor",
+      "icono": "fa-gem",
+      "texto": "Burbuja de Sidra desarrolla un concepto de alojamiento tipo glamping en Zacatlán de las Manzanas pensado para parejas y viajeros que buscan privacidad y aventura sin perder el confort, manteniendo contacto directo con la esencia cultural y gastronómica local. La primera fase demuestra que el concepto es innovador y tiene potencial para prosperar gracias a su propuesta de valor; aunque un concepto fresco no garantiza por sí solo el éxito, constituye la carta de presentación y primera impresión ante el huésped interesado."
+    },
+    {
+      "titulo": "Posicionamiento de la empresa",
+      "icono": "fa-bullseye",
+      "texto": "Tras analizar el entorno, el mercado, la competencia y trazar las estrategias comerciales, el proyecto se perfila como una opción sólida de hospedaje en el destino, respaldada por un servicio especializado y una atención personalizada que aseguren la satisfacción del cliente y la diferenciación frente a alojamientos tradicionales."
+    },
+    {
+      "titulo": "Rentabilidad",
+      "icono": "fa-coins",
+      "texto": "El plan sustenta la rentabilidad del proyecto y sus proyecciones a corto, mediano y largo plazo, apoyándose en el cálculo de contribución marginal, punto de equilibrio, retorno de inversión (ROI) y periodo de recuperación dentro del marco legal requerido en el destino."
+    },
+    {
+      "titulo": "Crecimiento y expansión",
+      "icono": "fa-seedling",
+      "texto": "En una etapa inicial, el proyecto contempla operar con 4 burbujas para facilitar su introducción al mercado, darse a conocer, mantener un servicio especializado y manejar eficientemente los recursos, con miras a ampliar posteriormente las unidades de operación y la infraestructura inicial."
+    },
+    {
+      "titulo": "Viabilidad del proyecto",
+      "icono": "fa-circle-check",
+      "texto": "A pesar de que el proyecto podría enfrentar algunas dificultades externas, su viabilidad es prometedora al cumplir con las condiciones legales del destino necesarias para acceder a financiamiento gubernamental y apoyo institucional."
+    },
+    {
+      "titulo": "Perspectivas del proyecto",
+      "icono": "fa-compass",
+      "texto": "Burbuja de Sidra funge como pionero en los alojamientos temáticos dentro de Zacatlán de las Manzanas, lo que le permite aprovechar una ventaja competitiva de «mar azul» durante un periodo considerable en el destino turístico."
+    }
+  ]
+}

@@ -45,7 +45,7 @@
   margin: 0 0 12px;
   color: var(--text-soft);
   line-height: 1.65;
-  text-align: justify;
+  text-align: left;
 }
 
 .au-texto strong,

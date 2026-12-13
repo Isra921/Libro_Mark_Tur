@@ -204,7 +204,7 @@ a.t-index__link:hover { background: var(--primary-soft); color: var(--text-light
 .t-prose p,
 .t-prose li,
 .t-callout p {
-  text-align: justify;
+  text-align: left;
   hyphens: auto;
 }
 /* Títulos/notas de tabla y lista de referencias conservan alineación izquierda (APA) */

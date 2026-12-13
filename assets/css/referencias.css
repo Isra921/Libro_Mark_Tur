@@ -245,7 +245,7 @@
 }
 
 .r-hero__lead,
-.r-card__desc { text-align: justify; hyphens: auto; }
+.r-card__desc { text-align: left; hyphens: auto; }
 
 .r-card__desc {
   margin: 0;
@@ -380,4 +380,4 @@ a.r-meta-tag:hover { color: var(--primary); border-color: color-mix(in srgb, var
 .r-card__body { min-width: 0; }
 
 .r-card__citation,
-.r-citation { overflow-wrap: anywhere; }
+.r-citation, .r-card__citation, .r-card__citation a { overflow-wrap: anywhere; word-break: break-word; }

@@ -3,7 +3,7 @@
     "id": 1,
     "type": "opcion_multiple",
     "category": "Fundamentos de plan de marketing",
-    "question": "En el diagnóstico de Valle Sereno, el hotel Casona de Piedra establece el objetivo: 'Aumentar las reservas directas en un 25% durante los próximos 18 meses mediante un nuevo motor web y programa de fidelización'. ¿Qué metodología de formulación de objetivos cumple este enunciado?",
+    "question": "En el diagnóstico de Valle Sereno, el hotel Casona de Piedra establece el objetivo: \"Aumentar las reservas directas en un 25 % durante los próximos 18 meses mediante un nuevo motor web y programa de fidelización\". ¿Qué metodología de formulación de objetivos cumple este enunciado?",
     "options": [
       "Metodología SMART (Específico, Medible, Alcanzable, Relevante y con Límite de Tiempo)",
       "Modelo de regresión econométrica cuadrática",
@@ -11,27 +11,27 @@
       "Estrategia de penetración ciega de mercado"
     ],
     "answer": "Metodología SMART (Específico, Medible, Alcanzable, Relevante y con Límite de Tiempo)",
-    "explanation": "Un objetivo SMART define con precisión la meta (reservas directas), la magnitud cuantificable (25%), la viabilidad estratégica y el horizonte temporal exacto (18 meses)."
+    "explanation": "Un objetivo SMART define con precisión la meta (reservas directas), la magnitud cuantificable (25 %), la viabilidad estratégica y el horizonte temporal exacto (18 meses)."
   },
   {
     "id": 2,
     "type": "opcion_multiple",
     "category": "Fundamentos de plan de marketing",
-    "question": "Al estructurar la estrategia de Marketing Mix para comercializar experiencias culturales y gastronómicas en Valle Sereno durante días hábiles, ¿cuál de las siguientes acciones pertenece a la variable 'Producto' (Product)?",
+    "question": "Al estructurar la estrategia de Marketing Mix para comercializar experiencias culturales y gastronómicas en Valle Sereno durante días hábiles, ¿cuál de las siguientes acciones pertenece a la variable \"Producto\" (Product)?",
     "options": [
-      "Diseño y empaquetamiento del itinerario 'Ruta del Vino y Tradición Otomí' con cata guiada y taller artesanal",
-      "Descuento del 15% por pago anticipado en reservas de martes a jueves",
+      "Diseño y empaquetamiento del itinerario \"Ruta del Vino y Tradición Otomí\" con cata guiada y taller artesanal",
+      "Descuento del 15 % por pago anticipado en reservas de martes a jueves",
       "Pauta publicitaria digital en redes sociales dirigida a audiencias de ciudades emisoras cercanas",
       "Firma de convenio de comisión preferencial con agencias de viaje mayoristas"
     ],
-    "answer": "Diseño y empaquetamiento del itinerario 'Ruta del Vino y Tradición Otomí' con cata guiada y taller artesanal",
+    "answer": "Diseño y empaquetamiento del itinerario \"Ruta del Vino y Tradición Otomí\" con cata guiada y taller artesanal",
     "explanation": "El diseño y empaquetamiento de experiencias tangibles e intangibles constituye la configuración de la variable Producto dentro de la mezcla de mercadotecnia turística."
   },
   {
     "id": 3,
     "type": "opcion_multiple",
     "category": "Notas de la OMT",
-    "question": "De acuerdo con las notas conceptuales y metodológicas de la Organización Mundial del Turismo (OMT), ¿cuál es la distinción técnica fundamental entre un 'turista' y un 'excursionista'?",
+    "question": "De acuerdo con las notas conceptuales y metodológicas de la Organización Mundial del Turismo (OMT), ¿cuál es la distinción técnica fundamental entre un \"turista\" y un \"excursionista\"?",
     "options": [
       "El turista pernocta al menos una noche en un alojamiento del destino, mientras que el excursionista es un visitante del mismo día sin pernocta",
       "El turista viaja únicamente con fines recreativos, mientras que el excursionista viaja con motivos de negocios",
@@ -45,7 +45,7 @@
     "id": 4,
     "type": "opcion_multiple",
     "category": "Notas de la OMT",
-    "question": "Valle Sereno registra una tasa de ocupación hotelera del 92% en fines de semana festivos pero sólo del 22% de lunes a jueves. ¿Qué fenómeno turístico describe esta problemática según los indicadores de la OMT y qué indicador permite medir su concentración temporal?",
+    "question": "Valle Sereno registra una tasa de ocupación hotelera del 92 % en fines de semana festivos pero sólo del 22 % de lunes a jueves. ¿Qué fenómeno turístico describe esta problemática según los indicadores de la OMT y qué indicador permite medir su concentración temporal?",
     "options": [
       "Estacionalidad turística, medida a través del Índice de Estacionalidad y la curva de distribución de pernoctaciones mensuales y semanales",
       "Paradoja de Giffen, medida mediante la curva de indiferencia del consumidor",
@@ -59,11 +59,11 @@
     "id": 5,
     "type": "opcion_multiple",
     "category": "Empresa turística",
-    "question": "Las MiPyMEs de alojamiento y ecoturismo de Valle Sereno abonan hasta el 28% de su tarifa neta a plataformas intermediarias internacionales (OTAs). ¿Cuál es la estrategia recomendada en el plan de marketing para incrementar el margen operativo sin perder presencia de mercado?",
+    "question": "Las MiPyMEs de alojamiento y ecoturismo de Valle Sereno abonan hasta el 28 % de su tarifa neta a plataformas intermediarias internacionales (OTAs). ¿Cuál es la estrategia recomendada en el plan de marketing para incrementar el margen operativo sin perder presencia de mercado?",
     "options": [
       "Implementar una estrategia de distribución omnicanal con incentivos de reserva directa (tarifas con valor añadido, cancelación flexible y fidelización) manteniendo las OTAs como vitrina de captación",
       "Eliminar de inmediato y por completo la presencia digital en todos los motores de búsqueda y portales web",
-      "Aumentar el precio final de las OTAs en un 100% para compensar las comisiones sin previo estudio de demanda",
+      "Aumentar el precio final de las OTAs en un 100 % para compensar las comisiones sin previo estudio de demanda",
       "Transformar la empresa hotelera en una agencia de viajes mayorista emisor exclusivamente"
     ],
     "answer": "Implementar una estrategia de distribución omnicanal con incentivos de reserva directa (tarifas con valor añadido, cancelación flexible y fidelización) manteniendo las OTAs como vitrina de captación",

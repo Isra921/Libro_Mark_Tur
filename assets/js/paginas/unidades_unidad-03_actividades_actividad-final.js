@@ -4,7 +4,41 @@
 // ==========================================================================
 
 let u3ActiveTool = 'mefe_mefi';
+let u3Simulado = false;
 const u3State = { 1: null, 2: null, 3: null, 4: null };
+
+function actualizarDiagramaU3() {
+    const auditTitle = document.getElementById('u3AuditTitle');
+    const auditScore = document.getElementById('u3AuditScore');
+    const badgeInt = document.getElementById('u3BadgeInternal');
+    const matrixStatus = document.getElementById('u3MatrixStatus');
+    const mpcScore = document.getElementById('u3MpcScore');
+    const badgeMpc = document.getElementById('u3BadgeMpc');
+
+    if (u3ActiveTool === 'mefe_mefi') {
+        if (auditTitle) auditTitle.textContent = 'Auditoría MEFI y MEFE';
+        if (auditScore) auditScore.textContent = 'MEFI: 2.85 · MEFE: 2.75';
+        if (badgeInt) badgeInt.innerHTML = '<i class="fas fa-check"></i> Posición sólida (>2.50)';
+        if (matrixStatus) matrixStatus.textContent = u3Simulado ? 'CRUCE TOWS: FO + DO Activos' : 'CRUCE TOWS: Cuadrante FO';
+    } else if (u3ActiveTool === 'bcg') {
+        if (auditTitle) auditTitle.textContent = 'Cartera BCG (4 productos)';
+        if (auditScore) auditScore.textContent = 'Estrella + Vaca Lechera';
+        if (badgeInt) badgeInt.innerHTML = '<i class="fas fa-chart-pie"></i> Flujo equilibrado';
+        if (matrixStatus) matrixStatus.textContent = u3Simulado ? 'BCG: Vaca financia Interrogante' : 'CARTERA BCG: Asignación';
+    } else {
+        if (auditTitle) auditTitle.textContent = 'Evaluación Competitiva (MPC)';
+        if (auditScore) auditScore.textContent = u3Simulado ? 'Brecha digital cerrada (4/4)' : 'Brecha en reserva web (2/4)';
+        if (badgeInt) badgeInt.innerHTML = u3Simulado
+            ? '<i class="fas fa-rocket"></i> Motor web 24/7 activo'
+            : '<i class="fas fa-triangle-exclamation"></i> Mejora digital requerida';
+        if (matrixStatus) matrixStatus.textContent = u3Simulado ? 'MPC: Liderazgo consolidado' : 'MPC: Diagnóstico rival';
+    }
+
+    if (mpcScore) mpcScore.textContent = u3Simulado ? 'Rutas: 3.75 vs Rival: 3.00' : 'Rutas: 3.25 vs Rival: 3.00';
+    if (badgeMpc) badgeMpc.innerHTML = u3Simulado
+        ? '<i class="fas fa-award"></i> Líder absoluto (+0.75)'
+        : '<i class="fas fa-award"></i> Líder regional (+0.25)';
+}
 
 function setU3Tool(tool) {
     u3ActiveTool = tool;
@@ -49,7 +83,7 @@ function setU3Tool(tool) {
         btnBcg?.classList.add('active');
         panel.innerHTML = `
             <h4 style="margin:0 0 0.75rem; font-size:0.95rem; color:#E7D9A6;"><i class="fas fa-chart-pie"></i> Cartera de Productos · Matriz BCG</h4>
-            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:0.75rem; text-align:center;">
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; text-align:center;">
                 <div style="background:rgba(231,217,166,0.08); border:1px solid #E7D9A6; padding:0.75rem; border-radius:8px;">
                     <span style="font-size:0.8rem; font-weight:700; color:#E7D9A6;">⭐ ESTRELLA (Alto Crecimiento / Alta Cuota)</span>
                     <p style="margin:0.25rem 0 0; font-size:0.85rem; color:#fff;"><strong>Ruta del Vino & Queserías</strong><br><small style="color:var(--text-muted);">Autofinancia su expansión y crece al 28%</small></p>
@@ -95,7 +129,7 @@ function setU3Tool(tool) {
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.06);">
                             <td style="padding:0.5rem;">Reserva web inmediata 24/7</td>
                             <td>0.25</td>
-                            <td style="color:#FFFFFF;" id="mpcRutasWeb">2 (0.50)</td>
+                            <td style="color:#FFFFFF;" id="mpcRutasWeb">${u3Simulado ? '<strong style="color:#FFFFFF;">4 (1.00) 🚀</strong>' : '2 (0.50)'}</td>
                             <td>3 (0.75)</td>
                             <td>4 (1.00)</td>
                         </tr>
@@ -116,7 +150,7 @@ function setU3Tool(tool) {
                         <tr style="font-weight:700;">
                             <td style="padding:0.5rem;">Puntaje Ponderado Total</td>
                             <td>1.00</td>
-                            <td style="color:#FFFFFF; font-size:1rem;" id="mpcRutasTotal">3.25</td>
+                            <td style="color:#FFFFFF; font-size:1rem;" id="mpcRutasTotal">${u3Simulado ? '<strong style="color:#FFFFFF; font-size:1.1rem;">3.75 (Líder absoluto)</strong>' : '3.25'}</td>
                             <td style="color:#FFFFFF; font-size:1rem;">3.00</td>
                             <td style="color:#E7D9A6; font-size:1rem;">3.00</td>
                         </tr>
@@ -129,6 +163,7 @@ function setU3Tool(tool) {
         `;
         logToConsole('[VISTA] Matriz del Perfil Competitivo (MPC) activa. Brecha crítica identificada en la digitalización de la reserva.', 'info');
     }
+    actualizarDiagramaU3();
 }
 
 function simularEstrategiaU3() {
@@ -160,17 +195,17 @@ function simularEstrategiaU3() {
     }, 1200);
 
     setTimeout(() => {
-        logToConsole('[RESULTADO TOWS] Lanzamiento de la "Ruta Enológica VIP" proyecta captar +35% de cuota de mercado en 90 días.', 'success');
+        u3Simulado = true;
+        logToConsole('[RESULTADO TOWS] Lanzamiento de la "Ruta Enológica VIP" proyecta captar +35\u202F% de cuota de mercado en 90 días.', 'success');
         logToConsole('[RESULTADO BCG] El tour de aventura alcanza su punto de equilibrio gracias a la inversión de $220,000 transferida de la Vaca.', 'success');
         logToConsole('[RESULTADO MPC] Con la digitalización web, el score competitivo de Rutas del Centro asciende a 3.75 superando a Bajío Express (3.00) y ViajaFácil (3.00).', 'success');
 
         const mpcWeb = document.getElementById('mpcRutasWeb');
         const mpcTot = document.getElementById('mpcRutasTotal');
         if (mpcWeb) mpcWeb.innerHTML = '<strong style="color:#FFFFFF;">4 (1.00) 🚀</strong>';
-        if (mpcTot) mpcTot.innerHTML = '<strong style="color:#FFFFFF; font-size:1.1rem;">3.75 (Líder Absoluto)</strong>';
+        if (mpcTot) mpcTot.innerHTML = '<strong style="color:#FFFFFF; font-size:1.1rem;">3.75 (Líder absoluto)</strong>';
 
-        const u3MpcScore = document.getElementById('u3MpcScore');
-        if (u3MpcScore) u3MpcScore.textContent = 'Rutas: 3.75 vs Rival: 3.00';
+        actualizarDiagramaU3();
 
         if (packetEl) {
             packetEl.className = 'channel-packet';
@@ -260,4 +295,16 @@ function clearConsoleU3() {
 
 document.addEventListener('DOMContentLoaded', () => {
     setU3Tool('mefe_mefi');
+
+    const btnTop = document.getElementById('scrollToTop');
+    const bar = document.getElementById('readingProgressBar');
+    if (btnTop) {
+        btnTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
+    window.addEventListener('scroll', () => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        if (btnTop) btnTop.classList.toggle('visible', scrollTop > 250);
+        if (bar && docHeight > 0) bar.style.width = `${Math.min(100, (scrollTop / docHeight) * 100)}%`;
+    }, { passive: true });
 });

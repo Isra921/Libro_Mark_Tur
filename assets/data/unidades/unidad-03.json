@@ -6,8 +6,8 @@
   "lema": "Las matrices deben producir decisiones comprobables, no sólo puntuaciones.",
   "duracion_horas": 16,
   "introduccion": [
-    "Nos permitirá establecer los elementos necesarios en la aplicación de estrategias en donde todos puedan competir con las mismas reglas para que al final el liente sea el más beneficiado en la visita de estos a los lugares turísticos.",
-    "En esta unidad mostraremos el análisis interno y externos que con lleva un plan de marketing con aplicación de diferentes matrices con el fin de que se comprenda como se estructura su creación con base a la toma de decisiones, así como las rutas que son importantes para los clientes y el beneficio de utilizar operadoras que ofrecen sus servicios."
+    "Nos permitirá establecer los elementos necesarios en la aplicación de estrategias donde todos puedan competir con las mismas reglas, para que al final el cliente sea el más beneficiado en su visita a los lugares turísticos.",
+    "En esta unidad mostraremos el análisis interno y externo que conlleva un plan de marketing con aplicación de diferentes matrices, con el fin de que se comprenda cómo se estructura su creación con base en la toma de decisiones, así como las rutas que son importantes para los clientes y el beneficio de utilizar operadoras que ofrecen sus servicios."
   ],
   "video": {
     "titulo": "Video introductorio: Elaboración e implementación de estrategias",
@@ -88,6 +88,14 @@
     "descripcion": "Aplica diagnósticos MEFE, MEFI, cruces TOWS, cartera BCG, Ansoff y perfil competitivo MPC para la toma de decisiones estratégicas.",
     "url": "unidades/unidad-03/actividades/actividad-final.html"
   },
+  "proyecto_integrador": {
+    "eyebrow": "Vinculación con el proyecto integrador",
+    "nombre": "Ejemplo Burbuja de Sidra · Fase III: Análisis estratégico",
+    "descripcion": "Accede directamente a la fase de análisis estratégico y formulación de estrategias del ejemplo Burbuja de Sidra en el Proyecto integrador.",
+    "boton": "Ir a Fase III del ejemplo",
+    "icono": "fa-chess-knight",
+    "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html?fase=fase-3"
+  },
   "objetivo": "Elaborar matrices estratégicas a partir de su clasificación y del análisis del entorno, comprendiendo qué pregunta responde cada herramienta, cómo construirla y cuáles son sus límites, para transformar el diagnóstico de una empresa turística en decisiones comprobables.",
   "competencias": [
     "Elabora matrices estratégicas a partir de su clasificación y análisis del entorno.",
@@ -97,6 +105,10 @@
     "Traduce las decisiones estratégicas en acciones con responsables, plazos e indicadores de seguimiento."
   ],
   "material_apoyo": [
+    {
+      "nombre": "Ejemplo Burbuja de Sidra: Análisis estratégico (Fase III)",
+      "url": "unidades/unidad-05/proyecto-integrador/ejemplo.html?fase=fase-3"
+    },
     {
       "nombre": "Referencias bibliográficas de la unidad",
       "url": "unidades/unidad-03/referencias.html"
