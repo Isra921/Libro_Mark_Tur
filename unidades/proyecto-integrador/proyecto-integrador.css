@@ -1,0 +1,765 @@
+/* ==========================================================================
+   PROYECTO INTEGRADOR — Estilos propios
+   Paleta heredada de variables.css (verde botella)
+   ========================================================================== */
+
+/* ---- Hero ---- */
+.pi-hero {
+  background: linear-gradient(135deg, var(--bg-hero), var(--bg-main));
+  padding: 3.5rem 1.5rem 2.5rem;
+  text-align: center;
+}
+.pi-hero__inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+.pi-hero__title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  margin: .5rem 0 .25rem;
+}
+.pi-hero__subtitle {
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  color: var(--primary);
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+.pi-hero__lead {
+  color: var(--text-soft);
+  font-size: 1rem;
+  line-height: 1.65;
+  max-width: 720px;
+  margin: 0 auto 1.25rem;
+}
+.pi-hero__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+}
+.pi-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: .82rem;
+  font-weight: 600;
+  padding: .35rem .75rem;
+  border-radius: var(--radius-pill);
+}
+.pi-badge--accent {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--accent);
+}
+
+/* ---- Caso de estudio banner ---- */
+.pi-caso {
+  padding: 0 1.5rem;
+  margin: -1rem auto 2rem;
+  max-width: 900px;
+}
+.pi-caso__inner {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-soft);
+}
+.pi-caso__icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-soft);
+  border-radius: var(--radius-md);
+  color: var(--primary);
+  font-size: 1.5rem;
+}
+.pi-caso__body h2 {
+  font-size: 1.15rem;
+  color: var(--white);
+  margin: 0 0 .4rem;
+}
+.pi-caso__body p {
+  color: var(--text-soft);
+  font-size: .92rem;
+  line-height: 1.55;
+  margin: 0 0 .75rem;
+}
+.pi-caso__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+  font-size: .82rem;
+  color: var(--text-muted);
+}
+.pi-caso__meta i {
+  color: var(--primary);
+  margin-right: .2rem;
+}
+
+/* ---- Sección de fases ---- */
+.pi-fases {
+  max-width: 900px;
+  margin: 0 auto 2.5rem;
+  padding: 0 1.5rem;
+}
+.pi-section-title {
+  font-size: 1.3rem;
+  color: var(--white);
+  margin: 0 0 .4rem;
+}
+.pi-section-title i {
+  color: var(--primary);
+  margin-right: .35rem;
+}
+.pi-section-desc {
+  color: var(--text-muted);
+  font-size: .92rem;
+  margin: 0 0 1.25rem;
+}
+
+/* ---- Grid de tarjetas de fases ---- */
+.pi-grid {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+.pi-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  text-decoration: none;
+  transition: background .2s, border-color .2s, transform .15s;
+}
+.pi-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+.pi-card__num {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: var(--cta-bg);
+  color: var(--cta-color);
+  font-size: 1.15rem;
+  font-weight: 800;
+  border-radius: var(--radius-md);
+}
+.pi-card__body {
+  flex: 1;
+  min-width: 0;
+}
+.pi-card__body h3 {
+  font-size: 1rem;
+  color: var(--white);
+  margin: 0 0 .2rem;
+  line-height: 1.35;
+}
+.pi-card__body p {
+  font-size: .85rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.45;
+}
+.pi-card__arrow {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-size: 1rem;
+  opacity: .5;
+  transition: opacity .2s, transform .2s;
+}
+.pi-card:hover .pi-card__arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* ---- Rúbrica ---- */
+.pi-rubrica {
+  max-width: 900px;
+  margin: 0 auto 3rem;
+  padding: 0 1.5rem;
+}
+.pi-table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-top: 1rem;
+}
+.pi-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .9rem;
+}
+.pi-table thead th {
+  background: var(--bg-section);
+  color: var(--white);
+  font-weight: 700;
+  padding: .7rem 1rem;
+  text-align: left;
+  border-bottom: 2px solid var(--primary);
+}
+.pi-table thead th:first-child { border-radius: var(--radius-sm) 0 0 0; }
+.pi-table thead th:last-child { border-radius: 0 var(--radius-sm) 0 0; }
+.pi-table tbody td {
+  padding: .65rem 1rem;
+  color: var(--text-soft);
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+.pi-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+}
+.pi-table__total td {
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+  border-bottom: none;
+}
+.pi-table__total td:first-child { border-radius: 0 0 0 var(--radius-sm); }
+.pi-table__total td:last-child { border-radius: 0 0 var(--radius-sm) 0; }
+
+/* ---- Fase page layout ---- */
+.pi-fase-hero {
+  background: linear-gradient(135deg, var(--bg-hero), var(--bg-main));
+  padding: 2.5rem 1.5rem 2rem;
+}
+.pi-fase-hero__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.pi-fase-hero__back {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  color: var(--primary);
+  font-size: .85rem;
+  text-decoration: none;
+  margin-bottom: .75rem;
+  transition: color .2s;
+}
+.pi-fase-hero__back:hover { color: var(--primary-hover); }
+.pi-fase-hero__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: var(--cta-bg);
+  color: var(--cta-color);
+  font-size: 1.1rem;
+  font-weight: 800;
+  border-radius: var(--radius-md);
+  margin-bottom: .5rem;
+}
+.pi-fase-hero h1 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: var(--white);
+  margin: 0 0 .4rem;
+  font-weight: 800;
+}
+.pi-fase-hero p {
+  color: var(--text-soft);
+  font-size: .95rem;
+  line-height: 1.6;
+  max-width: 760px;
+}
+
+/* ---- Contenido de fase ---- */
+.pi-content {
+  max-width: 900px;
+  margin: 2rem auto 3rem;
+  padding: 0 1.5rem;
+}
+.pi-content section {
+  margin-bottom: 2.5rem;
+}
+.pi-content h2 {
+  font-size: 1.25rem;
+  color: var(--white);
+  margin: 0 0 .75rem;
+  padding-bottom: .5rem;
+  border-bottom: 2px solid var(--primary-soft);
+}
+.pi-content h2 i {
+  color: var(--primary);
+  margin-right: .35rem;
+}
+.pi-content h3 {
+  font-size: 1.05rem;
+  color: var(--primary);
+  margin: 1.25rem 0 .5rem;
+}
+.pi-content p {
+  color: var(--text-soft);
+  font-size: .93rem;
+  line-height: 1.65;
+  margin: 0 0 .75rem;
+}
+.pi-content ul, .pi-content ol {
+  color: var(--text-soft);
+  font-size: .93rem;
+  line-height: 1.65;
+  padding-left: 1.5rem;
+  margin: 0 0 1rem;
+}
+.pi-content li {
+  margin-bottom: .3rem;
+}
+
+/* ---- Info cards (misión/visión/valores) ---- */
+.pi-info-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: .75rem;
+  margin: 1rem 0;
+}
+.pi-info-card {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.15rem;
+}
+.pi-info-card__icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  margin-bottom: .5rem;
+}
+.pi-info-card h4 {
+  color: var(--white);
+  font-size: .95rem;
+  margin: 0 0 .3rem;
+}
+.pi-info-card p {
+  font-size: .85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ---- Tablas de datos ---- */
+.pi-data-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .85rem;
+  margin: 1rem 0;
+}
+.pi-data-table thead th {
+  background: var(--bg-section);
+  color: var(--white);
+  font-weight: 700;
+  padding: .6rem .75rem;
+  text-align: left;
+  border-bottom: 2px solid var(--primary);
+  white-space: nowrap;
+}
+.pi-data-table thead th:first-child { border-radius: var(--radius-sm) 0 0 0; }
+.pi-data-table thead th:last-child { border-radius: 0 var(--radius-sm) 0 0; }
+.pi-data-table tbody td {
+  padding: .55rem .75rem;
+  color: var(--text-soft);
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+}
+.pi-data-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+}
+.pi-data-table tfoot td {
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+  padding: .6rem .75rem;
+  border-bottom: none;
+}
+
+/* ---- Matriz cards (FODA, BCG, etc.) ---- */
+.pi-matrix {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin: 1rem 0;
+}
+.pi-matrix__cell {
+  padding: 1.15rem;
+  min-height: 140px;
+}
+.pi-matrix__cell h4 {
+  font-size: .9rem;
+  font-weight: 700;
+  margin: 0 0 .5rem;
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+}
+.pi-matrix__cell ul {
+  font-size: .82rem;
+  line-height: 1.55;
+  padding-left: 1.1rem;
+  margin: 0;
+  list-style: disc;
+}
+.pi-matrix__cell li {
+  margin-bottom: .2rem;
+}
+
+/* FODA colores (tonos suaves, sin chillantes) */
+.pi-matrix__cell--f {
+  background: color-mix(in srgb, #34D399 18%, var(--bg-main));
+}
+.pi-matrix__cell--f h4 { color: #6EE7B7; }
+.pi-matrix__cell--o {
+  background: color-mix(in srgb, #60A5FA 18%, var(--bg-main));
+}
+.pi-matrix__cell--o h4 { color: #93C5FD; }
+.pi-matrix__cell--d {
+  background: color-mix(in srgb, #FBBF24 14%, var(--bg-main));
+}
+.pi-matrix__cell--d h4 { color: #FCD34D; }
+.pi-matrix__cell--a {
+  background: color-mix(in srgb, #F87171 14%, var(--bg-main));
+}
+.pi-matrix__cell--a h4 { color: #FCA5A5; }
+
+/* ---- BCG Matrix visual ---- */
+.pi-bcg {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin: 1rem 0;
+}
+.pi-bcg__cell {
+  padding: 1.15rem;
+  min-height: 110px;
+}
+.pi-bcg__cell h4 {
+  font-size: .88rem;
+  font-weight: 700;
+  margin: 0 0 .4rem;
+}
+.pi-bcg__cell p {
+  font-size: .82rem;
+  margin: 0;
+}
+.pi-bcg__cell--star {
+  background: color-mix(in srgb, #FBBF24 16%, var(--bg-main));
+}
+.pi-bcg__cell--star h4 { color: #FCD34D; }
+.pi-bcg__cell--question {
+  background: color-mix(in srgb, #60A5FA 16%, var(--bg-main));
+}
+.pi-bcg__cell--question h4 { color: #93C5FD; }
+.pi-bcg__cell--cow {
+  background: color-mix(in srgb, #34D399 16%, var(--bg-main));
+}
+.pi-bcg__cell--cow h4 { color: #6EE7B7; }
+.pi-bcg__cell--dog {
+  background: color-mix(in srgb, #F87171 14%, var(--bg-main));
+}
+.pi-bcg__cell--dog h4 { color: #FCA5A5; }
+
+/* ---- Ansoff Matrix ---- */
+.pi-ansoff {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  margin: 1rem 0;
+}
+.pi-ansoff__cell {
+  padding: 1.15rem;
+  min-height: 120px;
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+}
+.pi-ansoff__cell h4 {
+  font-size: .88rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 .4rem;
+}
+.pi-ansoff__cell ul {
+  font-size: .82rem;
+  padding-left: 1.1rem;
+  margin: 0;
+}
+.pi-ansoff__cell li {
+  margin-bottom: .15rem;
+  color: var(--text-soft);
+}
+
+/* ---- Estrategias FODA (FO, FA, DO, DA) ---- */
+.pi-estrategias {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem;
+  margin: 1rem 0;
+}
+.pi-estrategia-card {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+}
+.pi-estrategia-card h4 {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 .5rem;
+}
+.pi-estrategia-card ul {
+  font-size: .82rem;
+  padding-left: 1.1rem;
+  margin: 0;
+}
+.pi-estrategia-card li {
+  margin-bottom: .3rem;
+  color: var(--text-soft);
+  line-height: 1.5;
+}
+
+/* ---- Stat cards (ROI, PE, etc.) ---- */
+.pi-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: .75rem;
+  margin: 1rem 0;
+}
+.pi-stat {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  text-align: center;
+}
+.pi-stat__value {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0;
+}
+.pi-stat__label {
+  font-size: .8rem;
+  color: var(--text-muted);
+  margin: .15rem 0 0;
+}
+
+/* ---- PESTEL table special ---- */
+.pi-pestel-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .85rem;
+  margin: 1rem 0;
+}
+.pi-pestel-table td {
+  padding: .75rem 1rem;
+  color: var(--text-soft);
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: top;
+  line-height: 1.55;
+}
+.pi-pestel-table td:first-child {
+  width: 130px;
+  font-weight: 700;
+  color: var(--white);
+  white-space: nowrap;
+}
+.pi-pestel-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  padding: .25rem .6rem;
+  border-radius: var(--radius-pill);
+  font-size: .78rem;
+  font-weight: 700;
+}
+.pi-pestel-label--p { background: color-mix(in srgb, #818CF8 20%, var(--bg-main)); color: #A5B4FC; }
+.pi-pestel-label--e { background: color-mix(in srgb, #34D399 20%, var(--bg-main)); color: #6EE7B7; }
+.pi-pestel-label--s { background: color-mix(in srgb, #F472B6 18%, var(--bg-main)); color: #F9A8D4; }
+.pi-pestel-label--t { background: color-mix(in srgb, #60A5FA 20%, var(--bg-main)); color: #93C5FD; }
+.pi-pestel-label--ec { background: color-mix(in srgb, #34D399 16%, var(--bg-main)); color: #A7F3D0; }
+.pi-pestel-label--l { background: color-mix(in srgb, #FBBF24 18%, var(--bg-main)); color: #FDE68A; }
+
+/* ---- MPC Table highlight ---- */
+.pi-data-table .mpc-highlight {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* ---- Navegación entre fases ---- */
+.pi-nav-fases {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-color);
+}
+.pi-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--primary);
+  font-size: .9rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: .5rem .75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  transition: background .2s, border-color .2s;
+}
+.pi-nav-btn:hover {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+
+/* ---- Buyer persona cards ---- */
+.pi-persona-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: .75rem;
+  margin: 1rem 0;
+}
+.pi-persona {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+.pi-persona__header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .75rem;
+}
+.pi-persona__avatar {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+.pi-persona__name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: 0;
+}
+.pi-persona__type {
+  font-size: .78rem;
+  color: var(--text-muted);
+}
+.pi-persona dt {
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-top: .5rem;
+}
+.pi-persona dd {
+  font-size: .85rem;
+  color: var(--text-soft);
+  margin: .1rem 0 0;
+}
+
+/* ---- Gantt / Ruta Crítica responsive ---- */
+.pi-gantt-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1rem 0;
+}
+.pi-gantt {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: .78rem;
+}
+.pi-gantt thead th {
+  background: var(--bg-section);
+  color: var(--white);
+  font-weight: 600;
+  padding: .4rem .3rem;
+  text-align: center;
+  border-bottom: 2px solid var(--primary);
+  white-space: nowrap;
+}
+.pi-gantt tbody td {
+  padding: .3rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-soft);
+  text-align: center;
+  vertical-align: middle;
+  height: 28px;
+}
+.pi-gantt tbody td:first-child {
+  text-align: left;
+  padding-left: .6rem;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--white);
+  min-width: 200px;
+}
+.pi-gantt-bar {
+  display: block;
+  height: 18px;
+  border-radius: 9px;
+  min-width: 100%;
+}
+.pi-gantt-bar--primary { background: var(--primary); opacity: .7; }
+.pi-gantt-bar--accent { background: var(--accent); opacity: .7; }
+.pi-gantt-bar--warning { background: var(--warning); opacity: .7; }
+
+/* ---- Bibliografía ---- */
+.pi-biblio {
+  list-style: none;
+  padding: 0;
+}
+.pi-biblio li {
+  padding: .75rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--primary) 15%, transparent);
+  line-height: 1.6;
+  text-indent: -2rem;
+  padding-left: 2rem;
+}
+.pi-biblio li:last-child { border-bottom: none; }
+.pi-biblio a {
+  color: var(--accent);
+  word-break: break-all;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 640px) {
+  .pi-hero { padding: 2.5rem 1rem 2rem; }
+  .pi-caso__inner { flex-direction: column; }
+  .pi-matrix, .pi-bcg, .pi-ansoff, .pi-estrategias { grid-template-columns: 1fr; }
+  .pi-nav-fases { flex-direction: column; }
+  .pi-persona-cards { grid-template-columns: 1fr; }
+  .pi-stats { grid-template-columns: 1fr 1fr; }
+}

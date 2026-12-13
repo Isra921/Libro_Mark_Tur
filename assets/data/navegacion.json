@@ -37,6 +37,11 @@
       "modal": "actividades"
     },
     {
+      "texto": "Proyecto Integrador",
+      "icono": "fa-diagram-project",
+      "url": "unidades/proyecto-integrador/index.html"
+    },
+    {
       "texto": "Referencias",
       "icono": "fa-bookmark",
       "url": "unidades/unidad-01/referencias.html"
